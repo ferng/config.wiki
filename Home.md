@@ -42,4 +42,4 @@
 * [Mr Peacock](mrpeacock)
 * [Peacock Library](peacocklib)
 * [Peacock Integration](peacockint)
-* [Peacock Client FI Simulator](peacockmybank)
+* [Peacock Client FI Simulator](Mr-Peacock-Client-Simulator-Home-Page)
