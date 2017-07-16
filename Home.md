@@ -39,7 +39,7 @@
 * **Java:** Keystores.
 
 # Pre-github projects
-* [Mr Peacock](mrpeacock)
+* [Mr Peacock](Mr-Peacock)
 * [Peacock Library](Mr-Peacock-Library)
 * [Peacock Integration](Mr-Peacock-Integration)
 * [Peacock Client FI Simulator](Mr-Peacock-Client-Simulator)
