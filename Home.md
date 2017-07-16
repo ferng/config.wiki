@@ -41,5 +41,5 @@
 # Pre-github projects
 * [Mr Peacock](mrpeacock)
 * [Peacock Library](peacocklib)
-* [Peacock Integration](peacockint)
+* [Peacock Integration](Mr-Peacock-Integration-Home-Page)
 * [Peacock Client FI Simulator](Mr-Peacock-Client-Simulator-Home-Page)
