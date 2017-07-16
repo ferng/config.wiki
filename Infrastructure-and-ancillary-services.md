@@ -263,7 +263,7 @@ vi grinder.properties
 ```
 
 ## Run it
-'''bash
+```bash
 #admin console
 java net.grinder.Console
 
