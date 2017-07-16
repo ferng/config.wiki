@@ -1,0 +1,301 @@
+# JBOSS
+## Install
+* goto: http://www.jboss.org/jbossas/downloads/
+* download JBoss: http://download.jboss.org/jbossas/7.1/jboss-as-7.1.1.Final/jboss-as-7.1.1.Final.tar.gz
+
+```bash
+#as fern
+cd ~/bin
+cp ~/jboss-as-7.1.1.Final.tar.gz .
+tar -zxvf jboss-as-7.1.1.Final.tar.gz
+rm jboss-as-7.1.1.Final.tar.gz
+```
+
+* create admin user
+```bash
+cd /home/fern/bin/jboss-as-7.1.1.Final/bin
+./add-user.sh
+# a) Management Us er (mgmt-users.properties)
+# Realm (ManagementRealm)
+# Username : admin
+# Password : password
+```
+
+* commands
+```bash
+cd /home/fern/bin/jboss-as-7.1.1.Final/bin
+./jboss-cli.sh --connect command=:shutdown
+```
+
+## Install Eclipse plug in
+* In eclipse: Help | Install New Software
+* Work with: http://download.jboss.org/jbosstools/updates/webtools/juno/
+* Select JBossAS Tools which should install:
+** JBoss Archives Tools
+** JBossAS Tools Server / Compression Integration
+** JBossAS Tools Server / JMX Integration
+** JBossAS Tools Server / Remote Systems Integration
+** JMX Console
+
+## Add JBoss server to Eclipse
+* New server
+* Server type: JBoss AS 7.1
+* Home directory: /home/fern/bin/jboss-as-7.1.1.Final
+* JRE: whatever you want
+
+
+# Tomcat
+## Install
+* download Tomcat: http://www.mirrorservice.org/sites/ftp.apache.org/tomcat/tomcat-7/v7.0.42/bin/apache-tomcat-7.0.42.tar.gz
+
+```bash
+#as fern
+cd ~/bin
+cp /home/fern/Downloads/apache-tomcat-7.0.42.tar.gz .
+md5sum apache-tomcat-7.0.42.tar.gz
+tar -zxvf apache-tomcat-7.0.42.tar.gz
+rm apache-tomcat-7.0.42.tar.gz
+
+vi ~/.profile
+CATALINA_HOME=/home/fern/bin/apache-tomcat-7.0.42
+export CATALINA_HOME
+```
+
+## Configure Users
+```bash
+cd $CATALINA_HOME/conf
+vi tomcat-users.xml
+#inside <tomcat-users>
+
+<role rolename="manager-gui"/>
+<role rolename="manager-script"/>
+<user username="admin" password="password" roles="manager-gui"/>
+<user username="antadmin" password="password" roles="manager-script"/>
+```
+
+## Commands
+```bash
+$CATALINA_HOME/bin/catalina.sh start
+$CATALINA_HOME/bin/catalina.sh stop
+```
+
+## Configure SSL
+```bash
+#Create certificates
+keytool -genkeypair -alias servercert -keyalg RSA -dname "CN=Server,OU=IT,O=My Bank,L=London,S=London,C=UK" -keypass letmein -keystore server_keystore.jks -storepass letmein
+keytool -genkeypair -alias clientcert -keyalg RSA -dname "CN=Client,OU=Upstairs,O=TheCrunchyCorner,L=London,S=London,C=UK" -keypass letmein -keystore client_keystore.jks -storepass letmein
+
+keytool -exportcert -alias servercert -file serverPublic.cer -keystore server_keystore.jks -storepass letmein
+keytool -importcert -alias servercert -file serverPublic.cer -keystore client_cacerts.jks -storepass letmein
+
+keytool -exportcert -alias clientcert -file clientPublic.cer -keystore client_keystore.jks -storepass letmein
+keytool -importcert -alias clientcert -file clientPublic.cer -keystore server_cacerts.jks -storepass letmein
+
+rm *cer
+
+keytool -list -v -keystore server_keystore.jks -storepass letmein
+keytool -list -v -keystore server_cacerts.jks -storepass letmein
+keytool -list -v -keystore client_keystore.jks -storepass letmein
+keytool -list -v -keystore client_cacerts.jks -storepass letmein
+
+#copy cert to conf directory
+cd ~/bin/apache-tomcat-7.0.40/conf
+cp ~/prog/java/peacockint/test/keystore.jks .
+cp ~/prog/java/peacockint/test/cacerts.jks .
+
+#configure new https listener
+vi server.xml
+    <Connector port="8444" protocol="HT TP/1.1" SSLEnabled="true"
+              maxThreads="150" scheme="https" secure="true"
+              clientAuth="true" sslProtocol="TLS"
+              keystoreFile="conf/keystore.jks"
+              keystorePass="letmein"  
+              truststoreFile="conf/cacerts.jks"
+              truststorePass="letmein" />
+              
+#enable ssl debug
+cd ~/bin/apache-tomcat-7.0.40/bin
+vi setenv.sh 
+JAVA_OPTS="$JAVA_OPTS -Dlog4j.debug=true -Djavax.net.debug=ssl"
+```
+
+## Add TomCat server to Eclipse
+* New server
+* Server type: Tomcat v7.0 Server
+* Home directory: /home/fern/bin/apache-tomcat-7.0.40
+* JRE: whatever you want
+
+## Migrate Tomcat to JBoss
+* Eclipse: New Dynamic web project:
+** Project name: dataaccess
+** Location: /home/fern/prog/java/dataaccess
+* Select "Generate web.xml deployment descriptor"
+* Then back on the shell on the project's root:
+
+```bash
+cd /home/fern/prog/java/dataaccess
+cp -r /home/fern/dgedit/javaDev/Spring\ Recipes\ 2nd\ Ed/dataaccess/src/main/java/com src
+cp -r /home/fern/dgedit/javaDev/Spring\ Recipes\ 2nd\ Ed/dataaccess/src/main/resources/log4j.properties src
+cp -r /home/fern/dgedit/javaDev/Spring\ Recipes\ 2nd\ Ed/dataaccess/src/main/webapp/WEB-INF WebContent
+cp -r /home/fern/dgedit/javaDev/Spring\ Recipes\ 2nd\ Ed/dataaccess/src/main/resources/*properties WebContent
+
+#non web projects
+cp -r /home/fern/dgedit/javaDev/Spring\ Recipes\ 2nd\ Ed/dataaccess/src/main/resources/*xml src
+cp -r /home/fern/dgedit/javaDev/Spring\ Recipes\ 2nd\ Ed/dataaccess/src/main/resources/*sql src
+
+cp -r /home/fern/dgedit/javaDev/Spring\ Recipes\ 2nd\ Ed/dataaccess/src/main/resources/META-INF/*xml src
+cp <library>.jar WebContent/WEB-INF/lib
+```
+
+# Mongo
+## Install
+* Once the installation is complete the daemon has to be enables -mongo still thinks upstart is used but it now uses systemd
+
+```bash
+sudo systemctl --system daemon-reload
+sudo systemctl enable mongod.service
+```
+
+# HSQLDB
+Enough of a DB for dev without killing the environment
+
+## Installing HSQLDB
+* Go to: http://sourceforge.net/projects/hsqldb/files/
+* Download: hsqldb-2.3.0.zip
+
+```bash
+cd ~/Downloads
+unzip hsqldb-2.3.0.zip
+mv hsqldb-2.3.0 ~/dgedit/
+
+#copy into the project:
+cp hsqldb/lib/hsqldb.jar /home/fern/prog/java/moniPoop/WebContent/WEB-INF/lib/
+
+#unix environment variables:
+testDataDir=/home/fern/data/
+export testDataDir
+
+#windows environment variables:
+testData=C:\Users\gonzalezf\Documents\admin
+```
+
+## SQL tool
+```bash
+vi /home/fern/sqltool.rc
+
+urlid peacock
+url jdbc:hsqldb:hsql://localhost:9005/peacock
+username MR_PEACOCK_APP
+password MR_PEACOCK_APP
+driver org.hsqldb.jdbc.JDBCDriver
+
+java -jar c:\Users\Fernando\Documents\bin\hsqldb-2.3.1\hsqldb\lib\sqltool.jar --rcfile c:\Users\Fernando\Documents\sqltool.rc peacock
+```
+
+# ActiveMq
+## Installation
+* from: http://activemq.apache.org/activemq-580-release.html
+* download: http://mirror.catn.com/pub/apache/activemq/apache-activemq/5.8.0/apache-activemq-5.8.0-bin.tar.gz
+* download KEYS
+
+```bash
+#check it's ok
+gpg --import KEYS
+gpg --verify apache-activemq-5.8.0-bin.tar.gz.asc
+
+#install it
+cd ~/Downloads
+tar -zxvf apache-activemq-5.8.0-bin.tar.gz 
+mv apache-activemq-5.8.0 ~/bin
+cd ~/bin/apache-activemq-5.8.0
+```
+
+## Configure
+```xml
+#reduce kahaDb storage requirements
+vi conf/activemq.xml
+#comment 100Gb storageUsage
+
+        <systemUsage>
+            <systemUsage>
+                <memoryUsage>
+                    <memoryUsage limit="10 mb"/>
+                </memoryUsage>
+                <storeUsage>
+                    <storeUsage limit="20 mb"/>
+                </storeUsage>
+                <tempUsage>
+                    <tempUsage limit="40 mb"/>
+                </tempUsage>
+            </systemUsage>
+        </systemUsage>
+
+#statistics module needed for unit / integration testing in broker
+<plugins>
+  <statisticsBrokerPlugin/>
+</plugins>
+
+#then start it all up
+bin/activemq start
+logon: admin/admin
+```
+
+# The Grinder
+## Installation
+* from: http://grinder.sourceforge.net/
+* download: http://sourceforge.net/projects/grinder/files/latest/download
+
+```bash
+#install it
+cd bin
+cp ~/Downloads/grinder-3.11-binary.zip .
+unzip grinder-3.11-binary.zip
+rm grinder-3.11-binary.zip
+
+#environment
+vi ~/.profile
+CLASSPATH=/home/fern/bin/grinder-3.11/lib/grinder.jar
+export CLASSPATH
+
+cd ~/prog/java/peacockmybank/test/com/thecrunchycorner/peacockmybank/grinder
+cp /home/fern/bin/grinder-3.11/examples/grinder.properties .
+vi grinder.properties
+```
+
+## Run it
+'''bash
+#admin console
+java net.grinder.Console
+
+#no admin console
+java -classpath lib/grinder.jar net.grinder.Console -headless
+java net.grinder.Console -headless
+
+#agents
+java net.grinder.Grinder
+
+#display console config
+curl http://localhost:6373/version
+
+#list connected agents
+curl http://localhost:6373/agents/status
+
+#start worker process in agent
+curl -H "Content-Type: application/json" -X POST http://localhost:6373/agents/start-workers 
+
+#reset worker process in agent
+curl -H "Content-Type: application/json" -X POST http://localhost:6373/agents/stop-workers
+```
+
+# Fuse
+## Redeploy Integration
+```bash
+fabric:container-stop defaultIntegration1
+fabric:container-add-profile  defaultIntegration1 fusebox-app.enquiry
+fabric:container-start defaultIntegration1
+```
+
+## Management
+```
+osgi:shutdown
+```
