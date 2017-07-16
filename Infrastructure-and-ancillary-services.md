@@ -31,11 +31,11 @@ cd /home/fern/bin/jboss-as-7.1.1.Final/bin
 * In eclipse: Help | Install New Software
 * Work with: http://download.jboss.org/jbosstools/updates/webtools/juno/
 * Select JBossAS Tools which should install:
- * JBoss Archives Tools
- * JBossAS Tools Server / Compression Integration
- * JBossAS Tools Server / JMX Integration
- * JBossAS Tools Server / Remote Systems Integration
- * JMX Console
+  * JBoss Archives Tools
+  * JBossAS Tools Server / Compression Integration
+  * JBossAS Tools Server / JMX Integration
+  * JBossAS Tools Server / Remote Systems Integration
+  * JMX Console
 
 ## Add JBoss server to Eclipse
 * New server
@@ -127,8 +127,8 @@ JAVA_OPTS="$JAVA_OPTS -Dlog4j.debug=true -Djavax.net.debug=ssl"
 
 ## Migrate Tomcat to JBoss
 * Eclipse: New Dynamic web project:
- * Project name: dataaccess
- * Location: /home/fern/prog/java/dataaccess
+  * Project name: dataaccess
+  * Location: /home/fern/prog/java/dataaccess
 * Select "Generate web.xml deployment descriptor"
 * Then back on the shell on the project's root:
 
