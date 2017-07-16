@@ -86,36 +86,36 @@ export MRPEACOCKDATA_HOME
 ## Server Configuration
 *$CATALINA_HOME/conf/context.xml
 ```xml
-  <Resource name="jdbc/mrPeacockDs"
-            auth="Container"
-            type="javax.sql.DataSource"
-            username="MR_PEACOCK_APP"
-            password="MR_PEACOCK_APP"
-            driverClassName="org.hsqldb.jdbcDriver"
-            url="jdbc:hsqldb:hsql://localhost:9005/peacock"
-            maxActive="8"
-            maxIdle="4"/>
+<Resource name="jdbc/mrPeacockDs"
+          auth="Container"
+          type="javax.sql.DataSource"
+          username="MR_PEACOCK_APP"
+          password="MR_PEACOCK_APP"
+          driverClassName="org.hsqldb.jdbcDriver"
+          url="jdbc:hsqldb:hsql://localhost:9005/peacock"
+          maxActive="8"
+          maxIdle="4"/>
 
-  <Resource name="jms/custRegQCF"
-            auth="Container"
-            type="org.apache.activemq.ActiveMQConnectionFactory"
-            factory="org.apache.activemq.jndi.JNDIReferenceFactory"
-            brokerURL="tcp://localhost:61616"
-            useEmbeddedBroker="false"
-            brokerName="LocalActiveMQBroker"/>
+<Resource name="jms/custRegQCF"
+          auth="Container"
+          type="org.apache.activemq.ActiveMQConnectionFactory"
+          factory="org.apache.activemq.jndi.JNDIReferenceFactory"
+          brokerURL="tcp://localhost:61616"
+          useEmbeddedBroker="false"
+          brokerName="LocalActiveMQBroker"/>
 
-  <Resource name="jms/queue/regReqQ"
-            auth="Container"
-            type="org.apache.activemq.command.ActiveMQQueue"
-            factory="org.apache.activemq.jndi.JNDIReferenceFactory"
-            physicalName="CUST.REGREQ"/>
+<Resource name="jms/queue/regReqQ"
+          auth="Container"
+          type="org.apache.activemq.command.ActiveMQQueue"
+          factory="org.apache.activemq.jndi.JNDIReferenceFactory"
+          physicalName="CUST.REGREQ"/>
                           
-  <Resource name="pool/workerThreadPool"
-            auth="Container"
-            type="com.thecrunchycorner.peacockint.regprocessor.WorkerThreadPool"
-            factory="org.apache.naming.factory.BeanFactory"
-            poolSize="8"
-            futureTaskPollTimer="250"/>
+<Resource name="pool/workerThreadPool"
+          auth="Container"
+          type="com.thecrunchycorner.peacockint.regprocessor.WorkerThreadPool"
+          factory="org.apache.naming.factory.BeanFactory"
+          poolSize="8"
+          futureTaskPollTimer="250"/>
 ```
 
 # Post release checks
@@ -158,5 +158,5 @@ select * from APP_SCHEMA.SYSTEM_ATTRIBUTE;
 
 ## Connectivity
 ```bash
-c_url -X POST -d '<run><log encoding="hexBinary">4142430A</log><result>0</result><duration>2000</duration></run>' http://localhost:8080/peacockSimi
+curl -X POST -d '<run><log encoding="hexBinary">4142430A</log><result>0</result><duration>2000</duration></run>' http://localhost:8080/peacockSimi
 ```
