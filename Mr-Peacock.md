@@ -30,7 +30,7 @@ cp ~/prog/java/peacocklib/dist/lib/peacock-lib-20130613.jar .
 
 # Known Issues (Ignore)
 ## JBOSS
-*jboss getting confused, possibly due to anonymous class in spring
+* jboss getting confused, possibly due to anonymous class in spring
 ```
 7:03:24,233 WARN  [org.jboss.as.ee] (MSC service thread 1-3) JBAS011006: Not installing optional component org.springframework.web.context.request.async.StandardServletAsyncWebRequest due to exception: org.jboss.as.server.deployment.DeploymentUnitProcessingException: JBAS011054: Could not find default constructor for class org.springframework.web.context.request.async.StandardServletAsyncWebRequest
 ```
@@ -65,6 +65,7 @@ export MRPEACOCKDATA_HOME
 ## Server Configuration
 * Connector > Datasources
 |Name|mrPeacockDs|
+|----|-----------|
 |JNDI|java:/datasources/mrPeacockDs|
 |Driver|hsqldb.jar|
 |Connection URL|%%jdbc:hsqldb:hsql://localhost:9005/peacock%%|
