@@ -65,8 +65,9 @@ export MRPEACOCKDATA_HOME
 ## Server Configuration
 * Connector > Datasources
 
+|Item|Value|
+|----|-----|
 |Name|mrPeacockDs|
-|----|-----------|
 |JNDI|java:/datasources/mrPeacockDs|
 |Driver|hsqldb.jar|
 |Connection URL|%%jdbc:hsqldb:hsql://localhost:9005/peacock%%|
