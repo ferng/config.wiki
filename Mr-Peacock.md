@@ -63,7 +63,6 @@ export MRPEACOCKDATA_HOME
 ```
 
 ## Server Configuration
-* Connector > Datasources
 |Name|mrPeacockDs|
 |----|-----------|
 |JNDI|java:/datasources/mrPeacockDs|
