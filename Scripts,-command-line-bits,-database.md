@@ -164,7 +164,7 @@ END
 ```bash
 #list certs
 keytool -keystore mc-idbi-mpi-ssl-cert.jks -list
-keytool -keystore us.generic.jks -delete -alias "monitise development (monitise ca)"
+keytool -keystore us.generic.jks -delete -alias "fern development (fern ca)"
 openssl s_client -connect localhost:443 -showcerts
 
 #pull out certificate
@@ -173,8 +173,8 @@ openssl s_client -connect localhost:443 -ssl3 -cert fern.pem
 
 #test endpoints
 openssl s_client -connect ft19-3v.monitise.eu:443 -key 3v_it.key
-curl --anyauth --post301 https://localhost:17143//matmWebService/mmmws
-curl -k --ssl --post301 https://localhost:17143//matmWebService/mmmws
+curl --anyauth --post301 https://localhost:17143//fernWebService/fws
+curl -k --ssl --post301 https://localhost:17143//fernWebService/fws
 ```
 
 #Unix
