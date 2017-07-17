@@ -1,1 +1,253 @@
 A few bits of build config and general commands to set up the system and access things like external disks.
+
+# System
+## Partitioning
+|Size|Mount Point|Notes|Backup|Mount Point|
+|----|-----------|-----|------|-----------|
+|2 Gb|/boot|Primary|N|/dev/sda1|
+|142 Gb|/|Logical|Y|/dev/sda2|
+|4 Gb|/swap|Logical|N|/dev/sda3|
+|8 Gb|Backup|Logical - Not Mounted||/dev/sda5|
+|32 Gb|Minimal Linux partition|Primary - Not Mounted|-|
+
+# Security
+## Firewall
+```bash
+sudo ufw allow 22
+sudo ufw status
+sudo ufw enable
+sudo ufw status
+sudo ufw deny 22
+sudo ufw status
+sudo ufw app info Samba
+less ufw.log
+```
+
+## User access
+```bash
+#as root
+apt-get install sudo
+usermod -a -G sudo fern
+```
+
+# XCFE
+## Configuration
+* Settings > Appearance: Xfce-winter
+* Settings > Appearance > Font: Sans 9
+* Settings > Desktop > Default Icons: off
+* Settings > Keyboard > Layout > Keyboard model > a4tech kb21
+* Settings > Appearance > Settings > Toolbar Style > Text
+* Settings > Notifications > Bottom Right | 6 Seconds
+* Settings > Power Mgmt > On Ac > Sleep : 8 | Off 10
+* Settings > Preferred Applications > Web : Chromium
+* Settings > Screen Saver : Disable
+* Settings > Session and Startup  > Power Management : On
+* Settings > Window Manager > Style : Redmond
+* Settings > WorkSpaces
+* Download xcfe configuration files
+
+# Hardware
+## Alsa
+* Install alsa mixer
+* Increase surround / headphone volume
+
+# Samba
+## Install Samba and set up drives
+```bash
+#as root
+apt-get install smbclient smbfs
+apt-get install ntfs-3g
+smbclient -L 192.168.2.1
+
+mkdir /media/belkin
+mkdir /media/pendrive
+```
+
+## Access drives
+```bash
+sudo mount -t cifs -o uid=1000 //192.168.2.1/hd-lbu2 /media/belkin
+sudo mount -t cifs -o uid=1000 //192.168.2.1/pendrive /media/pendrive
+```
+
+# House Keeping
+## Create rescue USB disk
+* Go to: http://www.debian.org/CD/live/
+* Download: debian-live-x.x.x-amd64-rescue.iso (or use the one from the back up disk)
+* Plug in USB key
+```bash
+#find out what device it's mount as
+mount
+ 
+#copy iso image
+cat debian-live-x.x.x-amd64-rescue.iso > /dev/sdb
+```
+
+## Boot up from USB disk
+```bash
+sudo su -
+mkdir /mnt/sda7
+mount /dev/sda7 /mnt/sda7
+cp /mnt/sda7/bin/backup*.sh .
+./backupHome.sh
+./backupFull.sh
+```
+
+# Environment
+## File system
+* Disable fschk on /tmp
+```bash
+sudo tune2fs -c -1 /dev/sda11
+```
+
+## Enable NTP
+```bash
+sudo apt-get install ntp
+```
+
+# Google Chrome
+## Installation
+* install chromium from aptitude
+* download chrome
+* uninstall chromium
+* as root: run aptitude to install
+  * libgconf2-4
+  * libcurl3
+* install chrome: 
+```bash
+dpkg -i google-chrome-stable_current_amd64.deb
+```
+
+## Configuration
+* System Settings > Default Applications > Browser > Select > Internet > google-chrome
+* start chrome > don't ask again
+* System Settings > Advanced > File Associations > Text > html > Google Chrome
+
+# Moin Moin
+## Installation
+* user: fern / 2looks
+```bash
+cd~
+mkdir bin
+cd bin
+cp /media/belkin/fern/forDev/apps/moin-1.9.4.tar.gz .
+tar -zxvf moin-1.9.4.tar.gz
+rm moin-1.9.4.tar.gz
+
+vi ~/bin/wiki.sh
+  #! /bin/sh
+  ~/bin/moin-1.9.4/wikiserver.py
+chmod 744 ~/bin/wiki.sh
+
+vi ~/bin/moin-1.9.4/wikiserverconfig.py
+:%s/8080/8010/g
+
+#start wiki
+wiki.sh
+```
+
+## Transfer/Backup Moin Moin
+```bash
+#disk to PC
+cp -r /media/4GB/wiki/data /home/fern/bin/moin-1.9.4/wiki
+cp -r /media/pendrive/wiki/data /home/fern/bin/moin-1.9.4/wiki
+cp -r /media/belkin/fern//wiki/data /home/fern/bin/moin-1.9.4/wiki
+
+#PC to disk
+cp -r /home/fern/bin/moin-1.9.4/wiki/data /media/4GB/wiki
+cp -r /home/fern/bin/moin-1.9.4/wiki/data /media/pendrive/wiki
+cp -r /home/fern/bin/moin-1.9.4/wiki/data /media/belkin/fern/wiki
+
+#PC to Google Drive
+cd /home/fern/bin/moin-1.9.4
+rm moin.tar.gz
+tar -zcvf moin.tar.gz wiki/data
+mv moin.tar.gz ~
+
+#Google Drive to PC
+cd ~/bin/moin-1.9.4
+rm -r wiki/data/*
+mv ~/Downloads/moin.tar.gz .
+tar -zxvf moin.tar.gz
+```
+
+## Delete a Moin Moin user
+```bash
+cd /home/fern/bin/moin-1.9.4
+rm *pyc
+cd /home/fern/bin/moin-1.9.4/wiki/data/cache/wikiconfig/user
+rm name2id
+cd /home/fern/bin/moin-1.9.4/wiki/data/user
+grep fern *
+
+#delete the file that shows up
+```
+
+# Screen
+## Installation
+**(Windows Only)**
+```bash
+  # start C:\cygwin\Cygwin.bat as adminitrator
+  groups  #to display available groups
+  chgrp Users /tmp/uscreens/S-Fernando
+  chmod 700 /tmp/uscreens/S-Fernando
+  #exit cygwin, et voila all done
+```
+
+## Configuration
+* Scrollback buffer:
+```bash
+vi ~/.screenrc
+defscrollback 10000
+vbell "off"
+
+vi ~/.inputrc
+set bell-style none
+
+vi ~/.minttyrc
+BoldAsFont=no
+RightClickAction=paste
+```
+
+## Usage
+### Start Screen
+|Command|Action|
+|-------|------|
+|<CTRL+A> + ?||
+
+### Start a job
+|Command|Action|
+|-------|------|
+|<CTRL+A> + c|start a new screen leaving the job running in the existing one|
+|<CTRL+A> + n|change to next window|
+|<CTRL+A> + p|change to previous window|
+|<CTRL+A> + K|quit|
+
+### Reconnect after conn drops
+|Command|Action|
+|-------|------|
+|screen -ls|lists screen sessions|
+|screen -r 2824.pty0.LON01-01829|reattaches screen|
+
+### Move through scrollback buffer
+|Command|Action|
+|-------|------|
+|<CTRL+A> + [|start scrollback browsing|
+|h|move the cursor left by one character|
+|j|move the cursor down by one line|
+|k|move the cursor up by one line|
+|l|move the cursor right by one character|
+|0|move to the beginning of the current line|
+|$|move to the end of the current line|
+|G|move to the specified line (defaults to the end of the buffer)|
+|<CTRL+u>|scroll a half page up|
+|<CTRL+b>|scroll a full page up|
+|<CTRL+d>|scroll a half page down|
+|<CTRL+f>|scroll the full page down|
+|/|search forwards|
+|?|search backwards|
+
+### Copy and paste
+|Command|Action|
+|-------|------|
+|<SPACE>|start block, move, then <SPACE> to end block|
+|<CTRL+A> + ]|paste block|
