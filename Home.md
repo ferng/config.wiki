@@ -12,7 +12,7 @@
 * **Language:** installation, configuration
 * **IDEs:** intellij, eclipse
 
-[Set up node js development environment](devnode)
+[Set up node js development environment](Setting-up-node-development-environment)
 * **Language:** installation, configuration
 
 [General utilities that make life a bit easier](Tools-and-utilities)
