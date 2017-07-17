@@ -8,16 +8,16 @@ vi ../../bin/apache-maven-3.2.1/conf/settings.xml
   <localRepository>C:/Users/Fernando/Documents/.m2/repository</localRepository>
 ```
 
-*Eclipse
-  *preferences > maven > user settings > C:\Users\Fernando\Documents\bin\apache-maven-3.2.1\conf\settings.xml
-  *project properties > build path > deselect : allow output folders for source folders
+* Eclipse
+  * preferences > maven > user settings > C:\Users\Fernando\Documents\bin\apache-maven-3.2.1\conf\settings.xml
+  * project properties > build path > deselect : allow output folders for source folders
 
 ## New project: a war
 ```bash
 mvn archetype:generate -DgroupId=com.thecrunchycorner.pricebox -DartifactId=pricebox -DarchetypeArtifactId=maven-archetype-webapp -DinteractiveMode=false
 ```
 
-== Goals
+## Goals
 ```bash
 #validate the project is correct and all necessary information is available
 mvn validate
@@ -47,12 +47,12 @@ mvn integration-test
 mvn verify
 ```
 
-= Ant
+# Ant
 Build tool, specially if you want to avoid maven's endless dependencies, more like what maven is begining to be like, more scripty if you know what I mean.
 
-== Installing
-*Go to: http://ant.apache.org/bindownload.cgi
-*Download: apache-ant-1.9.2-bin.tar.gz
+## Installing
+* Go to: http://ant.apache.org/bindownload.cgi
+* Download: apache-ant-1.9.2-bin.tar.gz
 ```bash
 cd ~/Downloads
 tar -zxvf apache-ant-1.9.2-bin.tar.gz
@@ -70,7 +70,7 @@ ANT_HOME=C:\Users\gonzalezf\Documents\admin\apache-ant-1.8.2
 PATH=C:\Documents\admin\apache-ant-1.8.2\bin
 ```
 
-== Ant tasks
+## Ant tasks
 ```bash
 #run build.xml in current directory
 ant
@@ -82,32 +82,32 @@ ant -f moniDb.xml
 ant -f moniDB.xml doWhat
 ```
 
-= Jenkins
+# Jenkins
 Yet another build tool, you can never have too many.
 
-== Configuration
-*Plugins
-  *Extended choice
-  *Extensible choice
-  *Credentials
-  *Git
-  *Deploy to container
-  *Promoted builds
-*Configuration
-  *JDK path
-  *Git path
-  *Maven configuration
-    *Default settings prov: point to conf settings.xml
-    *Maven path
-    *Maven project: ```-Xms256m -Xmx512m -Dmaven.repo.local=<local repo>```
+## Configuration
+* Plugins
+  * Extended choice
+  * Extensible choice
+  * Credentials
+  * Git
+  * Deploy to container
+  * Promoted builds
+* Configuration
+  * JDK path
+  * Git path
+  * Maven configuration
+    * Default settings prov: point to conf settings.xml
+    * Maven path
+    * Maven project: ```-Xms256m -Xmx512m -Dmaven.repo.local=<local repo>```
 
-= Vagrant and Docker
-== Vagrant
-*Install Vagrant environment:
-  *install virtual box: https://www.virtualbox.org/wiki/Downloads (Windows only)
-  *install install-vagrant-on-windows-7: http://www.vagrantup.com/downloads.html (Windows only)
+# Vagrant and Docker
+## Vagrant
+* Install Vagrant environment:
+  * install virtual box: https://www.virtualbox.org/wiki/Downloads (Windows only)
+  * install install-vagrant-on-windows-7: http://www.vagrantup.com/downloads.html (Windows only)
 
-*Configure a new vagrant instance:
+* Configure a new vagrant instance:
 ```bash
 cmd
 mkdir vagrant
@@ -116,12 +116,12 @@ vagrant init precise32 http://files.vagrantup.com/precise32.box
 vagrant up
 ```
 
-== Docker
-*install vagrant if necessary
-*install git: http://git-scm.com/downloads (Windows only)
-*install docker: git clone https://github.com/dotcloud/docker.git
+## Docker
+* install vagrant if necessary
+* install git: http://git-scm.com/downloads (Windows only)
+* install docker: git clone https://github.com/dotcloud/docker.git
 
-*Configure vagrant (only on Windows, and only following a new installation):
+* Configure vagrant (only on Windows, and only following a new installation):
 ```bash
 vagrant up
 vagrant halt    # to clear out some gunk
@@ -139,14 +139,14 @@ sudo docker build -t sporting/rabbitmq .
 
 ```bash
 #bring up docker
-docker run -d -p 15672:15672 -p 5672:5672 sporting/rabbitmq
+docker run -d -p 15672:15672 -p 5672:5672 fern/crunchy
   
 #run your tests, then shutdown docker
-docker stop `docker ps -a|grep "sporting/rabbit"|cut -b 1-12`
+docker stop `docker ps -a|grep "fern/crunchy"|cut -b 1-12`
 ```
 
-= Java Doc
-  *Create documentation
+# Java Doc
+  * Create documentation
 ```bash
-javadoc -d doc ss.udapi.sdk
+javadoc -d doc com.thecrunchycorner.sdk
 ```
