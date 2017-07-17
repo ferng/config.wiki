@@ -8,7 +8,7 @@
 * **System:** fonts.
 * **Software:** cygwin.
 
-[Set up Java development environment](devjava)
+[Set up Java development environment](Setting-up-Java-development-environment)
 * **Language:** installation, configuration
 * **IDEs:** intellij, eclipse
 
