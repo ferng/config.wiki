@@ -4,7 +4,7 @@
 * **Software:** xcfe, kde, cygwin, chrome, moin moin, screen.
 * **Housekeeping:** backups, fsck tuning, system time.
 
-[Set up PC and windows environment](configwindows)
+[Set up PC and windows environment](Setting-up-my-windows-PC)
 * **System:** fonts.
 * **Software:** cygwin.
 
