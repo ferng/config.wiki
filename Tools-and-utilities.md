@@ -1,0 +1,73 @@
+Tools and utilities, no longer can you get away with a line editor (actually I don't know if you ever could), so here are a few bits and bobs you'll be needing.
+
+# Environment
+## Conemu / Gitbash
+```bash
+HOME = C:\Users\ferng\Documents
+```
+
+* install gitbash
+* install conemu
+* configure shells
+
+```bash
+Shells::cmd
+hotkey	ALT + 1
+
+Bash::Git bash
+hotkey  ALT + 2
+task parameters  /dir C:\Users\ferng\Documents
+```
+* Startup | Specified named task : Bash::Git bash
+* Configure Work PC/Proxy and clone remote repository down
+
+# Comms
+## TcpMon
+* goto: http://ws.apache.org/tcpmon/index.html
+* download TCPMon: http://mirror.catn.com/pub/apache//ws/tcpmon/1.0/tcpmon-1.0-bin.zip
+
+```bash
+#as fern
+cd ~/bin
+cp ~/Downloads/tcpmon-1.0-bin.zip .
+unzip tcpmon-1.0-bin.zip
+rm tcpmon-1.0-bin.zip
+
+#run it
+java -cp /home/fern/bin/tcpmon-1.0-bin/build/tcpmon-1.0.jar org.apache.ws.commons.tcpmon.TCPMon $*
+```
+
+# Putty
+## Installation
+* From: http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html
+* Download: http://the.earth.li/~sgtatham/putty/latest/x86/putty.zip
+* windows shortcuts
+```
+#<Windows>+R
+C:\Users\Fernando\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup
+
+#new shortcut for pageant (used for remote authentication by putty)
+C:\Users\Fernando\Documents\bin\putty\PAGEANT.EXE C:\Users\Fernando\Documents\admin\keys\private.ppk
+```
+
+## Sessions
+* Tunnels from remotes through staging onto PC:
+  * window | Lines of scrollback: 20000
+    * appearance: [cursor: vertical line, cursor blinks] [font: lucida console 10pt]
+    * colours: [foerground: 91, 186, 255]
+  * connection
+    * data: autologin username
+    * ssh | auth: [attempt authentication using pageant, allow agent forwarding]
+    *allow agent forwarding
+
+```bash
+#direct connection from command line
+putty -load ref13 root@gfds-ref13-web-01
+
+#with a single tunnel
+putty -load scd11 relmgmt@dfsfd-scd11-web-01.stag.mine.net -L 20180:localhost:4848
+
+#remote tunnel (tunnel to tunnel)
+putty -load scd11 relmgmt@fdsfsd-scd11-web-01.stag.mine.net -L 20064:localhost:20064
+ssh -f fern@dsadsa-cd01-int-01-avip -L20064:localhost:4848 -N
+```
