@@ -29,7 +29,7 @@
 * **Environment:** Vagrant and Docker.
 
 # Applications
-[Set up Db, JMS server, infrastructure, etc](infrastructure)
+[Set up Db, JMS server, infrastructure, etc](Infrastructure-and-ancillary-services)
 * **Supporting Applicatons:** ActiveMq, The Grinder
 * **Databases:** Hsqldb, Mongo
 * **App servers:** jboss, tomcat.
