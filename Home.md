@@ -1,5 +1,5 @@
 # Setup my PC
-[Set up PC and linux environment](configlinux)
+[Set up PC and linux environment](Setting-up-my-linux-PC)
 * **System:** disk partitioning, external drive access.
 * **Software:** xcfe, kde, cygwin, chrome, moin moin, screen.
 * **Housekeeping:** backups, fsck tuning, system time.
