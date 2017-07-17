@@ -15,7 +15,7 @@
 [Set up node js development environment](devnode)
 * **Language:** installation, configuration
 
-[General utilities that make life a bit easier](utilities)
+[General utilities that make life a bit easier](Tools-and-utilities)
 * **General:** conEmu.
 * **Comms:** tcpMon, putty.
 
