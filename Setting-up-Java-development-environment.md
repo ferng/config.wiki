@@ -50,6 +50,7 @@ rm javafx-*-apidocs.zip
 |----|-----|
 |Editor > General > Breadcrumbs|Off|
 |Editor > General > Code Folding|All Off|
+|Editor > General > Appearance > Show parameter name hints|Off|
 |Editor > Font|Consolas|
 |Editor > File and Code Templates|Remove all headers|
 |Plugins|jk|
