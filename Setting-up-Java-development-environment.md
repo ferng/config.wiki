@@ -39,10 +39,23 @@ rm javafx-*-apidocs.zip
 
 # Intellij
 ## Configuration
+### Keys
 |Key|Description|
 |---|-----------|
 |CTRL+ALT+SLASH|Horizontal Split|
 |CTRL+SHIFT+ALT+SLASH|Unsplit|
+
+### Settings
+|Item|Value|
+|----|-----|
+|Editor > General > Breadcrumbs|Off|
+|Editor > General > Code Folding|All Off|
+|Editor > Font|Consolas|
+|Editor > File and Code Templates|Remove all headers|
+|Plugins|jk|
+|Tools > Web Browsers|Chrome|
+
+
 
 ## Hot Deployment
 ```
