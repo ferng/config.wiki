@@ -39,13 +39,6 @@ rm javafx-*-apidocs.zip
 
 # Intellij
 ## Configuration
-### Keys
-|Key|Description|
-|---|-----------|
-|CTRL+ALT+SLASH|Horizontal Split|
-|CTRL+SHIFT+ALT+SLASH|Unsplit|
-
-### Settings
 |Item|Value|
 |----|-----|
 |Editor > General > Breadcrumbs|Off|
@@ -55,7 +48,9 @@ rm javafx-*-apidocs.zip
 |Editor > File and Code Templates|Remove all headers|
 |Plugins|jk|
 |Tools > Web Browsers|Chrome|
-
+|Appearance & Behaviour > Keymap > Tool Windows > Maven Projects|Alt+0|
+|Appearance & Behaviour > Keymap > Main Menu > Window > Editor Tabs > Split Horizontally|Ctrl+Alt+Slash|
+|Appearance & Behaviour > Keymap > Main Menu > Window > Editor Tabs > Unsplit|Ctrl+Alt+Shift+Slash|
 
 
 ## Hot Deployment
