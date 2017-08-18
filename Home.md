@@ -1,7 +1,7 @@
 # Setup my PC
 [Set up PC and linux environment](Setting-up-my-linux-PC)
 * **System:** disk partitioning, external drive access.
-* **Software:** xcfe, kde, cygwin, chrome, moin moin, screen.
+* **Software:** xcfe, kde, chrome, moin moin, screen.
 * **Housekeeping:** backups, fsck tuning, system time.
 
 [Set up PC and windows environment](Setting-up-my-windows-PC)
