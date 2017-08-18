@@ -2,7 +2,7 @@ A few bits of build config and general commands to set up the system and access 
 
 # Cygwin 
 ## Installation
-* From: http://www.cygwin.com/ download: http://cygwin.com/setup.exe
+* From: https://cygwin.com/install.html download: https://cygwin.com/setup-x86_64.exe
 * installation options:
 
 |Feature|Action|Notes|
