@@ -26,7 +26,7 @@ git config --global user.name "ferng001"
 git config --global user.email ferng001@gmail.com
 git config --global core.autocrlf input
 git config --global credential.helper cache
-#simply delete C:\Users\fernandog\Documents\runtime_data\gradle\gradle.properties to reset credentials
+git config --global push.default simple
 
 #set up proxy
 export http_proxy=fernandog:myPassword@10.1.10.15:8080
