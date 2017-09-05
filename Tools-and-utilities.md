@@ -20,6 +20,8 @@ task parameters  /dir C:\Users\ferng\Documents
 ```
 * Startup | Specified named task : Bash::Git bash
 * Configure Work PC/Proxy and clone remote repository down
+* Solarized theme
+* Change conemu startup directory to the same directory
 
 # Comms
 ## TcpMon
