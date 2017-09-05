@@ -120,21 +120,22 @@ Yet another build tool, you can never have too many.
 cmd
 mkdir vagrant
 cd vagrant
-vagrant init precise32 http://files.vagrantup.com/precise32.box
+vagrant init ubuntu/trusty64
+vagrant box add ubuntu/trusty64
+vagrant up
+vagrant destroy
 vagrant up
 ```
+
+* putty to localhost 2222 using vagrant/vagrant
+
 
 ## Docker
 * install vagrant if necessary
 * install git: http://git-scm.com/downloads (Windows only)
 * install docker: git clone https://github.com/dotcloud/docker.git
 
-* Configure vagrant (only on Windows, and only following a new installation):
 ```bash
-vagrant up
-vagrant halt    # to clear out some gunk
-vagrant up
-    
 #copy / create Dockerfile and run the command:
 sudo docker build -t sporting/rabbitmq .
 #to create the container we will use from now on as our test instance of rabbitmq.
