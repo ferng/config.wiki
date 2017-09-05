@@ -2,6 +2,13 @@
 Most common build tool for Java now days, luckily they're ditching XML now so it might be less clonky.
 
 ## Configure environment
+* Path
+```
+%M2_HOME% = <maven dir>
+%M2% = %M2_HOME%\bin
+add to PATH	%M2%\bin
+```
+
 * Maven
 ```xml
 vi ../../bin/apache-maven-3.2.1/conf/settings.xml
@@ -100,6 +107,7 @@ Yet another build tool, you can never have too many.
     * Default settings prov: point to conf settings.xml
     * Maven path
     * Maven project: ```-Xms256m -Xmx512m -Dmaven.repo.local=<local repo>```
+
 
 # Vagrant and Docker
 ## Vagrant
