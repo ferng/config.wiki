@@ -118,6 +118,13 @@ sudo service tomcat stop
 sudo service tomcat start
 ```
 
+## If running in vagrant, edit vagrant file and add
+```bash
+config.vm.network "forwarded_port", guest: 8080, host: 8888
+config.vm.network "forwarded_port", guest: 2376, host: 2376
+config.vm.network "forwarded_port", guest: 8787, host: 8787
+```
+
 ## Configure SSL
 ```bash
 #Create certificates
