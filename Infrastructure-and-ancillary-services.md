@@ -49,15 +49,22 @@ cd /home/fern/bin/jboss-as-7.1.1.Final/bin
 * download Tomcat: http://www.mirrorservice.org/sites/ftp.apache.org/tomcat/tomcat-7/v7.0.42/bin/apache-tomcat-7.0.42.tar.gz
 
 ```bash
-#as fern
-cd ~/bin
-cp /home/fern/Downloads/apache-tomcat-7.0.42.tar.gz .
-md5sum apache-tomcat-7.0.42.tar.gz
-tar -zxvf apache-tomcat-7.0.42.tar.gz
-rm apache-tomcat-7.0.42.tar.gz
+sudo groupadd tomcat
+sudo useradd -s /bin/false -g tomcat -d /opt/tomcat tomcat
+cd ~
+wget http://mirrors.ukfast.co.uk/sites/ftp.apache.org/tomcat/tomcat-8/v8.0.30/bin/apache-tomcat-8.0.30.tar.gz
+
+sudo mkdir /opt/tomcat
+sudo tar xvf apache-tomcat-8*tar.gz -C /opt/tomcat --strip-components=1
+cd /opt/tomcat
+sudo chgrp -R tomcat conf
+sudo chmod g+rwx conf
+sudo chmod g+r conf/*
+sudo chown -R tomcat webapps temp logs work conf
+sudo chmod -R 777 webapps work temp logs conf
 
 vi ~/.profile
-CATALINA_HOME=/home/fern/bin/apache-tomcat-7.0.42
+CATALINA_HOME=/opt/tomcat
 export CATALINA_HOME
 ```
 
@@ -73,10 +80,42 @@ vi tomcat-users.xml
 <user username="antadmin" password="password" roles="manager-script"/>
 ```
 
-## Commands
+## Demon
 ```bash
-$CATALINA_HOME/bin/catalina.sh start
-$CATALINA_HOME/bin/catalina.sh stop
+sudo vi /etc/init/tomcat.conf
+		
+description "Tomcat Server"
+
+  start on runlevel [2345]
+  stop on runlevel [!2345]
+  respawn
+  respawn limit 10 5
+
+  setuid tomcat
+  setgid tomcat
+
+  env JAVA_HOME=/usr/lib/jvm/java-8-oracle/
+  env CATALINA_HOME=/opt/tomcat
+
+  # Modify these options as needed
+  env JAVA_OPTS="-Djava.awt.headless=true -Djava.security.egd=file:/dev/./urandom -Xdebug -Xrunjdwp:transport=dt_socket,address=8787,server=y,suspend=n"
+  env CATALINA_OPTS="-Xms512M -Xmx1024M -server -XX:+UseParallelGC"
+```
+
+## Start / Stop
+```bash
+sudo exec $CATALINA_HOME/bin/catalina.sh run
+
+# cleanup temp directory after stop
+post-stop script
+rm -rf $CATALINA_HOME/temp/*
+end script
+		
+sudo initctl reload-configuration
+sudo initctl start tomcat
+
+sudo service tomcat stop
+sudo service tomcat start
 ```
 
 ## Configure SSL
