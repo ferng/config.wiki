@@ -251,3 +251,22 @@ RightClickAction=paste
 |-------|------|
 |<SPACE>|start block, move, then <SPACE> to end block|
 |<CTRL+A> + ]|paste block|
+
+
+# Raspberry Pi
+## Headless
+pi / raspberry
+
+enable ssh
+sudo raspi-config
+Interfacing Options
+ssh # to enable ssh server
+
+## Mongodb
+ sudo service mongodb start
+
+## Node
+sudo apt-get update
+sudo apt-get install gcc-4.8 g++-4.8
+wget http://node-arm.herokuapp.com/node_latest_armhf.deb
+sudo dpkg -i node_latest_armhf.deb
