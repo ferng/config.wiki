@@ -5,7 +5,7 @@ I had too much grief with STS, it stomped all over my repositories (filling them
 * Download: http://www.oracle.com/technetwork/java/javase/downloads/index.html
 * Set up path
 ```
-%JAVA_HOME%	= C:\Program Files\Java\jdk1.8.0_66
+%JAVA_HOME% = C:\Program Files\Java\jdk1.8.0_66
 add to PATH = %JAVA_HOME%\bin
 ```
 
