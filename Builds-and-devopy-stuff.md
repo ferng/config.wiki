@@ -126,14 +126,41 @@ vagrant up
 vagrant destroy
 vagrant up
 ```
-
 * putty to localhost 2222 using vagrant/vagrant
 
-
 ## Docker
+### Installation
 * install vagrant if necessary
 * install git: http://git-scm.com/downloads (Windows only)
 * install docker: git clone https://github.com/dotcloud/docker.git
+```bash
+sudo apt-get update
+sudo apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 58118E89F3A912897C070ADBF76221572C52609D
+sudo vim /etc/apt/sources.list.d/docker.list
+deb https://apt.dockerproject.org/repo ubuntu-trusty main
+sudo apt-get update
+sudo apt-get install docker-engine
+mkdir docker
+cd docker
+
+#new image
+sudo docker pull ubuntu
+```
+
+### Docker usage
+```bash
+# docker commands
+sudo docker images		#list images
+sudo docker ps			#list containers
+
+# start docker daemon
+sudo docker daemon -H tcp://0.0.0.0:2376
+sudo docker run -i -t ubuntu /bin/bash #log into docker
+
+# add tomcat
+sudo docker pull tomcat
+sudo docker run -it --rm -p 8888:8080 tomcat:8.0
+```
 
 ```bash
 #copy / create Dockerfile and run the command:
