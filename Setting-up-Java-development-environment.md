@@ -41,17 +41,35 @@ rm javafx-*-apidocs.zip
 ## Configuration
 |Item|Value|
 |----|-----|
-|Editor > General > Breadcrumbs|Off|
+|Appearance & Behaviour > Appearance > Animate Windows |Off|
+|Editor > Code Style > Scheme|Fern|
+|Editor > Code Style > Right Margin|120|
+|Editor > General > Rich Text Copy|Off|
 |Editor > General > Code Folding|All Off|
+|Editor > General > Appearance > Show Breadcrumbs|Off|
 |Editor > General > Appearance > Show parameter name hints|Off|
-|Editor > Font|Consolas|
 |Editor > File and Code Templates|Remove all headers|
-|Plugins|jk|
 |Tools > Web Browsers|Chrome|
-|Appearance & Behaviour > Keymap > Tool Windows > Maven Projects|Alt+0|
-|Appearance & Behaviour > Keymap > Main Menu > Window > Editor Tabs > Split Horizontally|Ctrl+Alt+Slash|
-|Appearance & Behaviour > Keymap > Main Menu > Window > Editor Tabs > Unsplit|Ctrl+Alt+Shift+Slash|
+|Keymap > Tool Windows > Maven Projects|Alt+0|
+|Keymap > Other > New Folder|Ctrl+N|
+|Keymap > Other > New File|Ctrl+N|
+|Keymap > Main Menu > Build > Build Artifacts|
+|Keymap > Tool Windows > Maven Projects|Alt+0|
+|Keymap > Tool Windows > Maven Projects|Alt+0|
+|Keymap > Main Menu > Window > Editor Tabs > Split Horizontally|Ctrl+Alt+Slash|
+|Keymap > Main Menu > Window > Editor Tabs > Unsplit|Ctrl+Alt+Shift+Slash|
 
+## Import Layouts
+|Editor > Code Style > Java > Imports|
+|--|
+|import all other imports|
+|blank|
+|javax.*|
+|java.*|
+|blank|
+|com.thecrunchycorner.*|
+|blank|
+|static all other imports|
 
 ## Hot Deployment
 ```
