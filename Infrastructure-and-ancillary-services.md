@@ -126,6 +126,7 @@ config.vm.network "forwarded_port", guest: 8787, host: 8787
 
 # if deploying to local windows instance
 config.vm.synced_folder "webapps/", "/opt/tomcat/webapps"
+on host crate folder vagrant/webapps
 ```
 
 ## Configure SSL
