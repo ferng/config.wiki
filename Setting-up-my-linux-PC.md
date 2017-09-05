@@ -46,10 +46,12 @@ usermod -a -G sudo fern
 * Settings > WorkSpaces
 * Download xcfe configuration files
 
+
 # Hardware
 ## Alsa
 * Install alsa mixer
 * Increase surround / headphone volume
+
 
 # Samba
 ## Install Samba and set up drives
