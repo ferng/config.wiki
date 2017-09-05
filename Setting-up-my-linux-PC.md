@@ -10,6 +10,7 @@ A few bits of build config and general commands to set up the system and access 
 |8 Gb|Backup|Logical - Not Mounted||/dev/sda5|
 |32 Gb|Minimal Linux partition|Primary - Not Mounted|-|
 
+
 # Security
 ## Firewall
 ```bash
@@ -29,6 +30,7 @@ less ufw.log
 apt-get install sudo
 usermod -a -G sudo fern
 ```
+
 
 # XCFE
 ## Configuration
@@ -71,6 +73,7 @@ sudo mount -t cifs -o uid=1000 //192.168.2.1/hd-lbu2 /media/belkin
 sudo mount -t cifs -o uid=1000 //192.168.2.1/pendrive /media/pendrive
 ```
 
+
 # House Keeping
 ## Create rescue USB disk
 * Go to: http://www.debian.org/CD/live/
@@ -94,6 +97,7 @@ cp /mnt/sda7/bin/backup*.sh .
 ./backupFull.sh
 ```
 
+
 # Environment
 ## File system
 * Disable fschk on /tmp
@@ -105,6 +109,7 @@ sudo tune2fs -c -1 /dev/sda11
 ```bash
 sudo apt-get install ntp
 ```
+
 
 # Google Chrome
 ## Installation
@@ -183,6 +188,7 @@ grep fern *
 
 #delete the file that shows up
 ```
+
 
 # Screen
 ## Installation
@@ -265,7 +271,7 @@ Interfacing Options
 ssh # to enable ssh server
 
 ## Mongodb
- sudo service mongodb start
+sudo service mongodb start
 
 ## Node
 sudo apt-get update
