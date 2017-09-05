@@ -6,7 +6,7 @@ Most common build tool for Java now days, luckily they're ditching XML now so it
 ```
 %M2_HOME% = <maven dir>
 %M2% = %M2_HOME%\bin
-add to PATH	%M2%\bin
+add to PATH %M2%\bin
 ```
 
 * Maven
