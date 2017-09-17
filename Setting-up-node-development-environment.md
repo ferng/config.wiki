@@ -19,3 +19,11 @@ npm list -g --depth=0
 git init
 npm init
 ```
+
+# Visual Studio Code
+## Settings Synchronisation
+* Install Syncing
+```
+upload
+download
+```
