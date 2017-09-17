@@ -21,7 +21,7 @@ npm init
 ```
 
 # Visual Studio Code
-## Settings Synchronisation
+## Settings
 * Install Syncing
 ```
 upload
