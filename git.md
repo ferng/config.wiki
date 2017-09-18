@@ -140,14 +140,14 @@ git clean -n
 git clean -f
 ```
 
-## Pull reuqests
+## Pull requests
 * Create branch for change
 * Create pull request comparing new branch with original branch
 ```bash
 git fetch origin
 git checkout -b new_branch origin/new_branch
-git merge master
 
+git merge master
 git checkout master
 git merge --no-ff new_branch
 git push origin master
