@@ -138,6 +138,10 @@ git reset --hard HEAD
 git clean -n
 #clean it up
 git clean -f
+
+#reset working head to remote
+git fetch origin
+git reset --hard origin/master
 ```
 
 ## Pull requests
