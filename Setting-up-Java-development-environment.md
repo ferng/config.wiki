@@ -50,6 +50,7 @@ rm javafx-*-apidocs.zip
 |Appearance & Behaviour > Appearance > Animate Windows |Off|
 |Editor > Code Style > Scheme|Fern|
 |Editor > Code Style > Right Margin|120|
+|Editor > Code Style > Line Separator for new files|Unix and OSX (\n)|
 |Editor > General > Rich Text Copy|Off|
 |Editor > General > Code Folding|All Off|
 |Editor > General > Appearance > Show Breadcrumbs|Off|
