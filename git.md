@@ -141,14 +141,19 @@ git clean -f
 ```
 
 ## Pull requests
+* Fork project into my repo
 * Create branch for change
-* Create pull request comparing new branch with original branch
 ```bash
 git fetch origin
 git checkout -b new_branch origin/new_branch
-
+```
+* Make changes
+```bash
+git pull --rebase main master     # update with other changes from their repo
+git rebase --continue             # if you need to fix any conflicts
 git merge master
 git checkout master
 git merge --no-ff new_branch
 git push origin master
 ```
+* Create pull request comparing my branch with their branch
