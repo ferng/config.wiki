@@ -26,6 +26,12 @@ mvn archetype:generate -DgroupId=com.thecrunchycorner.pricebox -DartifactId=pric
 
 ## Goals
 ```bash
+#test a package
+mvn test -Dtest=com.thecrunchycorner.lmax.msgstore.*
+
+#run a single test
+mvn test -Dtest=com.thecrunchycorner.lmax.msgstore.BufferPutWrappingTest
+
 #validate the project is correct and all necessary information is available
 mvn validate
 
