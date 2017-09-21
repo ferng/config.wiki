@@ -24,7 +24,7 @@
 * **Configuration:** ssh, linux, windows.
 * **Usage:** commits, merges, rebase.
 
-[Builds and devopy crap](Builds-and-devopy-stuff)
+[Builds and devopy stuff](Builds-and-devopy-stuff)
 * **Application build and deploymentdeployment:** Ant, maven, jenkins, javadoc
 * **Environment:** Vagrant and Docker.
 
