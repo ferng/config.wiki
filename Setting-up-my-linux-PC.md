@@ -262,6 +262,11 @@ RightClickAction=paste
 
 
 # Raspberry Pi
+## Install Raspbian
+* Download Raspbian
+* Format SD with SD Formatter
+* write image win32 disk manager
+
 ## Headless
 ```
 enable ssh
