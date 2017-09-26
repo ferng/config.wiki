@@ -280,6 +280,9 @@ ssh # to enable ssh server
 
 ## Mongodb
 ```
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get install mongodb-server
 sudo service mongodb start
 ```
 
