@@ -267,13 +267,16 @@ RightClickAction=paste
 * Format SD with SD Formatter
 * write image win32 disk manager
 
-## Headless
+## Headless complex
 ```
 enable ssh
 sudo raspi-config
 Interfacing Options
 ssh # to enable ssh server
 ```
+
+## Headless simple
+* Add a file with the name ssh to the root directory on the sd card
 
 ## Mongodb
 ```
