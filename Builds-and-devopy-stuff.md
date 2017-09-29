@@ -4,9 +4,9 @@ Most common build tool for Java now days, luckily they're ditching XML now so it
 ## Configure environment
 * Path
 ```
-%M2_HOME% = <maven dir>
-%M2% = %M2_HOME%\bin
-add to PATH %M2%\bin
+M2_HOME = <maven dir>
+M2 = %M2_HOME%\bin
+add %M2% to path
 ```
 
 * Maven
