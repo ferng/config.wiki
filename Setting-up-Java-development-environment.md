@@ -11,15 +11,9 @@ add to PATH = %JAVA_HOME%\bin
 
 ## Install Linux
 ```bash
-#as root
-vi \etc\apt\sources.list
-
-# Debian Unofficial
-deb http://ftp.uk.debian.org/debian/ squeeze main contrib non-free
-
-apt-get update
-apt-cache search java8
-apt-get install sun-java8-jdk
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt-get update
+sudo apt-get install oracle-java9-installer
 ```
 
 ## Install Java Documentation
