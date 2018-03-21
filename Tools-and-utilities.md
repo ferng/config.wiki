@@ -9,7 +9,7 @@ HOME = C:\Users\ferng\Documents
 * install gitbash
 * install conemu
 
-## Configure conemu shells
+### Configure conemu shells
 ```bash
 Shells::cmd
 hotkey	ALT + 1
@@ -24,7 +24,7 @@ task parameters  /dir C:\Users\ferng\Documents
 * Change conemu startup directory to the same directory
 
 
-## Configure gitbash home directory
+### Configure gitbash home directory
   * Goto C:\Program Files\Git\etc\.profile
   * Edit .profile to point to the desired home directory
   * Move existing .gitconfig to new home directory
