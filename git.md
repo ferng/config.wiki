@@ -7,15 +7,6 @@ Thank goodness Linus came up with Git, cvs, was alright, SVN was definitely top 
 apt-get install git
 ```
 
-# Gitbash
-* Download gitbash
-* Checkout as windows commit as unix (windows dev)
-* Update home directory
-  * Goto C:\Program Files\Git\etc\.profile
-  * Edit .profile to point to the desired home directory
-  * Move existing .gitconfig to new home directory
-
-
 # Config
 ## General config
 ```bash
