@@ -1,12 +1,5 @@
 Thank goodness Linus came up with Git, cvs, was alright, SVN was definitely top heavy, merging branches, eurgh. Now, don't get me wrong you can cock up with Git, but it's also very easy to fix it when you do.
 
-# Installation
-## Straightforward
-```bash
-#as root
-apt-get install git
-```
-
 # Config
 ## General config
 ```bash
