@@ -8,8 +8,8 @@ HOME = C:\Users\ferng\Documents
 
 * install gitbash
 * install conemu
-* configure shells
 
+## Configure conemu shells
 ```bash
 Shells::cmd
 hotkey	ALT + 1
@@ -22,6 +22,12 @@ task parameters  /dir C:\Users\ferng\Documents
 * Configure Work PC/Proxy and clone remote repository down
 * Solarized theme
 * Change conemu startup directory to the same directory
+
+
+## Configure gitbash home directory
+  * Goto C:\Program Files\Git\etc\.profile
+  * Edit .profile to point to the desired home directory
+  * Move existing .gitconfig to new home directory
 
 # Comms
 ## TcpMon
