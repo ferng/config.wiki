@@ -341,7 +341,10 @@ curl -H "Content-Type: application/json" -X POST http://localhost:6373/agents/st
 ## Redeploy Integration
 ```bash
 fabric:container-stop defaultIntegration1
-fabric:container-add-profile  defaultIntegration1 fusebox-app.enquiry
+fabric:container-remove-profile defaultIntegration1 fusebox-application.enquiry
+fabric:container-start defaultIntegration1
+fabric:container-stop defaultIntegration1
+fabric:container-add-profile  defaultIntegration1 fusebox-application.enquiry
 fabric:container-start defaultIntegration1
 ```
 
