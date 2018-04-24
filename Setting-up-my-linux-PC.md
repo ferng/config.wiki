@@ -49,10 +49,23 @@ usermod -a -G sudo fern
 * Download xcfe configuration files
 
 # Ubuntu Unity
-## Display
+## Resize Display
 ```bash
 gsettings set org.gnome.desktop.interface scaling-factor 1
 ```
+
+
+## Cleaner applicaton switcher
+* install compizconfig
+```bash
+sudo apt-get install compizconfig-settings-manager compiz-plugins-extra
+```
+* Search for ubuntu unity plugin
+* In switcher tab and disable everything
+* Search for Application Switcher (under window management or try Static Application switcher)
+* In general tab disable Icon (ugly icons off)
+* Enable application switcher (left panel)
+
 
 # Hardware
 ## Touchpad
