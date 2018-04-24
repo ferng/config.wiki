@@ -48,8 +48,46 @@ usermod -a -G sudo fern
 * Settings > WorkSpaces
 * Download xcfe configuration files
 
+# Ubuntu Unity
+## Display
+```bash
+gsettings set org.gnome.desktop.interface scaling-factor 1
+```
 
 # Hardware
+## Touchpad
+### Configure
+```bash
+# display devices
+cat /proc/bus/input/devices
+
+cd /etc/X11/xorg.conf.d
+vi 51-synaptics.conf
+
+# add this section
+section "InputClass"
+Identifier "touchpad ignore SynPS/2 Synaptics duplicate"
+MatchProduct "SynPS/2 Synaptics TouchPad" 
+Option "Ignore" "on" 
+EndSection
+
+#restart xorg
+sudo systemctl restart lightdm
+```
+
+### Control
+```bash
+#disable if using mouse
+gsettings set org.gnome.desktop.peripherals.touchpad send-events disabled-on-external-mouse
+
+#enable touchpad back on
+gsettings set org.gnome.desktop.peripherals.touchpad send-events enabled
+
+#switch it off altogether
+gsettings set org.gnome.desktop.peripherals.touchpad send-events disabled
+```
+
+
 ## Alsa
 * Install alsa mixer
 * Increase surround / headphone volume
