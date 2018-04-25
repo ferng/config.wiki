@@ -79,3 +79,23 @@ putty -load scd11 relmgmt@dfsfd-scd11-web-01.stag.mine.net -L 20180:localhost:48
 putty -load scd11 relmgmt@fdsfsd-scd11-web-01.stag.mine.net -L 20064:localhost:20064
 ssh -f fern@dsadsa-cd01-int-01-avip -L20064:localhost:4848 -N
 ```
+
+# Unix
+## curl
+```bash
+# test an endpoint (if telnet is not available)
+curl -G srv999.xxx.xx.int:1571
+curl test-cp-xxxx-scan.xxx.xx.int:1570
+
+# get some big file to view
+curl -G http://logs-xxx.xxxx.xx.int/logs_uv999/cdp-xx/cdp-xx_1.log | less
+
+#ping an endpoint to do something
+curl -X POST http://localhost:7822/esub-log-app/xxxxx/xxxxx/
+```
+
+## scp
+```bash
+copy a remote file to local
+scp user@xxxx23.xxx.xx.int:/u01/upload/remote_file.war local_file.war
+```
