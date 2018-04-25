@@ -96,6 +96,25 @@ curl -X POST http://localhost:7822/esub-log-app/xxxxx/xxxxx/
 
 ## scp
 ```bash
-copy a remote file to local
+# copy a remote file to local
 scp user@xxxx23.xxx.xx.int:/u01/upload/remote_file.war local_file.war
+```
+
+## openssl
+```bash
+# test an endpoint
+openssl s_client -connect ft19-3v.monitise.eu:443 -key 3v_it.key
+```
+
+## snoop
+```bash
+# listen to traffic
+snoop -digb1376002 -o noUrlActivitity.cap  -x tcp port 8443
+```
+
+## files
+```
+update dates
+touch -t 201303111152 integrationserver-billdesk-server-1.29
+find ./ -exec touch -t 201303111152 {} \;
 ```
