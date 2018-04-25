@@ -353,7 +353,7 @@ fabric:container-start defaultIntegration1
 osgi:shutdown
 ```
 
-# Wblogic
+# Weblogic
 ## Management
 ```
 C:\base_domain\startWebLogic.cmd
