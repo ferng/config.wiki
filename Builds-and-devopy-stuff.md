@@ -24,6 +24,12 @@ vi ../../bin/apache-maven-3.2.1/conf/settings.xml
 mvn archetype:generate -DgroupId=com.thecrunchycorner.pricebox -DartifactId=pricebox -DarchetypeArtifactId=maven-archetype-webapp -DinteractiveMode=false
 ```
 
+## Info
+```bash
+# show dependency tree
+mvn dependency:tree
+```
+
 ## Goals
 ```bash
 #test a package
@@ -31,6 +37,12 @@ mvn test -Dtest=com.thecrunchycorner.lmax.msgstore.*
 
 #run a single test
 mvn test -Dtest=com.thecrunchycorner.lmax.msgstore.BufferPutWrappingTest
+
+#don't run tests
+mvn install -DskipTests
+
+#don't even compile them!!
+mvn install -Dmaven.test.skip=true
 
 #validate the project is correct and all necessary information is available
 mvn validate
