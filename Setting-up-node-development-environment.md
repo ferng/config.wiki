@@ -5,6 +5,8 @@ I must admit I like node better, it's more like proper programming, instead of m
 ```bash
 npm config set proxy http://fernandog:myPassword@10.1.10.15:8080
 npm config set https-proxy http://fernandog:myPassword@10.1.10.15:8080
+npm config set strict-ssl false
+
 ```
 
 # Package Management
