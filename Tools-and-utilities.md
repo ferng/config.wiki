@@ -103,7 +103,7 @@ scp user@xxxx23.xxx.xx.int:/u01/upload/remote_file.war local_file.war
 ## openssl
 ```bash
 # test an endpoint
-openssl s_client -connect ft19-3v.monitise.eu:443 -key 3v_it.key
+openssl s_client -connect xx29-3v.xxxxxxx.eu:443 -key 3v_it.key
 ```
 
 ## snoop
