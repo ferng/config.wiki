@@ -172,21 +172,9 @@ openssl pkcs12 -in Movida_Contakt.pfx -out fern.pem -nodes
 openssl s_client -connect localhost:443 -ssl3 -cert fern.pem
 
 #test endpoints
-openssl s_client -connect ft19-3v.monitise.eu:443 -key 3v_it.key
+openssl s_client -connect localhost:443 -key 3v_it.key
 curl --anyauth --post301 https://localhost:17143//fernWebService/fws
 curl -k --ssl --post301 https://localhost:17143//fernWebService/fws
-```
-
-#Unix
-## Comms
-```bash
-snoop -digb1376002 -o noUrlActivitity.cap  -x tcp port 8443
-```
-
-## Files
-```bash
-touch -t 201303111152 integrationserver-billdesk-server-1.29
-find ./ -exec touch -t 201303111152 {} \;
 ```
 
 ## Email
