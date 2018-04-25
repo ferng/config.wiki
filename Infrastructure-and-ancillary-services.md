@@ -352,3 +352,12 @@ fabric:container-start defaultIntegration1
 ```
 osgi:shutdown
 ```
+
+# Wblogic
+## Management
+```
+C:\base_domain\startWebLogic.cmd
+C:\base_domain\bin\startNodeManager.cmd
+C:\base_domain\bin\stopNodeManager.cmd
+C:\base_domain\bin\stopWebLogic.cmd
+```
