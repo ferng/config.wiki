@@ -99,17 +99,27 @@ git checkout -f
 git pull origin <branch>
 
 #delete remote branch
+git push origin :feature/test
 git push origin --delete core-project
 
 #delete local branch
 git branch -D branch
 ```
 
+## Tags
+```bash
+#delete tags
+git tag -d v1.1.0-RC2
+git push --delete origin v1.1.0-RC2
+
+#add tags
+git tag -a v1.1.0-RC2 -m "v1.1.0-RC2"
+git push --tags
+git tag -a v1.1.0-RC2 -m "v1.0.1-RC2" acaf399637b29b754da0724d86
+
+
 ## Commits
 ```bash
-#tag a version
-git tag -l 'v1.4.2.*'
-
 #differences between current and last commit
 git diff
 
