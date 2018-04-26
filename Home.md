@@ -33,7 +33,7 @@
 [Set up Db, JMS server, infrastructure, etc](Infrastructure-and-ancillary-services)
 * **Supporting Applicatons:** ActiveMq, The Grinder
 * **Databases:** Hsqldb, Mongo
-* **App servers:** jboss, tomcat.
+* **App servers:** jboss, tomcat, weblogic.
 
 [SQL, keystores, email](Sql-Scripts,-java-keystores,-email)
 * **SQL:** Oracle, MsSQL
