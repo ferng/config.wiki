@@ -18,6 +18,7 @@
 [General utilities that make life a bit easier](Tools-and-utilities)
 * **General:** conEmu.
 * **Comms:** tcpMon, putty.
+* **Unix:** command line.
 
 # Dev Stuff
 [Git](git)
