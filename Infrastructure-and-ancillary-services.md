@@ -362,7 +362,7 @@ C:\base_domain\bin\stopNodeManager.cmd
 C:\base_domain\bin\stopWebLogic.cmd
 ```
 
-## Debuging
+## Debugging
 Add this to the server start arguments
 ```
 -Dweblogic.debug.DebugHttp=true
