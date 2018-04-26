@@ -85,23 +85,23 @@ ssh -f fern@dsadsa-cd01-int-01-avip -L20064:localhost:4848 -N
 
 |shell type|environment settings in this order|
 |----------|----------------------------------|
-|**interactive login shell (or non-interactive --login shell)**|```/etc/profile```|
-||```~/.bash_profile```|
-||```~/.bash_login```|
-||```~/.profile```|
+|**interactive login shell (or non-interactive --login shell)**|`/etc/profile`|
+||`~/.bash_profile`|
+||`~/.bash_login`|
+||`~/.profile`|
 |||
-|**interactive non-login shell**|```~/.bashrc```|
+|**interactive non-login shell**|`~/.bashrc`|
 |||
 |**shell scripts**|check BASH_ENV|
 |||
-|**started as sh interactive login shell (or non-interactive --login shell)**|```/etc/profile```|
-||```~.profile```|
+|**started as sh interactive login shell (or non-interactive --login shell)**|`/etc/profile`|
+||`~.profile`|
 |||
 |**interactive non-login shell**|check ENV|
 |||
 |**as posix - interactive non-login shell**|check ENV|
 |||
-|**connected via rshd or sshd**|```~/.bashrc```|
+|**connected via rshd or sshd**|`~/.bashrc`|
 |||
 |**started with group id not equal to real user group id**|No start up files|
 
