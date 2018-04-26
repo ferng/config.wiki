@@ -361,3 +361,19 @@ C:\base_domain\bin\startNodeManager.cmd
 C:\base_domain\bin\stopNodeManager.cmd
 C:\base_domain\bin\stopWebLogic.cmd
 ```
+
+## Debuging
+Add this to the server start arguments
+```
+-Dweblogic.debug.DebugHttp=true
+-Dweblogic.debug.DebugHttpLogging=true
+-DDebugURLResolution=true
+-Dweblogic.debug.DebugWebAppModule=true
+-Dcom.sun.xml.ws.transport.http.HttpAdapter.dump=true
+-Dcom.sun.xml.ws.transport.http.client.HttpTransportPipe.dump=true
+-Dweblogic.debug.DebugHttpSessions=true
+-Dweblogic.debug.DebugReplication=true
+-Xdebug
+-Xnoagent
+-Xrunjdwp:transport=dt_socket,address=8498,server=y,suspend=n
+```
