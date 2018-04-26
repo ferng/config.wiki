@@ -34,7 +34,7 @@
 * **Databases:** Hsqldb, Mongo
 * **App servers:** jboss, tomcat.
 
-[Scripts, tools, database queries](Scripts,-command-line-bits,-database)
+[SQL, keystores, email](Sql-Scripts,-java-keystores,-email)
 * **SQL:** Oracle, MsSQL
 * **Java:** Keystores.
 
