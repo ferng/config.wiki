@@ -204,7 +204,7 @@ Walk through the project tree and all the usual stuff that happens on the left h
 |`F`|toggle display files|
 |`B`|toggle display bookmarks|
 |`q`|close nerdtree window|
-|`,m`|find file in project directory|
+|`,n`|find file in project directory|
 |`m`|manipulate nodes: add, delete, etc|
 
 
