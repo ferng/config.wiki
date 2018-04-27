@@ -1,0 +1,226 @@
+# vim vim vim vim
+
+I've always liked unix's ethos of having one tool to do one job rather than bloatware trying to do absoutely everything.
+
+I've also always liked the fact that you can do do everything through the keyboard without shifting my hand a yard to the right just to start a clicking session for something I can do by pressing a button, co-incidentally the keyboard is just a big collection of buttons and my hands are already there.
+
+Finding the ideal editor and the ideal keyboard is something that will keep me busy for ever I think, but considering the fact that as a developer all I really do is work on my keyboard editing text files I think that's understandable. Ok, there are a couple of other things I do, namely thinking about what I'm doing and scratching stuff out on a notepad with a pencil.
+
+
+## A few editors I've known
+
+### In the beginning...
+A long time ago my firm favourite was metacomco, and I think that helped developed a bias for clean, clutter-free text editors with a sensible number of commands
+I also used vi on a xenix machine around the same time.
+Then moving to Intel machines meant moving over to Borland and the superb Turbo Pascal and C devevelopment systems. A full IDE with simple keyboard commands.
+
+
+### More recent times
+Fast forward a few years and the language of choice is now Java (well, by that I mean that's what I get paid for). As clever as Java is it's a beast, with the amount of libraries, application servers, frameworks and all that XML all over the place a simple text editor won't cut it. Welcome to the world the massive IDEs.
+
+In the commercial world there are really only two choices, Intellij and Eclipse. I used Eclipse until I came across Intellij, when I saw how fast that was I made the switch, and you don't have to configure every plugin, and backing up the config is already in the menu (you don't need new funny accounts on some other service to do so) and you don't have to fish around with trying to figure out where a plug-in you use keeps it's config.
+
+### How I yearn for simpler times
+As I work commercially with Java I see on a day-to-day basis how some of the fun inherent in my profession gets sucked by silly things like class plath issues, nexus config issues and environment issues. I certainly don't want to play around with a weblogic server in my free time.
+
+So when I'm off the clock I choose smaller languages with a small footprint, if it doesn't compile in a few seconds and run on my little raspberry home server I won't touch it. So I end up playing with java script (OK I use that a lot at work too but only for the front end), c or python.
+
+And although you can use Intellij, or pycharm or Eclipse for that it's over kill.
+
+A couple of years ago I came across Atom and Visual Studio Code at the same time when I started playing with Node js for a big chunk of my free time. Having tried both VSCode was a clear winner, much faster and very clean. Roll forward a few years and there's now quite a bit of clutter in VSCode, the proliferation of icons everywhere for something as simple as file types was the first indication of it loosing some of it's edge.
+
+Then I got a new PC and thought "ew! I don't want to clutter it all up with tons of junk" to that end I started looking at options. Luckily as it was a Unix box I was spoilt for choice, but the way forward was clear, having used vim for editing stuff directly on hosts, editing commit messages and a myriad of other little tasks I was quite happy to give that a go; also with it being something I getting on for 30 years ago suited me.
+
+
+## Plain VIM
+So here we go, I want to use the same tools for personal and professional projects. But I don't want to have a myriad of editors and toolsets for each specific language I use. So it's settled then:
+
+* Intellij for java - there's no way round it java and it's projects are massive nests of dependencies and easy navigation is crucial.
+* Vim for eveything else.
+
+Now, I know I both vim 8.0 and neoVim add a whole bunch of new features including async processirng which is something plug-ins can benefit from. In case you're interested that means plug-ins are able to run in the background without affecting any work you are currently doing, certainly not freezing the fron-end.
+
+If all I used was my unix laptop I would just upgrade and use that. Unfortunately some of my clients prefer that I use their equipment and infrastructure, in fact most of my clients do, I've only ever come across two that had a BYO policy, this means using Windows. What's worse it's without without admin rights!!!, this means I'm pretty restricted on the tools and OS I can use.
+
+### Gitbash to the rescue
+In the past cygwin was my go to windows bash shell, now of course, if my client has windows 10 I might be able to get Ubuntu running on that, but that's not normally the case. Instead I rely on gitbash, I'm gonna have to use it anyway as most places use Github or have Stash running within their infrastructure. So if it's not already there I can easily justify installing it on the PC. Gitbash comes with vim 7.4 (which is also what comes by default on Ubuntu), as a result I always use that version of Vim.
+
+
+## Not so plain then 
+OK so, vim on it's own is a great text editor and combined with your bog standard unix tools you'll be able to do what a regular IDE will do. But you can make things even easier with a few plug ins and a few scripts to automate mundane stuff.
+
+### plug ins 
+Going down a level you can manage plugins manually (it actually only involves doing a git pull), but I don't know, it just feels right to use a plug-in manager, but I may infact decide to do it manually in the future. I'm currently using vim-plug as my plug-in manager, it's does one thing well, manage my plug-ins, additionally it will only load plug-ins when they are needed, so vim's start-up times don't suffer. For instance, I don't need jsx i a eslinter if I'm editing a .py file.
+
+To install it just run:
+
+```
+curl -fLo ~/.vim/autoload/plug.vim --create-dirs https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim
+```
+
+installing plug-ins simply involves editing a text file but, rather than copy and paste their user guide, you might aswell read it here:
+https://github.com/junegunn/vim-plug
+
+### what plug-ins
+As I decided to make the switch from VSccode to vim while I was working on a couple of node projects and a regular javascript front end one I've listed the plug-ins I use here, this will probably increase as I figure out I need new functionality or need to handle additional languages. These are the plug-ins I currently rely on:
+
+|plug in|purpose|
+|-------|-------|
+|https://github.com/scrooloose/nerdtree|file/project navigation|
+|https://github.com/majutsushi/tagbar|ctags navigation / display|
+|https://github.com/crusoexia/vim-monokai|a coulour theme I like, might change, might not|
+|https://github.com/godlygeek/tabular|for tabulating text, useful for parameterized tests|
+|https://github.com/pangloss/vim-javascript|syntax highlighting for javascript|
+|https://github.com/mxw/vim-jsx|syntax highlighting for jsx|
+|https://github.com/vim-syntastic/syntastic|so I can run eslint in vim|
+
+now, even though this only takes a few minutes to set up I'm not gonna waste them everytime I come across a new PC i need to use, I also want to avoid the case where a plug-in suddenly dissapears or is updated with new features that change the expected behaviour. I'll manually check every so often, but I don't want to find out on the first day with a new client and I can't even edit a text file cause a new version of a plug-in is a bit broken. So instead I have the whole caboodle set up and ready to be downloaded at:
+https://github.com/ferng/config
+
+
+## And a couple of unix tools
+My current setup relies on ctags for indexing the code, as you can tell by its name it originally tagged c code for easy cross referencing, but now it does a whole bunch of languages:
+https://github.com/universal-ctags/ctags
+I chose to build it from the latest version as it only takes a minute:
+
+```bash
+cd ctags
+./autogen.sh
+./configure
+make
+sudo make install
+```
+
+I also use ack, which is a faster and prettier grep, you don't need it, grep will work just aswell, all be it a bit slower:
+https://beyondgrep.com/
+
+
+
+## OK so how do I use any of it
+
+### some general vim stuff
+|Command|Action|
+|-------|------|
+|`F2`|turn paste on while in insert mode|
+|`CTRL-PGDN`|go to next tab|
+|`gt`|go to next tab|
+|`CTRL-PGUP`|go to previous tab|
+|`gT`|go to previous tab|
+|`:tabclose`|close current tab|
+|`:tabonly`|close all other tabs but this one|
+|`K`|find word under the cursor in all project files|
+|`:Find`|find term in all project files|
+|`:ccl`|close quick fix window|
+|`v`|select characters to then yank|
+|`yiw`|yank current word excluding trailing space|
+|`CTRL-O`|go to older position|
+|`CTRL-I`|go to newer position|
+|`:split`|windows horizontally|
+|`:only`|close other window|
+|`CTRL-w w`|jump to other window|
+
+
+### replace text
+|Command|Action|
+|-------|------|
+|`:s/foo/bar/`|replace foo with bar on this line|
+|`:s/foo/bar/g`|all instances of foo with bar on this line|
+|`:%s/foo/bar/g`|all instances on all lines|
+|`:5,12/foo/bar/g`|all instances on lines 5-12 inclusive|
+|`:'a,'bs/foo/bar/g`|all instances on all lines between marks inclusive|
+
+
+### marks - this will really change how you see vim and increase your productivity remendously
+|Command|Action|
+|-------|------|
+|`ma`|set mark 'a' in current buffer|
+|`mA`|set mark 'A' here across all buffers|
+|`\`a`|jump to line and column of mark|
+|`\'a`|jump to line of mark|
+|`d\`a`|delete between here and position of mark|
+|`d\'a`|delete between here and line of mark|
+|`c\`a`|change text between here and position of mark|
+|`c\'a`|change text between here and line of mark|
+|`y\`a`|yank text from here to position of mark|
+|`]\`|jump to next lower case mark|
+|`[\`|jump to previous lower case mark|
+|`:marks`|list all marks|
+|`\`.`|jump to previous change|
+|`\`"`|jump to last exited buffer|
+|`\`0`|last file edited when exited (1-9 will go back to previous files)|
+|`\`\``|jump to previous position|
+|`\'\'`|jump to previous line|
+|`:delmarks a`|delete mark a|
+|`:delmarks a-d`|delete marks: a, b, c, d|
+|`:delmarks xyz`|delete marks: x, y, z|
+|`:delmarks!`|delete all marks|
+
+
+### vim plug
+Just to check what plug-ins we have or to install a new one
+
+|Command|Action|
+|-------|------|
+|`CTRL-p`|display Current Plugin status then 'L' whatever one you want|
+
+
+### ctags
+Need to find that declaration, ctags to the rescue. You could configure vim to do this on save, or plonk in a githook to do it on pull and commit. I haven't bothered I'll run it as I go.
+```bash
+#run ctags in the shell for the current project
+ctags -R --exclude=.git --exclude=node_modules --exclude=package-lock.json
+```
+|Command|Action|
+|-------|------|
+|`CTRL-]`|jump to definition|
+|`CTRL-t`|jump back up|
+|`:tag /^asserts_*`|create list of tags starting with asserts|
+|`:ts`|shows the list|
+|`:tn`|go to next tag in list|
+|`:tp`|go to previous tag in list|
+|`:tf`|go to first tag in list|
+|`:tl`|go to last tag in list|
+|`F8`|display tagbar|
+
+
+### NERDTree - file navigation
+Walk through the project tree and all the usual stuff that happens on the left hand side on a regular IDE
+
+|Command|Action|
+|-------|------|
+|`CTRL-n`|toggle nerdTree navigator on and off|
+|`O	`|open directory recursively|
+|`X`|close directory recursively|
+|`t`|open file in a new tab and move focus to it|
+|`T`|open file in a new tab but retain forcu on nerdtree|
+|`:Bookmark <name>`|create bookmark <name>|
+|`:ClearAllBookmarks`|delete them all|
+|`D`|delete current bookmark|
+|`p`|jump to parent node|
+|`P`|jump to project root|
+|`CTRL-j`|jump to next sibling node|
+|`CTRL-k`|jump to previous sibling node|
+|`I`|toggle display hidden files|
+|`F`|toggle display files|
+|`B`|toggle display bookmarks|
+|`q`|close nerdtree window|
+|`,m`|find file in project directory|
+|`m`|manipulate nodes: add, delete, etc|
+
+
+## ESlint
+Syntastic runs the eslint stuff
+
+|Command|Action|
+|-------|------|
+|`CTRL-h`|run SyntasticCheck to run eslint and report any problems|
+
+
+## Tabular
+Tabulate text, useful to prettify parameterized tests, and that sort of thing
+
+|Command|Action|
+|-------|------|
+|`:Tabularize /,/r1c1l0`|tabularize text based on commas|
+|`:Tabularize /^[^,]*\zs,/r0c0l0`|tabularize text on the first comma only|
+|`:AddTabularPattern first_comma /^[^,]*\zs,/r0c0l0`|assign a name to a pattern // add to a .vim file|
