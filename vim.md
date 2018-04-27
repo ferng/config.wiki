@@ -192,7 +192,7 @@ Walk through the project tree and all the usual stuff that happens on the left h
 |`O	`|open directory recursively|
 |`X`|close directory recursively|
 |`t`|open file in a new tab and move focus to it|
-|`T`|open file in a new tab but retain forcu on nerdtree|
+|`T`|open file in a new tab but retain focus on nerdtree|
 |`:Bookmark <name>`|create bookmark <name>|
 |`:ClearAllBookmarks`|delete them all|
 |`D`|delete current bookmark|
