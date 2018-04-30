@@ -168,7 +168,7 @@ Just to check what plug-ins we have or to install a new one
 Need to find that declaration, ctags to the rescue. You could configure vim to do this on save, or plonk in a githook to do it on pull and commit. I haven't bothered I'll run it as I go.
 ```bash
 #run ctags in the shell for the current project
-ctags -R --exclude=.git --exclude=node_modules --exclude=package-lock.json --exclude=target --exclude=lib --exclude=dist
+ctags -R --exclude=.git --exclude=node_modules --exclude=package-lock.json --exclude=target --exclude=lib --exclude=dist --exclude build
 ```
 |Command|Action|
 |-------|------|
