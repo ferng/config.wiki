@@ -119,6 +119,12 @@ https://beyondgrep.com/
 |`:only`|close other window|
 |`CTRL-w w`|jump to other window|
 
+### sessions
+|Command|Action|
+|-------|------|
+|`:mksession session.vim`|save session|
+|`:so session.vim`|load session|
+|`vi -S session.vim`|start vim with that session|
 
 ### replace text
 |Command|Action|
