@@ -5,17 +5,21 @@ The features Java8 introduced would have mitigated some of the complexities I ha
 Around that time I came across an article by Martin Fowler on the [LMAX architecture](https://martinfowler.com/articles/lmax.html), I remember thinking that seemed like a much cleaner solution to the problem I had just spent a couple of months working on; so I set about building it in Java6 as I would have done for my client.
 
 Anyway, a few weeks ago I ordered my copy of [Joshua Bloch's Effective Java](https://www.amazon.co.uk/Effective-Java-Third-Joshua-Bloch/dp/0134685997), having read and re-read the previous version a number of times over the last few years I was looking forward to discovering a few (new to me) Java8 gems and learning more about Java9. Updating my old LMAX seemed like a good partner project to the book.
-<h4>SCOPE CREEP</h4>
+
+### SCOPE CREEP
 Let's pull down the code... oops!! it has been a while since I last looked at it! Let's read the tests to see what it does where... OK seems straightforward enough, but I think I over-engineered it, it could be simplified quite a bit. So... I could just upgrade it to Java9 as I would do if a client asked me to, but as it's my project I might as well refactor it and get rid of as much excess weight as possible.
 
 As I was already looking at the tests I figured I might as well start there, coverage was pretty good. I know! as I'm upgrading the app to Java8 before moving onto Java9 anyway why don't I upgrade to JUnit5 which is all new and shiny.
-<h4>TEST FRAMEWORK GLUTTONY</h4>
+
+### TEST FRAMEWORK GLUTTONY
 JUnit4 is a venerable workhorse. God only knows how many hundreds if not thousands of hours of endless re-builds/re-deployments/re-tests it has saved me over the years, never mind the amount of time I would have eaten up from the poor testers I pass my code onto; I really couldn't quantify it but it has taught me that I certainly couldn't do with out a solid unit testing framework.
 
 However, over the last few years I have been using Spock on a fairly regular basis and I must admit I do like its brevity, not only that, when it comes to peer reviews it really shines at allowing you to explain and prove that your tests really are based against the requirements on a CR ticket. Spock has a tidy little DSL -this is pretty much just groovy- it makes writing and reading tests a breeze.
-<h4>BREVITY</h4>
+
+### BREVITY
 Although I like the type safety Java gives me, and the endless red squgglies and bright red names Intellij throws up when working on a typical application, that's not something I ever relish dealing with when writing a unit test, specially as it's just going to test a single logical unit in a method or class and thats' at most a handful of lines in length. Luckily with Spock I don't have to deal with all that. As an example lets compare these two unit tests which exercise the same 'if' in a method:
-<pre>package com.thecrunchycorner.lmax.msgstore;
+```java
+package com.thecrunchycorner.lmax.msgstore;
 
 import static org.hamcrest.core.Is.is;
 import static org.junit.Assert.assertThat;
@@ -26,7 +30,7 @@ import org.junit.Before;
 import org.junit.Test;
 
 public class BufferPutWrappingTest {
-    private RingBufferStore&lt;Integer&gt; buffer;
+    private RingBufferStore<Integer> buffer;
     private int bufferSize = SystemProperties.getThresholdBufferSize());
 
     @Before
@@ -38,7 +42,7 @@ public class BufferPutWrappingTest {
     public void Test() {
         Integer testInt1 = 23;
 
-        for (int i = 0; i &lt; bufferSize; i++) {
+        for (int i = 0; i < bufferSize; i++) {
             buffer.set(i, new Integer(i));
         }
 
@@ -47,9 +51,12 @@ public class BufferPutWrappingTest {
         assertThat(buffer.get(bufferSize), is(testInt1));
         assertThat(buffer.get(0), is(testInt1));
     }
-}</pre>
+}
+```
+
 and now the same thing in Spock:
-<pre>import com.thecrunchycorner.lmax.services.SystemProperties
+```java
+import com.thecrunchycorner.lmax.services.SystemProperties
 import spock.lang.Specification
 
 class RingBufferPutWrappingSpec extends Specification {
@@ -57,11 +64,11 @@ class RingBufferPutWrappingSpec extends Specification {
     def 'test'() {
         given:
         def thresholdsize = SystemProperties.getThresholdBufferSize()
-        def buffer = new RingBuffer&lt;&gt;(thresholdsize)
+        def buffer = new RingBuffer<>(thresholdsize)
         def testInt1 = -1
 
         when:
-        for (int i = 0; i &lt; thresholdsize; i++) {
+        for (int i = 0; i < thresholdsize; i++) {
             buffer.set(i, i)
         }
         buffer.set(thresholdsize, testInt1)
@@ -70,27 +77,33 @@ class RingBufferPutWrappingSpec extends Specification {
         buffer.get(thresholdsize) == testInt1
         buffer.get(0) == testInt1
     }
-}</pre>
+}
+```
+
 So why is the second one shorter, well, we are missing:
-<ul>
- 	<li>some imports, namely the assertions and annotations</li>
- 	<li>the annotations themselves</li>
- 	<li>lots of extra methods</li>
-</ul>
+* some imports, namely the assertions and annotations
+* the annotations themselves
+* lots of extra methods
+
 And look at the assertions:
-<pre>assertThat(testUnitResult is(expectedResult))</pre>
+```java
+assertThat(testUnitResult is(expectedResult))
+```
 is pretty straightforward to read, but even here Spock is more concise:
-<pre>testUnitResult == expectedResult</pre>
+```java
+testUnitResult == expectedResult
+```
+
 Incidentally, the Spock test could have been made smaller by using a groovy loop construct but I'm not comparing languages just test scaffolding.
-<h4>BDD - SPOCK vs CUCUMBER</h4>
-But that's not the only difference, if you've ever used BDD to guide your tests you will recognise the familiar given-when-then structure. That's where the
-<pre>extends Specification</pre>
-comes from. BDD comes for free with Spock, you don't have to wrap all your unit tests with Cucumber, adding yet more scaffolding to the tests which simply ends up obscuring what your test does.
-<h4>PARAMETERIZED TESTS</h4>
+### BDD - SPOCK vs CUCUMBER
+But that's not the only difference, if you've ever used BDD to guide your tests you will recognise the familiar given-when-then structure. That's where the `extends Specification` comes from. BDD comes for free with Spock, you don't have to wrap all your unit tests with Cucumber, adding yet more scaffolding to the tests which simply ends up obscuring what your test does.
+
+### PARAMETERIZED TESTS
 Something else that Spock makes easier is writing parameterized tests:
 
 Let's start by seeing how we can achieve this in Junit, we start with a couple more annotations and an array:
-<pre>import static org.junit.Assert.assertEquals;
+```java
+import static org.junit.Assert.assertEquals;
 
 import java.util.Arrays;
 import java.util.Collection;
@@ -103,7 +116,7 @@ import org.junit.runners.Parameterized.Parameters;
 @RunWith(Parameterized.class)
 public class FibonacciTest {
     @Parameters
-    public static Collection&lt;Object[]&gt; data() {
+    public static Collection<Object[]> data() {
         return Arrays.asList(new Object[][] {
             { 0, 0 },
             { 1, 1 },
@@ -125,9 +138,12 @@ public class FibonacciTest {
     public void test() {
         assertEquals(fExpected, Fibonacci.compute(fInput));
     }
-}</pre>
+}
+```
+
 and now with spock:
-<pre>package com.thecrunchycorner.junit5
+```java
+package com.thecrunchycorner.junit5
 
 import spock.lang.Specification
 
@@ -148,13 +164,17 @@ class FibonacciSpec extends Specification {
         3 | 2
         4 | 3
     }
-}</pre>
+}
+```
+
 As before, the test is shorter, easier to read as we don't have as much scaffolding hiding what we are doing and we didn't have to import anything else.
-<h4>MOCKING - SPOCK vs MOCKITO</h4>
+
+### MOCKING - SPOCK vs MOCKITO
 The only other bit of test support I rely on is mocking. Gone are the days of spinning up test (or real) endpoints, databases, or anything else, a test no longer needs to take over a minute to run, bish-bash-bosh less than one second all done.
 
 Let's see how the two frameworks differ:
-<pre>package com.thecrunchycorner.junit5;
+```java
+package com.thecrunchycorner.junit5;
 
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.mock;
@@ -180,9 +200,12 @@ public class JournalServiceTest {
 
         Assert.assertEquals(true, updated);
     }
-}</pre>
+}
+```
+
 and now Spock:
-<pre>package com.thecrunchycorner.junit5
+```java
+package com.thecrunchycorner.junit5
 
 import spock.lang.Specification
 
@@ -197,8 +220,8 @@ class JournalServiceSpec extends Specification {
         def agreementService = Mock(AgreementService.class)
         def changeJournaller = new AgreementChangeJournaller(journaller, agreementService)
 
-        agreementService.getPrevAgreement(432) &gt;&gt; previous
-        journaller.write(current) &gt;&gt; true
+        agreementService.getPrevAgreement(432) <> previous
+        journaller.write(current) >> true
 
         when:
         def updated = changeJournaller.journalChange(current)
@@ -206,19 +229,23 @@ class JournalServiceSpec extends Specification {
         then:
         updated == true
     }
-}</pre>
-well, that's not so bad, it's about the same size really. Sure the syntax is slightly different and I do prefer Junit's "when" method to Spock's "&gt;&gt;", but the Spock's matchers are way simpler.
+}
+```
+
+well, that's not so bad, it's about the same size really. Sure the syntax is slightly different and I do prefer Junit's "when" method to Spock's ">>", but the Spock's matchers are way simpler.
 
 And did you notice? We didn't have to rely on yet another library, Spock provides mocking support out of the box. To be fair, that's not really a major issue as Mockito would never make it to the deployable so it wouldn't affect it's size, but it's nice we don't have to anyway.
 
 So that's where the name comes from: "SPecification and moCK", obviously that was contrived as Peter Niederwieser must be a star trek fan.
-<h4>JUNIT5</h4>
+
+### JUNIT5
 JUnit5 has been re-engineered from the ground up to use Java8 features and it supports them when writing tests -tests can be lambdas!!.
 
 Anyway, back to I was originally talking about at the top of this article; oh yeah!. So as part of upgrading my project to Java8, I figured I would refactor the tests too as there was a mixture of Spock and Junit tests (I had originally used this project to evaluate Spock).
 
 So has Junit5 been streamlined? does it make tests more succinct? Unfortunately not, for brand new tests you only need a single library, just like before:
-<pre>package com.thecrunchycorner.junit5;
+```java
+package com.thecrunchycorner.junit5;
 
 import static org.junit.jupiter.api.Assertions.assertAll;
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -232,19 +259,21 @@ class AssertionsDemo2 {
     @Test
     void groupedAssertions() {
         assertAll("person",
-            () -&gt; assertEquals("John", person.getFirstName()),
-            () -&gt; assertEquals("Doe", person.getLastName())
+            () -> assertEquals("John", person.getFirstName()),
+            () -> assertEquals("Doe", person.getLastName())
         );
     }
-}</pre>
+}
+```
+
 But looking at JUnit's website you'll see there are another dozen or so libraries:
-<ul>
- 	<li>junit-vintage-engine must be imported to run junit 4 tests (I'm, rewriting mine anyway so that doesn't apply to me)</li>
- 	<li>junit-platform-launcher for IDE support, luckily intellij already does JUnit5 without this</li>
- 	<li>junit-jupiter-params to run parameterized tests, what!?! this isn't part of the core?</li>
-</ul>
+* junit-vintage-engine must be imported to run junit 4 tests (I'm, rewriting mine anyway so that doesn't apply to me)
+* junit-platform-launcher for IDE support, luckily intellij already does JUnit5 without this
+* junit-jupiter-params to run parameterized tests, what!?! this isn't part of the core?
+
 As an aside, I don't see much value in the above "assertAll()", I know it means that all assertions will get processed even if the first one fails, but so what, the test failed so I'm gonna have to fix it, and that means changing the code. The fact that the other assertions passed is no longer of any value as I might have broken another one when I fixed the one that failed.
-<h4>FINALLY</h4>
+
+### FINALLY
 So from what I can see, from a user's perspective JUnit5 is pretty much standard JUnit4 with lambdas, sure it's been re-architectured but that's a secondary concern to usage. The fact that it is so similar to JUnit4 is fine, you wouldn't expect it to change drastically, although as it's a major release (read breaking release without junit-vintage-engine) some aspects could have been streamlined.
 
 As it stands, my requirements are nicely met by Spock, so I'm going to re-write the Junit tests in my project and do with only one test framework.
