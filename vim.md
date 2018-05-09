@@ -141,7 +141,7 @@ https://beyondgrep.com/
 |-------|------|
 |```ma```|set mark 'a' in current buffer|
 |```mA```|set mark 'A' here across all buffers|
-|````a```|jump to line and column of mark|
+|``` `a ```|jump to line and column of mark|
 |```'a```|jump to line of mark|
 |```d`a```|delete between here and position of mark|
 |```d'a```|delete between here and line of mark|
