@@ -139,27 +139,27 @@ https://beyondgrep.com/
 ### marks - this will really change how you see vim and increase your productivity remendously
 |Command|Action|
 |-------|------|
-|```ma```|set mark 'a' in current buffer|
-|```mA```|set mark 'A' here across all buffers|
+|``` ma ```|set mark 'a' in current buffer|
+|``` mA ```|set mark 'A' here across all buffers|
 |``` `a ```|jump to line and column of mark|
-|```'a```|jump to line of mark|
-|```d`a```|delete between here and position of mark|
-|```d'a```|delete between here and line of mark|
-|```c`a```|change text between here and position of mark|
-|```c'a```|change text between here and line of mark|
-|```y`a```|yank text from here to position of mark|
-|```]```|jump to next lower case mark|
-|```[```|jump to previous lower case mark|
-|```:marks```|list all marks|
-|````.```|jump to previous change|
-|````"```|jump to last exited buffer|
-|````0```|last file edited when exited (1-9 will go back to previous files)|
-|````````|jump to previous position|
-|```''```|jump to previous line|
-|```:delmarks a```|delete mark a|
-|```:delmarks a-d```|delete marks: a, b, c, d|
-|```:delmarks xyz```|delete marks: x, y, z|
-|```:delmarks!```|delete all marks|
+|``` 'a ```|jump to line of mark|
+|``` d`a ```|delete between here and position of mark|
+|``` d'a ```|delete between here and line of mark|
+|``` c`a ```|change text between here and position of mark|
+|``` c'a ```|change text between here and line of mark|
+|``` y`a ```|yank text from here to position of mark|
+|``` ] ```|jump to next lower case mark|
+|``` [ ```|jump to previous lower case mark|
+|``` :marks ```|list all marks|
+|``` `. ```|jump to previous change|
+|``` `" ```|jump to last exited buffer|
+|``` `0 ```|last file edited when exited (1-9 will go back to previous files)|
+|``` `` ```|jump to previous position|
+|``` '' ```|jump to previous line|
+|``` :delmarks a ```|delete mark a|
+|``` :delmarks a-d ```|delete marks: a, b, c, d|
+|``` :delmarks xyz ```|delete marks: x, y, z|
+|``` :delmarks! ```|delete all marks|
 
 
 ### vim plug
