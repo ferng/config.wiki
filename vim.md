@@ -212,6 +212,7 @@ Walk through the project tree and all the usual stuff that happens on the left h
 |`q`|close nerdtree window|
 |`,n`|locate open file in project directory|
 |`m`|manipulate nodes: add, delete, etc|
+|`r`|reload directory listing|
 
 
 ## ESlint
