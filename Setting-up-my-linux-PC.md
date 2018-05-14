@@ -240,6 +240,10 @@ grep fern *
 #delete the file that shows up
 ```
 
+# Set up timezone
+```
+sudo  dpkg-reconfigure tzdata
+```
 
 # Screen
 ## Installation
