@@ -344,3 +344,113 @@ sudo apt-get install gcc-4.8 g++-4.8
 wget http://node-arm.herokuapp.com/node_latest_armhf.deb
 sudo dpkg -i node_latest_armhf.deb
 ```
+
+## Printer server
+### Install cups
+```
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get install cups 
+```
+
+### Configure cups
+```
+# add your user to the group created by CUPS called lpadmin that has access to the printer queue. 
+sudo usermod -a -G lpadmin pi 
+
+#configure cups for remote admin
+sudo vi  /etc/cups/cupsd.conf 
+#comment out 
+Listen localhost:631 
+#add
+Port 631 
+
+# configure locations - Restrict access to the server...
+<Location />
+  Order allow,deny
+  Allow @local
+</Location>
+
+# Restrict access to the admin pages...
+<Location /admin>
+  Order allow,deny
+  Allow @local
+</Location>
+
+# Restrict access to configuration files...
+<Location /admin/conf>
+  AuthType Default
+  Require user @SYSTEM
+  Order allow,deny
+  Allow @local
+</Location>
+
+# Restrict access to log files...
+<Location /admin/log>
+  AuthType Default
+  Require user @SYSTEM
+  Order allow,deny
+  Allow @local
+</Location>
+```
+
+### Activate changes
+```
+# restart cups
+sudo /etc/init.d/cups restart 
+
+# open firewall for cups
+sudo iptables -A INPUT -i eth0 -p tcp -m tcp --dport 631 -j ACCEPT
+sudo iptables -A INPUT -i eth0 -p udp -m udp --dport 631 -j ACCEPT 
+```
+
+### Install Samba
+```
+sudo apt-get install samba  
+```
+
+### Expose services for windows and Apple
+```
+sudo  vi /etc/samba/smb.conf
+
+[printers]
+   comment = All Printers
+   browseable = no
+   path = /var/spool/samba
+   printable = yes
+   guest ok = yes
+   read only = yes
+   create mask = 0700
+
+# Windows clients look for this share name as a source of downloadable
+# printer drivers
+[print$]
+   comment = Printer Drivers
+   path = /usr/share/cups/drivers
+   browseable = yes
+   read only = yes
+   guest ok = no
+
+[global]
+## Browsing/Identification ###
+
+# Change this to the workgroup/NT-domain name your Samba server will part of
+   workgroup = WORKGROUP
+# Windows Internet Name Serving Support Section:
+# WINS Support - Tells the NMBD component of Samba to enable its WINS Server
+   wins support = yes
+```
+
+### Restart Samba
+```
+sudo /etc/init.d/samba restart  
+```
+
+### Set up clients
+```
+# Windows
+\\192.168.1.252\EPSON_EPL-6200
+
+# Apple - it's magic
+# Unix - it's magic
+```
