@@ -173,6 +173,14 @@ Just to check what plug-ins we have or to install a new one
 ### ctags
 Need to find that declaration, ctags to the rescue. You could configure vim to do this on save, or plonk in a githook to do it on pull and commit. I haven't bothered I'll run it as I go.
 ```bash
+#build tags
+git clone https://github.com/universal-ctags/ctags.git
+cd ctags
+./autogen.sh
+./configure
+make
+sudo make install
+
 #run ctags in the shell for the current project
 ctags -R --exclude=.git --exclude=node_modules --exclude=package-lock.json --exclude=target --exclude=lib --exclude=dist --exclude=build
 ```
