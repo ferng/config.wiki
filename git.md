@@ -120,6 +120,9 @@ git tag -a v1.1.0-RC2 -m "v1.0.1-RC2" acaf399637b29b754da0724d86
 
 ## Commits
 ```bash
+#amend commit without changing message
+git commit --amend --no-edit
+
 #differences between current and last commit
 git diff
 
