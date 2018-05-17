@@ -105,6 +105,26 @@ ssh -f fern@dsadsa-cd01-int-01-avip -L20064:localhost:4848 -N
 |||
 |**started with group id not equal to real user group id**|No start up files|
 
+## home directory config
+```
+# pull down config from git and set up home
+git clone git@github.com:ferng/config.git
+cp -R config/unixHomne/* ~
+```
+
+### sync config from PC to git
+```
+# find changes
+diff -DVER .ackrc ~/prog/config/unixHome/.ackrc > mackrc
+diff -DVER .vimrc ~/prog/config/unixHome/.vimrc > mvimrc
+
+# review files for any #else and resolve conflicts
+vi mackrc mvimrc
+
+# clean up all other diff stuff (which will new stuff added to the PC config files)
+grep -v '^#if' mackrc | grep -v '^#endif' > ~/prog/config/unixHome/.ackrc
+grep -v '^#if' mvimrc | grep -v '^#endif' > ~/prog/config/unixHome/.vimrc
+
 
 ## curl
 ```bash
