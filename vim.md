@@ -118,6 +118,7 @@ https://beyondgrep.com/
 |`:split`|windows horizontally|
 |`:only`|close other window|
 |`CTRL-w w`|jump to other window|
+|`:e src/app/**/[partial filename]<TAB>`|walk through all matching files and press <ENTER> to open the one you want|
 
 ### sessions
 |Command|Action|
