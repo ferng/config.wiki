@@ -139,6 +139,9 @@ git clean -f
 #reset working head to remote
 git fetch origin
 git reset --hard origin/master
+
+#squash last few commits
+git reset --soft HEAD~3 && git commit
 ```
 
 ## Pull requests
