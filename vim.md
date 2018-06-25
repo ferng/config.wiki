@@ -120,12 +120,14 @@ https://beyondgrep.com/
 |`CTRL-w w`|jump to other window|
 |`:e src/app/**/[partial filename]<TAB>`|walk through all matching files and press <ENTER> to open the one you want|
 
+
 ### sessions
 |Command|Action|
 |-------|------|
 |`:mksession session.vim`|save session|
 |`:so session.vim`|load session|
 |`vi -S session.vim`|start vim with that session|
+
 
 ### replace text
 |Command|Action|
@@ -224,7 +226,7 @@ Walk through the project tree and all the usual stuff that happens on the left h
 |`r`|reload directory listing|
 
 
-## ESlint
+### ESlint
 Syntastic runs the eslint stuff
 
 |Command|Action|
@@ -232,7 +234,16 @@ Syntastic runs the eslint stuff
 |`CTRL-h`|run SyntasticCheck to run eslint and report any problems|
 
 
-## Tabular
+### Coding
+Ok, it's all for coding (well mostly) but these are very specific tasks
+
+|Command|Action|
+|-------|------|
+|`,.`|comment / uncomment the current line|
+|`,/`|comment / uncomment all lines between current and mark `a` inclusive|
+
+
+### Tabular
 Tabulate text, useful to prettify parameterized tests, and that sort of thing
 
 |Command|Action|
