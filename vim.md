@@ -241,6 +241,7 @@ Ok, it's all for coding (well mostly) but these are very specific tasks
 |-------|------|
 |`,.`|comment / uncomment the current line|
 |`,/`|comment / uncomment all lines between current and mark `a` inclusive|
+|`<range>Com| comment / uncomment all lines in the range|
 
 
 ### Tabular
