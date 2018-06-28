@@ -161,3 +161,26 @@ git merge --no-ff new_branch
 git push origin master
 ```
 * Create pull request comparing my branch with their branch
+
+## Find guilty commit
+```bash
+# start bisect
+git bisect start
+
+#mark latest commit as bad
+git bisect bad
+
+#mark a commit as bad
+git bisect bad f7e0de91f
+
+# mark the commit where it last worked
+git bisect good 0a2d47e45
+
+# git bisects (binary chop) then you run the tests
+# if the bug doesn't exist in this chunk
+git bisect good
+#if it does
+git bisect bad
+
+# git then loops until there is no more chopping to do. now you know what commit broke it so stop bisecting
+git bisect reset
