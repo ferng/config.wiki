@@ -176,7 +176,7 @@ git bisect bad f7e0de91f
 # mark the commit where it last worked
 git bisect good 0a2d47e45
 
-# git bisects (binary chop) then you run the tests
+# git bisects teh commits (using a big binary chop) then you run the tests
 # if the bug doesn't exist in this chunk
 git bisect good
 #if it does
