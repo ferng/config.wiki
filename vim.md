@@ -232,6 +232,7 @@ Syntastic runs the eslint stuff
 |Command|Action|
 |-------|------|
 |`CTRL-h`|run SyntasticCheck to run eslint and report any problems|
+|`Fix`|run SyntasticCheck and fix any problems|
 
 
 ### Coding
