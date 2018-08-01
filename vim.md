@@ -111,6 +111,7 @@ https://beyondgrep.com/
 |`K`|find word under the cursor in all project files|
 |`:Find`|find term in all project files|
 |`:ccl`|close quick fix window|
+|`:lclose`|close localtion list window (syntastic)|
 |`v`|select characters then yank|
 |`yiw`|yank current word excluding trailing space|
 |`CTRL-O`|go to older position|
