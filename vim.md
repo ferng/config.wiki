@@ -111,7 +111,7 @@ https://beyondgrep.com/
 |`K`|find word under the cursor in all project files|
 |`:Find`|find term in all project files|
 |`:ccl`|close quick fix window|
-|`v`|select characters to then yank|
+|`v`|select characters then yank|
 |`yiw`|yank current word excluding trailing space|
 |`CTRL-O`|go to older position|
 |`CTRL-I`|go to newer position|
@@ -119,6 +119,9 @@ https://beyondgrep.com/
 |`:only`|close other window|
 |`CTRL-w w`|jump to other window|
 |`:e src/app/**/[partial filename]<TAB>`|walk through all matching files and press <ENTER> to open the one you want|
+|`"+yy`|yank line to ubuntu clipboard|
+|`"+p`|paste from ubuntu clipboard|
+
 
 
 ### sessions
