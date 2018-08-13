@@ -20,6 +20,7 @@ Fast forward a few years and the language of choice is now Java (well, by that I
 
 In the commercial world there are really only two choices, Intellij and Eclipse. I used Eclipse until I came across Intellij, when I saw how fast that was I made the switch, and you don't have to configure every plugin, and backing up the config is already in the menu (you don't need new funny accounts on some other service to do so) and you don't have to fish around with trying to figure out where a plug-in you use keeps it's config.
 
+
 ### How I yearn for simpler times
 As I work commercially with Java I see on a day-to-day basis how some of the fun inherent in my profession gets sucked by silly things like class plath issues, nexus config issues and environment issues. I certainly don't want to play around with a weblogic server in my free time.
 
@@ -42,12 +43,14 @@ Now, I know I both vim 8.0 and neoVim add a whole bunch of new features includin
 
 If all I used was my unix laptop I would just upgrade and use that. Unfortunately some of my clients prefer that I use their equipment and infrastructure, in fact most of my clients do, I've only ever come across two that had a BYO policy, this means using Windows. What's worse it's without without admin rights!!!, this means I'm pretty restricted on the tools and OS I can use.
 
+
 ### Gitbash to the rescue
 In the past cygwin was my go to windows bash shell, now of course, if my client has windows 10 I might be able to get Ubuntu running on that, but that's not normally the case. Instead I rely on gitbash, I'm gonna have to use it anyway as most places use Github or have Stash running within their infrastructure. So if it's not already there I can easily justify installing it on the PC. Gitbash comes with vim 7.4 (which is also what comes by default on Ubuntu), as a result I always use that version of Vim.
 
 
 ## Not so plain then 
 OK so, vim on it's own is a great text editor and combined with your bog standard unix tools you'll be able to do what a regular IDE will do. But you can make things even easier with a few plug ins and a few scripts to automate mundane stuff.
+
 
 ### plug ins 
 Going down a level you can manage plugins manually (it actually only involves doing a git pull), but I don't know, it just feels right to use a plug-in manager, but I may infact decide to do it manually in the future. I'm currently using vim-plug as my plug-in manager, it's does one thing well, manage my plug-ins, additionally it will only load plug-ins when they are needed, so vim's start-up times don't suffer. For instance, I don't need jsx i a eslinter if I'm editing a .py file.
@@ -60,6 +63,7 @@ curl -fLo ~/.vim/autoload/plug.vim --create-dirs https://raw.githubusercontent.c
 
 installing plug-ins simply involves editing a text file but, rather than copy and paste their user guide, you might aswell read it here:
 https://github.com/junegunn/vim-plug
+
 
 ### what plug-ins
 As I decided to make the switch from VSccode to vim while I was working on a couple of node projects and a regular javascript front end one I've listed the plug-ins I use here, this will probably increase as I figure out I need new functionality or need to handle additional languages. These are the plug-ins I currently rely on:
@@ -95,7 +99,6 @@ I also use ack, which is a faster and prettier grep, you don't need it, grep wil
 https://beyondgrep.com/
 
 
-
 ## OK so how do I use any of it
 
 ### some general vim stuff
@@ -123,8 +126,6 @@ https://beyondgrep.com/
 |`"+yy`|yank line to ubuntu clipboard|
 |`"+p`|paste from ubuntu clipboard|
 |`ciw`|change word under cursor|
-
-
 
 
 ### sessions
@@ -251,6 +252,8 @@ Ok, it's all for coding (well mostly) but these are very specific tasks
 |`<range>Comi`| comment / uncomment all lines in the range|
 |`vip:Com`| in visual mode comment / uncomment in surrounding paragraph / function|
 |`vi:Com`| in visual mode comment / uncomment whatever you selected|
+|`==`| opinionated formatting: current line|
+|`gg=G`| opinionated formatting: whole file|
 
 
 ### Tabular
