@@ -140,6 +140,11 @@ git clean -f
 git fetch origin
 git reset --hard origin/master
 
+#undo any number of previous commits
+git reset --hard 35d1df5207d
+git reset --soft ORIG_HEAD
+git commit
+
 #squash last few commits
 git reset --soft HEAD~3 && git commit
 ```
