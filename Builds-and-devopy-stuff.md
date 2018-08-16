@@ -30,6 +30,25 @@ mvn archetype:generate -DgroupId=com.thecrunchycorner.pricebox -DartifactId=pric
 mvn dependency:tree
 ```
 
+## push up to nexus
+```bash
+# configure maven
+vi ../../bin/apache-maven-3.2.1/conf/settings.xml
+    <servers>
+        <server>
+            <id>nexus</id>
+            <username>user</username>
+            <password>pw</password>
+        </server>
+    </servers>
+
+then push up
+mvn deploy:deploy-file -Durl=http://repository/content/repositories/releases -DrepositoryId=nexus -DgroupId=crunchy -DartifactId=artifact -Dversion=2.0.0-RC1 -Dpackaging=war -Dfile=web/target/web.war
+
+mvn deploy:deploy-file -Durl=http://repository/content/repositories/releases -DrepositoryId=nexus -DgroupId=crunchy -DartifactId=artifact -Dversion=2.0.0-RC1 -DpomFile=pom.xml -Dfile=tt-web/pom.xml
+
+```
+
 ## Goals
 ```bash
 #test a package
