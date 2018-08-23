@@ -177,7 +177,7 @@ Just to check what plug-ins we have or to install a new one
 
 |Command|Action|
 |-------|------|
-|`CTRL-p`|display Current Plugin status then 'L' whatever one you want|
+|`CTRL-p`|display Current Plugin status. 'U' update/install. 'L' whatever one you want|
 
 
 ### ctags
