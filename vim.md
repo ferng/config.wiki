@@ -71,12 +71,13 @@ As I decided to make the switch from VSccode to vim while I was working on a cou
 |plug in|purpose|
 |-------|-------|
 |https://github.com/scrooloose/nerdtree|file/project navigation|
-|https://github.com/majutsushi/tagbar|ctags navigation / display|
-|https://github.com/crusoexia/vim-monokai|a coulour theme I like, might change, might not|
 |https://github.com/godlygeek/tabular|for tabulating text, useful for parameterized tests|
+|https://github.com/majutsushi/tagbar|ctags navigation / display|
 |https://github.com/pangloss/vim-javascript|syntax highlighting for javascript|
+|https://github.com/leafgarland/typescript-vim|syntax highlighting for typescript|
 |https://github.com/mxw/vim-jsx|syntax highlighting for jsx|
-|https://github.com/vim-syntastic/syntastic|so I can run eslint in vim|
+|https://github.com/crusoexia/vim-monokai|a coulour theme I like, might change, might not|
+|https://github.com/vim-syntastic/syntastic|so I can run linters in vim|
 
 now, even though this only takes a few minutes to set up I'm not gonna waste them everytime I come across a new PC i need to use, I also want to avoid the case where a plug-in suddenly dissapears or is updated with new features that change the expected behaviour. I'll manually check every so often, but I don't want to find out on the first day with a new client and I can't even edit a text file cause a new version of a plug-in is a bit broken. So instead I have the whole caboodle set up and ready to be downloaded at:
 https://github.com/ferng/config
@@ -233,13 +234,13 @@ Walk through the project tree and all the usual stuff that happens on the left h
 |`r`|reload directory listing|
 
 
-### ESlint
-Syntastic runs the eslint stuff
+### Linting
+Syntastic runs the linters stuff
 
 |Command|Action|
 |-------|------|
-|`CTRL-h`|run SyntasticCheck to run eslint and report any problems|
-|`Fix`|run SyntasticCheck and fix any problems|
+|`CTRL-h`|run SyntasticCheck to run the appropriate linter against the file type and report any problems|
+|`Fix`|run SyntasticCheck and fix any problems reported by the file type's linter|
 
 
 ### Coding
