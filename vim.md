@@ -106,9 +106,11 @@ https://beyondgrep.com/
 |Command|Action|
 |-------|------|
 |`F2`|turn paste on while in insert mode|
-|`CTRL-PGDN`|go to next tab|
+|`CTRL-SHIFT-PGDN`|go to next tab|
+|`CTRL-SHIFT-PGUP`|go to previous tab|
+|`CTRL-SHIFT-LEFT`|move tab to the left|
+|`CTRL-SHIFT-RIGHT`|move tab to the right|
 |`gt`|go to next tab|
-|`CTRL-PGUP`|go to previous tab|
 |`gT`|go to previous tab|
 |`:tabclose`|close current tab|
 |`:tabonly`|close all other tabs but this one|
@@ -213,7 +215,7 @@ Walk through the project tree and all the usual stuff that happens on the left h
 
 |Command|Action|
 |-------|------|
-|`CTRL-n`|toggle nerdTree navigator on and off|
+|`F7`|toggle nerdTree navigator on and off|
 |`O	`|open directory recursively|
 |`X`|close directory recursively|
 |`t`|open file in a new tab and move focus to it|
