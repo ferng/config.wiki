@@ -149,7 +149,7 @@ https://beyondgrep.com/
 |`:'a,'bs/foo/bar/g`|all instances on all lines between marks inclusive|
 
 
-### marks - this will really change how you see vim and increase your productivity remendously
+### marks - this will really change how you see vim and increase your productivity tremendously
 |Command|Action|
 |-------|------|
 |``` ma ```|set mark 'a' in current buffer|
