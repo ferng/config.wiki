@@ -177,6 +177,7 @@ https://beyondgrep.com/
 
 ### buffers
 Sometimes it helps to work with buffers directly, I find that's the case specially when getting acquainted with a new project
+
 |Command|Action|
 |-------|------|
 |`ls`|list all the open buffers (in the current tab)|
@@ -185,6 +186,7 @@ Sometimes it helps to work with buffers directly, I find that's the case special
 
 ### vim plug
 Just to check what plug-ins we have or to install a new one
+
 |Command|Action|
 |-------|------|
 |`CTRL-p`|display Current Plugin status. 'U' update/install. 'L' whatever one you want|
