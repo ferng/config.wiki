@@ -49,6 +49,11 @@ mvn deploy:deploy-file -Durl=http://repository/content/repositories/releases -Dr
 
 ```
 
+## clean up local repository (jenkins/nexus issues)
+```bash
+mvn dependency:purge-local-repository
+```
+
 ## Goals
 ```bash
 #test a package
