@@ -242,8 +242,8 @@ Walk through the project tree and all the usual stuff that happens on the left h
 |`q`|close nerdtree window|
 |`,n`|locate open file in project directory|
 |`m`|manipulate nodes: add, delete, etc|
-|`r`|reload directory listing|
-
+|`r`|reload directory listing from current node|
+|`R`|reload directory listing from root
 
 ### Linting
 Syntastic runs the linters stuff
