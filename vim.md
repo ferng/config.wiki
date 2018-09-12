@@ -129,6 +129,7 @@ https://beyondgrep.com/
 |`"+yy`|yank line to ubuntu clipboard|
 |`"+p`|paste from ubuntu clipboard|
 |`ciw`|change word under cursor|
+|`:so $MYVIMRC`|reload vimrc|
 
 
 ### sessions
