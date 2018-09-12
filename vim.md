@@ -260,8 +260,9 @@ Ok, it's all for coding (well mostly) but these are very specific tasks
 
 |Command|Action|
 |-------|------|
-|`,.`|comment / uncomment the current line|
-|`,/`|comment / uncomment all lines between current and mark `a` inclusive|
+|`TAB`|indent all lines between current and mark `a` inclusive or just current line if no mark is set|
+|`SHIFT-TAB`|un-indent all lines between current and mark `a` inclusive or just current line if no mark is set|
+|`,/`|comment / uncomment all lines between current and mark `a` inclusive or just current line if no mark is set|
 |`<range>Comi`| comment / uncomment all lines in the range|
 |`vip:Com`| in visual mode comment / uncomment in surrounding paragraph / function|
 |`vi:Com`| in visual mode comment / uncomment whatever you selected|
