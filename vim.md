@@ -263,7 +263,7 @@ Ok, it's all for coding (well mostly) but these are very specific tasks
 |`TAB`|indent all lines between current line and mark `a` inclusive or just current line if no mark is set|
 |`SHIFT-TAB`|un-indent all lines between current line and mark `a` inclusive or just current line if no mark is set|
 |`,/`|comment / un-comment all lines between current line and mark `a` inclusive or just current line if no mark is set|
-|`<range>Comi`| comment / uncomment all lines in the range|
+|`<range>Com`| comment / uncomment all lines in the range|
 |`vip:Com`| in visual mode comment / uncomment in surrounding paragraph / function|
 |`vi:Com`| in visual mode comment / uncomment whatever you selected|
 |`==`| opinionated formatting: current line|
