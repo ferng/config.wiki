@@ -170,6 +170,7 @@ https://beyondgrep.com/
 |``` `0 ```|last file edited when exited (1-9 will go back to previous files)|
 |``` `` ```|jump to previous position|
 |``` '' ```|jump to previous line|
+|``` M a ```|delete mark a|
 |``` :delmarks a ```|delete mark a|
 |``` :delmarks a-d ```|delete marks: a, b, c, d|
 |``` :delmarks xyz ```|delete marks: x, y, z|
