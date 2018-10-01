@@ -16,7 +16,7 @@ Then moving to Intel machines meant moving over to Borland and the superb Turbo 
 
 
 ### More recent times
-Fast forward a few years and the language of choice is now Java (well, by that I mean that's what I get paid for). As clever as Java is it's a beast, with the amount of libraries, application servers, frameworks and all that XML all over the place a simple text editor won't cut it. Welcome to the world the massive IDEs.
+Fast forward a few years and the language of choice is now Java (well, by that I mean that's what I get paid for). As clever as Java is, it's a beast; with the amount of libraries, application servers, frameworks and all that XML all over the place a simple text editor won't cut it. Welcome to the world the massive IDEs.
 
 In the commercial world there are really only two choices, Intellij and Eclipse. I used Eclipse until I came across Intellij, when I saw how fast that was I made the switch, and you don't have to configure every plugin, and backing up the config is already in the menu (you don't need new funny accounts on some other service to do so) and you don't have to fish around with trying to figure out where a plug-in you use keeps it's config.
 
