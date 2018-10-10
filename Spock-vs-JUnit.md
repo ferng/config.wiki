@@ -143,8 +143,6 @@ public class FibonacciTest {
 
 and now with spock:
 ```java
-package com.thecrunchycorner.junit5
-
 import spock.lang.Specification
 
 class FibonacciSpec extends Specification {
