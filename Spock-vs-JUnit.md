@@ -99,7 +99,7 @@ Incidentally, the Spock test could have been made smaller by using a groovy loop
 But that's not the only difference, if you've ever used BDD to guide your tests you will recognise the familiar given-when-then structure. That's where the `extends Specification` comes from. BDD comes for free with Spock, you don't have to wrap all your unit tests with Cucumber, adding yet more scaffolding to the tests which simply ends up obscuring what your test does.
 
 ### PARAMETERIZED TESTS
-Something else that Spock makes easier is writing parameterized tests:
+Something else that Spock makes easier, is writing parameterized tests:
 
 Let's start by seeing how we can achieve this in Junit, we start with a couple more annotations and an array:
 ```java
