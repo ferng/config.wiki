@@ -48,6 +48,6 @@
 # Blog pages
 * [Spock vs JUnit](Spock-vs-JUnit)
 * [An approach to documentation](An-approach-to-documentation)
-* [Unit-testing-in-the-real-world](Unit-testing-in-the-real-world)
+* [Unit testing in the real world](Unit-testing-in-the-real-world)
 * [vim](vim)
 * [Frameworks](frameworks)
