@@ -33,6 +33,34 @@ git init
 npm init
 ```
 
+# Angular
+## Initialise a clean project
+```bash
+# install angular cli
+npm install -g @angular/cli
+
+#new simnple app
+ng new my-app
+
+#start dev server
+cd my-app
+ng serve -o
+
+# new component
+ng generate component heroes
+
+#new service
+ng generate service hero
+
+#in memory web api
+npm install angular-in-memory-web-api --save
+
+#angular material
+npm install --save @angular/material @angular/cdk @angular/animations
+npm install --save hammerjs
+```
+
+
 # Visual Studio Code
 ## Settings
 * Install Syncing
