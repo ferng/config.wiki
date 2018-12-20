@@ -49,11 +49,6 @@ mvn deploy:deploy-file -Durl=http://repository/content/repositories/releases -Dr
 
 ```
 
-## clean up local repository (jenkins/nexus issues)
-```bash
-mvn dependency:purge-local-repository
-```
-
 ## Goals
 ```bash
 #test a package
@@ -149,6 +144,12 @@ Yet another build tool, you can never have too many.
     * Default settings prov: point to conf settings.xml
     * Maven path
     * Maven project: ```-Xms256m -Xmx512m -Dmaven.repo.local=<local repo>```
+
+## clean up local repository (jenkins/nexus issues)
+```bash
+mvn dependency:purge-local-repository
+```
+
 
 
 # Vagrant and Docker
