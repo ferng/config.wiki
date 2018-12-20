@@ -136,7 +136,9 @@ curl test-cp-xxxx-scan.xxx.xx.int:1570
 curl -G http://logs-xxx.xxxx.xx.int/logs_uv999/cdp-xx/cdp-xx_1.log | less
 
 #ping an endpoint to do something
-curl -X POST http://localhost:7822/esub-log-app/xxxxx/xxxxx/
+curl -X POST http://localhost:7822/app/xxxxx/xxxxx/
+curl -v -X GET http://localhost:7822/app/logs/automated?page=0&size=20000&lastRefresh=2018-10-16T16:06:25
+
 ```
 
 ## scp
