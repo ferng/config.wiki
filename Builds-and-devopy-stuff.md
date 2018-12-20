@@ -145,11 +145,75 @@ Yet another build tool, you can never have too many.
     * Maven path
     * Maven project: ```-Xms256m -Xmx512m -Dmaven.repo.local=<local repo>```
 
-## clean up local repository (jenkins/nexus issues)
+## Clean up local repository (jenkins/nexus issues)
 ```bash
 mvn dependency:purge-local-repository
 ```
 
+## Deployment to weblogic
+### Add context root to maven (you can check it out on the weblogic console) and war plug-in:
+```xml
+<properties>
+    ...
+    <context.root>cdp-publication-preprocessor</context.root>
+</properties>
+
+<plugin>
+    <groupId>org.apache.maven.plugins</groupId>
+    <artifactId>maven-war-plugin</artifactId>
+    <version>3.0.0</version>
+    <configuration>
+        <warName>${context.root}</warName>
+        <webResources>
+            <resource>
+                <!-- this is relative to the pom.xml directory -->
+                <directory>src/main/resources</directory>
+                <targetPath>WEB-INF/classes</targetPath>
+            </resource>
+        </webResources>
+    </configuration>
+</plugin>
+
+```
+
+### Configure deploy plugin
+```xml
+<profiles>
+    <profile>
+        <id>weblogic-deploy</id>
+        <build>
+            <plugins>
+                <plugin>
+                    <groupId>com.oracle.weblogic</groupId>
+                    <artifactId>weblogic-maven-plugin</artifactId>
+                    <version>10.3.6.0</version>
+                    <configuration>
+                        <adminurl>t3://${wls.admin.server.host}:${wls.admin.server.port}</adminurl>
+                        <user>${wls.user.id}</user>
+                        <password>${wls.password}</password>
+                        <upload>true</upload>
+                        <action>deploy</action>
+                        <remote>true</remote>
+                        <verbose>true</verbose>
+                        <targets>${wls.target.names}</targets>
+                        <source>${project.build.directory}/${context.root}.${project.packaging}</source>
+                        <name>${context.root}</name>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </build>
+    </profile>
+</profiles>
+```
+
+### jenkins commands
+```bash
+rm -rf target/xxx.war
+rm -rf pom.xml
+mvn org.apache.maven.plugins:maven-dependency-plugin:3.0.0:purge-local-repository -DmanualInclude=/xxx:framework
+mvn -U dependency:get -DgroupId=uk.xxx.xxx.xxx -DartifactId=xxx-xxx -Dversion=${POM_VERSION} -Dpackaging=war -Ddest=target/xxx.war
+mvn -U dependency:get -DgroupId=uk.xxx.xxx.xxx -DartifactId=xxx-xxx -Dversion=${POM_VERSION} -Dpackaging=war -Ddest=pom.xml
+```
 
 
 # Vagrant and Docker
