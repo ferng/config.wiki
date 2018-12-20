@@ -5,10 +5,16 @@ set head offs colsep , pagesize 0 trimspool on linesize 999
 alter session set NLS_DATE_FORMAT = 'YYYY-MM-DD HH24:MI:SS';
 cl scr;
 
-set colsep |
+SET LINESIZE 32767;
+SET TRIMSPOOL ON;
+SET TRIMOUT ON;
+SET WRAP OFF;
+SET TERMOUT OFF;
+SET PAGESIZE 0;
+set colsep |;
 set heading off;
 spool C:\temp\myFile.csv;
-select * from CDP_PORTAL.DOSSIER;
+select * from SCHEMA.TABLE;
 spool off;
 
 
