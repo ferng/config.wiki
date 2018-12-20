@@ -379,4 +379,31 @@ Add this to the server start arguments
 ```
 
 ## Coherence
-cross cluster domain cache
+### Setup and configure cross cluster domain cache
+* Environment > Coherence Clusters > New >
+* Name : clusterNameCoherence
+  * Next >
+  * Clustering Mode: Unicast
+  * Cluster Listen Port: 7574
+* Next >
+  * In the Clusters Section tick: clusterName
+* Finish
+
+* Environment > Coherence Clusters > esubLogCoherence > Configuration > Cache Configuratios > New >
+  * Name: 
+
+* Environment > Clusters > esublog > Coherence
+  * Local Storage Enabled :untick
+
+### JVM arguments:
+start up arguments:
+```
+-Xmx512m -Dweblogic.debug.DebugHttp=true -Dweblogic.debug.DebugHttpLogging=true -DDebugURLResolution=true -Dweblogic.debug.DebugWebAppModule=true -Dcom.sun.xml.ws.transport.http.HttpAdapter.dump=true -Dcom.sun.xml.ws.transport.http.client.HttpTransportPipe.dump=true -Dweblogic.debug.DebugHttpSessions=true -Dweblogic.debug.DebugReplication=true -Dtangosol.coherence.session.localstorage=true
+```
+
+### Now for coding:
+* push coherence to maven so it can be built
+```bash
+mvn install:install-file -Dfile=coherence.jar -DgeneratePom=true -DgroupId=weblogic.com.oracle -DartifactId=coherence -Dversion=12.2.1.2.0 -Dpackaging=jar
+mvn deploy:deploy-file -Dfile=coherence.jar -DgeneratePom=true -DrepositoryId=nexus -DgroupId=weblogic.com.oracle -DartifactId=coherence -Dversion=12.2.1.2.0 -Dpackaging=jar
+```
