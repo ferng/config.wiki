@@ -3,6 +3,15 @@
 ```sql
 set head offs colsep , pagesize 0 trimspool on linesize 999
 alter session set NLS_DATE_FORMAT = 'YYYY-MM-DD HH24:MI:SS';
+cl scr;
+
+set colsep |
+set heading off;
+spool C:\temp\myFile.csv;
+select * from CDP_PORTAL.DOSSIER;
+spool off;
+
+
 
 #updates
 update db_change_log set applied='N' where obje ct_name in ('db_change_HD24307', 'db_change_HD24298', 'db_change_HD24297', 'db_change_HD24297', 'matm_db_change_HD23988');
@@ -20,6 +29,10 @@ grant select on <table> to <schema_1>;
 connect reladm
 grant create synonym to <schema_1>;
 </code>
+
+# command line
+sql user/pw@host:1571/SERVICE_NAME
+
 ```
 
 # MsSQL SQL
