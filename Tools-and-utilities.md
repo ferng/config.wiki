@@ -125,7 +125,7 @@ vi mackrc mvimrc
 # clean up all other diff stuff (which will new stuff added to the PC config files)
 grep -v '^#if' mackrc | grep -v '^#endif' > ~/prog/config/unixHome/.ackrc
 grep -v '^#if' mvimrc | grep -v '^#endif' > ~/prog/config/unixHome/.vimrc
-
+```
 
 ## curl
 ```bash
