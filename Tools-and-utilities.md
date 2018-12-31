@@ -90,7 +90,7 @@ ssh -f fern@dsadsa-cd01-int-01-avip -L20064:localhost:4848 -N
 ||`~/.bash_login`|
 ||`~/.profile`|
 |||
-|**interactive non-login shell**|`~/.bashrc`|
+|**interactive non-login shell (bash)**|`~/.bashrc`|
 |||
 |**shell scripts**|check BASH_ENV|
 |||
