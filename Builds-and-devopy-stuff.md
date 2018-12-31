@@ -1,9 +1,25 @@
 # Maven
 Most common build tool for Java now days, luckily they're ditching XML now so it might be less clonky.
 
+##Install
+```
+#checksum
+sha512sum apache-maven-3.6.0-bin.tar.gz 
+
+#install
+mkdir ~/bin
+gunzip apache-maven-3.6.0-bin.tar.gz 
+sudo tar -xvf apache-maven-3.6.0-bin.tar -C /opt
+```
+
 ## Configure environment
 * Path
 ```
+#linux
+vi ~/.bashrc
+export PATH=/opt/apache-maven-3.6.0/bin:$PATH
+
+#windows
 M2_HOME = <maven dir>
 M2 = %M2_HOME%\bin
 add %M2% to path
