@@ -94,9 +94,6 @@ ssh -f fern@dsadsa-cd01-int-01-avip -L20064:localhost:4848 -N
 |||
 |**shell scripts**|check BASH_ENV|
 |||
-|**started as sh interactive login shell (or non-interactive --login shell)**|`/etc/profile`|
-||`~.profile`|
-|||
 |**interactive non-login shell**|check ENV|
 |||
 |**as posix - interactive non-login shell**|check ENV|
