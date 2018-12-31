@@ -109,7 +109,8 @@ ssh -f fern@dsadsa-cd01-int-01-avip -L20064:localhost:4848 -N
 ```
 # pull down config from git and set up home
 git clone git@github.com:ferng/config.git
-cp -R config/unixHomne/* ~
+cp -R config/unixHome/.ackrc ~
+cp -R config/unixHome/.vim* ~
 ```
 
 ### sync config from PC to git
