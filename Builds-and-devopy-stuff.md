@@ -1,7 +1,7 @@
 # Maven
 Most common build tool for Java now days, luckily they're ditching XML now so it might be less clonky.
 
-##Install
+## Install
 ```
 #checksum
 sha512sum apache-maven-3.6.0-bin.tar.gz 
