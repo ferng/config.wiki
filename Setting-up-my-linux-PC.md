@@ -31,6 +31,25 @@ apt-get install sudo
 usermod -a -G sudo fern
 ```
 
+# LXDE
+## Application shortcuts
+```bash
+cd /usr/share/applications
+sudo cp google-chrome.desktop idea.desktop
+sudo vi idea.desktop
+
+[Desktop Entry]
+Encoding=UTF-8
+Exec=/opt/idea-IC-183.4886.37/bin/idea.sh
+Icon=/opt/idea-IC-183.4886.37/bin/idea.png
+Type=Application
+Terminal=false
+Name=intellij
+GenericName=intellij
+StartupNotify=true
+Categories=Programming;
+```
+
 
 # XCFE
 ## Configuration
