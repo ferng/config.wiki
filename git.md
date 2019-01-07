@@ -12,9 +12,16 @@ git config --global core.autocrlf input
 git config --global core.filemode false
 git config --global credential.helper cache
 git config --global push.default simple
+git config --global diff.tool vimdiff
+git config --global difftool.prompt false
+git config --global alias.d difftool
 git config --global merge.tool vimdiff
-git config --global merge.conflictstyle diff3
 git config --global mergetool.prompt false
+git config --global merge.conflictstyle diff3
+git config --global alias.m mergetool
+
+#remove config
+git config --global --unset diff.tool vimdiff
 
 #set up proxy
 export http_proxy=fernandog:myPassword@10.1.10.15:8080
