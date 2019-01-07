@@ -113,15 +113,14 @@ cp -R config/unixHome/.vim* ~
 ### sync config from PC to git
 ```
 # find changes
-diff -DVER .ackrc ~/prog/config/unixHome/.ackrc > mackrc
-diff -DVER .vimrc ~/prog/config/unixHome/.vimrc > mvimrc
+vimdiff .ackrc ~/prog/config/unixHome/.ackrc
+vimdiff .vimrc ~/prog/config/unixHome/.vimrc
 
-# review files for any #else and resolve conflicts
-vi mackrc mvimrc
+#copy from home directory to config's git directory
+:diffput
 
-# clean up all other diff stuff (which will new stuff added to the PC config files)
-grep -v '^#if' mackrc | grep -v '^#endif' > ~/prog/config/unixHome/.ackrc
-grep -v '^#if' mvimrc | grep -v '^#endif' > ~/prog/config/unixHome/.vimrc
+#copy from config's git directory to home directory
+:diffget
 ```
 
 ## curl
