@@ -9,15 +9,16 @@ git config --global alias.lg "log --color --graph --pretty=format:'%C(yellow)%h%
 git config --global user.name "ferng001"
 git config --global user.email ferng001@gmail.com
 git config --global core.autocrlf input
+git config --global core.filemode false
 git config --global credential.helper cache
 git config --global push.default simple
+git config --global merge.tool vimdiff
+git config --global merge.conflictstyle diff3
+git config --global mergetool.prompt false
 
 #set up proxy
 export http_proxy=fernandog:myPassword@10.1.10.15:8080
 export https_proxy=fernandog:myPassword@10.1.10.15:8080
-
-#ignore line feed crap
-git config core.filemode false
 ```
 
 ## Key Generation
