@@ -279,3 +279,15 @@ Tabulate text, useful to prettify parameterized tests, and that sort of thing
 |`:Tabularize /,/r1c1l0`|tabularize text based on commas|
 |`:Tabularize /^[^,]*\zs,/r0c0l0`|tabularize text on the first comma only|
 |`:AddTabularPattern first_comma /^[^,]*\zs,/r0c0l0`|assign a name to a pattern // add to a .vim file|
+
+
+### vimdiff
+Use vim as a your diff tool. Start it with:
+```bash
+vimdiff file1 file2
+``` 
+
+|Command|Action|
+|-------|------|
+|`:diffput`|copy from left (file1) to right (file2)|
+|`:diffget`|copy from right (file2) to left (file1)|
