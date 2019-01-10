@@ -369,10 +369,23 @@ sudo service mongodb start
 
 ## Node
 ```
-sudo apt-get update
-sudo apt-get install gcc-4.8 g++-4.8
-wget http://node-arm.herokuapp.com/node_latest_armhf.deb
-sudo dpkg -i node_latest_armhf.deb
+# check cpu
+cat /proc/cpuinfo
+
+# get the model name (in brackets v6l) then download it
+wget https://nodejs.org/dist/v10.0.0/node-v10.0.0-linux-armv6l.tar.gz
+
+# install it
+sudo mv node-v10.0.0-linux-armv6l.tar.gz /opt
+cd /opt
+sudo tar -xzf node-v10.0.0-linux-armv6l.tar.gz
+sudo mv node-v10.0.0-linux-armv6l nodejs
+sudo rm node-v10.0.0-linux-armv6l.tar.gz
+
+# set up the environment
+sudo ln -s /opt/nodejs/bin/node /usr/bin/node
+sudo ln -s /opt/nodejs/bin/npm /usr/bin/npm
+
 ```
 
 ## Printer server
