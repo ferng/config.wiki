@@ -305,7 +305,14 @@ docker stop `docker ps -a|grep "fern/crunchy"|cut -b 1-12`
 ```
 
 # Java Doc
-  * Create documentation
+* Create documentation
 ```bash
 javadoc -d doc com.thecrunchycorner.sdk
 ```
+
+# Node
+Prepare node for a production server deployment.
+```
+# make application directory
+/home/pi/apps/runlog
+
