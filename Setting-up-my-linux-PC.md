@@ -349,6 +349,13 @@ Interfacing Options
 ssh # to enable ssh server
 ```
 
+## Updates
+```
+# update OS and patches - run this periodically
+sudo apt update
+sudo apt full-upgrade -y
+```
+
 ## Headless simple
 * Add a file with the name ssh to the root directory on the sd card
 
