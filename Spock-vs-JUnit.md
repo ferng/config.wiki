@@ -218,7 +218,7 @@ class JournalServiceSpec extends Specification {
         def agreementService = Mock(AgreementService.class)
         def changeJournaller = new AgreementChangeJournaller(journaller, agreementService)
 
-        agreementService.getPrevAgreement(432) <> previous
+        agreementService.getPrevAgreement(432) >> previous
         journaller.write(current) >> true
 
         when:
