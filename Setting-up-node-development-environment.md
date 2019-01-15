@@ -29,7 +29,9 @@ npm list -g --depth=0
 # Projects
 ## New project
 ```bash
-git init
+git init 
+
+#skip for angular stuff
 npm init
 ```
 
