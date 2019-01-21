@@ -12,6 +12,7 @@ git config --global core.autocrlf input
 git config --global core.filemode false
 git config --global credential.helper cache
 git config --global push.default simple
+git config --global core.editor "vim"
 git config --global diff.tool vimdiff
 git config --global difftool.prompt false
 git config --global alias.d difftool
