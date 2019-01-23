@@ -289,5 +289,21 @@ vimdiff file1 file2
 
 |Command|Action|
 |-------|------|
-|`:diffput`|copy from left (file1) to right (file2)|
-|`:diffget`|copy from right (file2) to left (file1)|
+|`dp`|put from left (file1) to right (file2)|
+|`dg`|get from right (file2) to left (file1)|
+|`:diffput`|put from left (file1) to right (file2) if using visual select|
+|`:diffget`|get from right (file2) to left (file1) if using visual select|
+|`:diffu`|update the display if needed|
+
+
+### Word Processing mode
+Makes vi act a bit more like a word processor
+
+|Command|Action|
+|-------|------|
+|`:WP`|enter word processing mode for this session|
+|`<UP> or k`|now moves one line at a time|
+|`<DOWN> or j`|now moves one line at a time|
+|`[s`|go to previous misspelling|
+|`]s`|go to next misspelling|
+|`z=`|list corrections for misspelling under cursor|
