@@ -293,6 +293,8 @@ vimdiff file1 file2
 |`do`|obtain from right (file2) to left (file1)|
 |`:diffput`|put from left (file1) to right (file2) if using visual select|
 |`:diffget`|get from right (file2) to left (file1) if using visual select|
+|`]c`|next difference|
+|`[c`|previous difference|
 |`:diffu`|update the display if needed|
 
 
