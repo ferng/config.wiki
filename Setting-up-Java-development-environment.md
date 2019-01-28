@@ -38,6 +38,13 @@ rm javafx-*-apidocs.zip
 ```
 
 # Intellij
+
+## Configuration
+Make intellij dir updatable by me, replace fern by a group if you want
+```bash
+ sudo chown -R fern:fern /opt/idea-IC-183.4886.37/
+```
+
 ## Configuration
 |Item|Value|
 |----|-----|
