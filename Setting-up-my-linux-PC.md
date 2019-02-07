@@ -497,3 +497,17 @@ sudo /etc/init.d/samba restart
 # Apple - it's magic
 # Unix - it's magic
 ```
+
+## Acer aspire
+### Config
+#### Grub
+```
+sudo vi /etc/default/grub
+GRUB_CMDLINE_LINUX_DEFAULT="nomodeset"
+#GRUB_TERMINAL=console
+#GRUB_GFXMODE=640x480
+#GRUB_GFXPAYLOAD_LINUX=640x480
+
+sudo update-grub
+# then reboot
+```
