@@ -127,7 +127,8 @@ https://beyondgrep.com/
 |`CTRL-w w`|jump to other window|
 |`:e src/app/**/[partial filename]<TAB>`|walk through all matching files and press <ENTER> to open the one you want|
 |`"+yy`|yank line to ubuntu clipboard|
-|`"+p`|paste from ubuntu clipboard|
+|`"*y`|in visual yank selection to ubuntu clipboard|
+|`"*p`|paste from ubuntu clipboard|
 |`ciw`|change word under cursor|
 |`:so $MYVIMRC`|reload vimrc|
 
