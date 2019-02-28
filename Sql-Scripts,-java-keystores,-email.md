@@ -53,10 +53,10 @@ SET QUOTED_IDENTIFIER ON
 GO
 
  /*
- *	Author: fernadog
+ *	Author: ferng
  *	Date:	23/01/17
  *
- *	Description:	Used by to generate report for DCS about new agreement driving licenece codes
+ *	Description:	Used to generate report about new codes
  *			
  *	Revision History:
  *
