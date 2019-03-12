@@ -1,4 +1,4 @@
-I must admit I like node better, it's more like proper programming, instead of massive magical frameworks everything I've encountered are just nice and tidy libraries.
+I must admit I like node better than java, it's more like proper programming, instead of massive magical frameworks everything I've encountered are just nice and tidy libraries.
 
 # Configure environment
 * Proxy:
