@@ -143,7 +143,7 @@ git reset --hard HEAD
 #what is going to be cleaned up
 git clean -n
 #clean it up
-git clean -f
+git clean -f -d
 
 #reset working head to remote
 git fetch origin
