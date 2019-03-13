@@ -1,10 +1,16 @@
 c development, what I want to be doing in my head when I say I'm a developer.
 
 # Configure environment
-* install tools:
+* install tools
 ```bash
 sudo apt update
 sudo apt-get dist-upgrade
 sudo apt autoremove
 sudo apt install build-essential
+```
+
+* build
+```bash
+# build with header in current
+gcc main.c dweightfunc.c -I.
 ```
