@@ -87,7 +87,7 @@ git merge origin/master
 ## Change review
 ```bash
 #review what's changed etc
-git status
+git status -u
 #tidy stuff if necessary and when your're happy this will add / update / delete files as necessary
 gitCom.sh "this is my comment"
 
