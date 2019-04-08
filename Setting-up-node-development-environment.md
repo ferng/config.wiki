@@ -21,7 +21,7 @@ set PYTHONPATH=%PYTHONPATH%;C:\Users\gonzalezf\Documents\bin\Python36-32\Lib
 
 ```
 
-* ubuntu specific
+* Ubuntu specific
 ```bash
 #create and configure directory for global dependencies
 mkdir .npm-packages
