@@ -34,17 +34,6 @@ export PATH=~/.npm-packages/bin:$PATH
 curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
 sudo apt-get install -y nodejs
 
-#update .profile with the node installation
-export NODEJS_HOME=/usr/lib/nodejs/node-v10.0.0-linux-x64
-
-
-set no_proxy="localhost,127.0.0.1,.xxx.xx.int,.xxx.xxx.uk,.xxx.org"
-set http_proxy=proxy.xxxx.org:8080
-set https_proxy=proxy.xxxx.org:8080
-set PATH=C:\devtools\nodejs\10.0.0;%PATH%
-set NPM_HOME=C:\devtools\nodejs\10.0.0
-set PATH=C:\Users\gonzalezf\Documents\bin\Python36-32;C:\Users\gonzalezf\Documents\bin\Python36-32\scripts;%PATH%
-set PYTHONPATH=%PYTHONPATH%;C:\Users\gonzalezf\Documents\bin\Python36-32\Lib
 ```
 
 # Package Management
