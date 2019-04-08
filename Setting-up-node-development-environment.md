@@ -23,6 +23,17 @@ set PYTHONPATH=%PYTHONPATH%;C:\Users\gonzalezf\Documents\bin\Python36-32\Lib
 
 * ubuntu specific
 ```bash
+#create and configure directory for global dependencies
+mkdir .npm-packages
+npm config set prefix '~/.npm-packages'
+
+#update path with global dependencies executable path
+export PATH=~/.npm-packages/bin:$PATH
+
+#install nodejs
+curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
+sudo apt-get install -y nodejs
+
 #update .profile with the node installation
 export NODEJS_HOME=/usr/lib/nodejs/node-v10.0.0-linux-x64
 
