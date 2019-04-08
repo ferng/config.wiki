@@ -18,6 +18,7 @@ set PATH=C:\devtools\nodejs\10.0.0;%PATH%
 set NPM_HOME=C:\devtools\nodejs\10.0.0
 set PATH=C:\Users\gonzalezf\Documents\bin\Python36-32;C:\Users\gonzalezf\Documents\bin\Python36-32\scripts;%PATH%
 set PYTHONPATH=%PYTHONPATH%;C:\Users\gonzalezf\Documents\bin\Python36-32\Lib
+
 ```
 
 
