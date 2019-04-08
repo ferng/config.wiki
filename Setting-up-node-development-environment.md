@@ -41,7 +41,7 @@ npm init
 # install angular cli
 npm install -g @angular/cli
 
-#new simnple app
+#new simple app
 ng new my-app
 
 #start dev server
