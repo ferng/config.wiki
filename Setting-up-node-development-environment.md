@@ -21,7 +21,6 @@ set PYTHONPATH=%PYTHONPATH%;C:\Users\gonzalezf\Documents\bin\Python36-32\Lib
 
 ```
 
-
 * ubuntu specific
 ```bash
 #update .profile with the node installation
