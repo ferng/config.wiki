@@ -20,7 +20,6 @@ set PATH=C:\Users\gonzalezf\Documents\bin\Python36-32;C:\Users\gonzalezf\Documen
 set PYTHONPATH=%PYTHONPATH%;C:\Users\gonzalezf\Documents\bin\Python36-32\Lib
 ```
 
-```
 
 * ubuntu specific
 ```bash
