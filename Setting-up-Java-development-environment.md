@@ -69,6 +69,8 @@ Make intellij dir updatable by me, replace fern by a group if you want
 |Keymap > Main Menu > Window > Editor Tabs > Unsplit|Ctrl+Alt+Shift+Slash|
 
 ## Plugins
+|Plugin|
+|----|
 |PMD|
 |Findbugs|
 |Checkstyle|
