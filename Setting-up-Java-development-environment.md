@@ -67,6 +67,8 @@ Make intellij dir updatable by me, replace fern by a group if you want
 |Keymap > Tool Windows > Maven Projects|Alt+0|
 |Keymap > Main Menu > Window > Editor Tabs > Split Horizontally|Ctrl+Alt+Slash|
 |Keymap > Main Menu > Window > Editor Tabs > Unsplit|Ctrl+Alt+Shift+Slash|
+|Keymap > Main Menu > VCS > Local History > Show History|Ctrl+Alt+Q & Ctrl+Alt+H|
+
 
 ## Plugins
 |Plugin|
