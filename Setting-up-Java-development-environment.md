@@ -39,7 +39,7 @@ rm javafx-*-apidocs.zip
 
 # Intellij
 
-## Configuration
+## Environment configuration
 Make intellij dir updatable by me, replace fern by a group if you want
 ```bash
  sudo chown -R fern:fern /opt/idea-IC-183.4886.37/
@@ -54,8 +54,9 @@ Make intellij dir updatable by me, replace fern by a group if you want
 |Editor > Code Style > Line Separator for new files|Unix and OSX (\n)|
 |Editor > General > Rich Text Copy|Off|
 |Editor > General > Code Folding|All Off|
-|Editor > General > Appearance > Show Breadcrumbs|Off|
+|Editor > General > Breadcrumbs > Off|
 |Editor > General > Appearance > Show parameter name hints|Off|
+|Editor > General > Appearance > Show external annotations inline|Off|
 |Editor > File and Code Templates|Remove all headers|
 |Tools > Web Browsers|Chrome|
 |Keymap > Tool Windows > Maven Projects|Alt+0|
@@ -66,6 +67,11 @@ Make intellij dir updatable by me, replace fern by a group if you want
 |Keymap > Tool Windows > Maven Projects|Alt+0|
 |Keymap > Main Menu > Window > Editor Tabs > Split Horizontally|Ctrl+Alt+Slash|
 |Keymap > Main Menu > Window > Editor Tabs > Unsplit|Ctrl+Alt+Shift+Slash|
+
+## Plugins
+|PMD|
+|Findbugs|
+|Checkstyle|
 
 ## Import Layouts
 |Editor > Code Style > Java > Imports|
