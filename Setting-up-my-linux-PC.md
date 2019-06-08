@@ -101,9 +101,6 @@ sudo apt install gnome-session
 sudo update-alternatives --config gdm3.css
 #select gnome-sell.css
 
-#remove unity session
-sudo apt purge unity-session
-
 #tidy up top bar
  sudo apt install gnome-shell-extension-pixelsaver
 ```
