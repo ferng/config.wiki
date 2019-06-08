@@ -98,6 +98,15 @@ WaylandEnable=false
 
 #remove unity session
 sudo apt purge unity-session
+
+#tidy up top bar
+ sudo apt install gnome-shell-extension-pixelsaver
+ sudo apt install gnome-shell-extension-pixelsaver
+ sudo apt install gnome-shell-extension-pixelsaver
+ sudo apt install gnome-shell-extension-pixelsaver
+ sudo apt install gnome-shell-extension-pixelsaver
+ sudo apt install gnome-shell-extension-pixelsaver
+sudo apt install gnome-shell-extension-pixelsaver
 ```
 
 
