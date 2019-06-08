@@ -118,6 +118,18 @@ MatchProduct "SynPS/2 Synaptics TouchPad"
 Option "Ignore" "on" 
 EndSection
 
+vi 51-synaptics-quirks.conf
+
+# add this section
+Section "InputClass"
+        Identifier "SynPS/2 Synaptics TouchPad"
+        MatchProduct "SynPS/2 Synaptics TouchPad"
+        MatchIsTouchpad "on"
+        MatchOS "Linux"
+        MatchDevicePath "/dev/input/event*"
+        Option "Ignore" "on"
+EndSection
+
 #restart xorg
 sudo systemctl restart lightdm
 ```
