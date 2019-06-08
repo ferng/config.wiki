@@ -109,7 +109,7 @@ sudo apt purge unity-session
 cat /proc/bus/input/devices
 
 cd /etc/X11/xorg.conf.d
-vi 51-synaptics.conf
+sudo vi 51-synaptics.conf
 
 # add this section
 Section "InputClass"
@@ -118,7 +118,8 @@ Section "InputClass"
   Option "Ignore" "on" 
 EndSection
 
-vi 51-synaptics-quirks.conf
+cd /usr/share/X11/xorg.conf.d
+sudovi 51-synaptics-quirks.conf
 
 # add this section
 Section "InputClass"
