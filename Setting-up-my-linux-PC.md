@@ -85,11 +85,16 @@ sudo apt-get install compizconfig-settings-manager compiz-plugins-extra
 * Enable application switcher (left panel)
 
 
-# Ubuntu Unity
+# Ubuntu Gnome
 ## Resize Display
 ```bash
 #reset xhost for sudo (Invalid MIT-MAGIC-COOKIE-1 key)
 xhost local:root
+
+#switch from wayland to xorg
+sudo vi /etc/gdm3/custom.conf
+#uncomment
+WaylandEnable=false
 ```
 
 
