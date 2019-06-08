@@ -112,22 +112,22 @@ cd /etc/X11/xorg.conf.d
 vi 51-synaptics.conf
 
 # add this section
-section "InputClass"
-Identifier "touchpad ignore SynPS/2 Synaptics duplicate"
-MatchProduct "SynPS/2 Synaptics TouchPad" 
-Option "Ignore" "on" 
+Section "InputClass"
+  Identifier "touchpad ignore SynPS/2 Synaptics duplicate"
+  MatchProduct "SynPS/2 Synaptics TouchPad" 
+  Option "Ignore" "on" 
 EndSection
 
 vi 51-synaptics-quirks.conf
 
 # add this section
 Section "InputClass"
-        Identifier "SynPS/2 Synaptics TouchPad"
-        MatchProduct "SynPS/2 Synaptics TouchPad"
-        MatchIsTouchpad "on"
-        MatchOS "Linux"
-        MatchDevicePath "/dev/input/event*"
-        Option "Ignore" "on"
+  Identifier "SynPS/2 Synaptics TouchPad"
+  MatchProduct "SynPS/2 Synaptics TouchPad"
+  MatchIsTouchpad "on"
+  MatchOS "Linux"
+  MatchDevicePath "/dev/input/event*"
+  Option "Ignore" "on"
 EndSection
 
 #restart xorg
