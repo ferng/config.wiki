@@ -73,7 +73,6 @@ Categories=Programming;
 gsettings set org.gnome.desktop.interface scaling-factor 1
 ```
 
-
 ## Cleaner applicaton switcher
 * install compizconfig
 ```bash
@@ -84,6 +83,14 @@ sudo apt-get install compizconfig-settings-manager compiz-plugins-extra
 * Search for Application Switcher (under window management or try Static Application switcher)
 * In general tab disable Icon (ugly icons off)
 * Enable application switcher (left panel)
+
+
+# Ubuntu Unity
+## Resize Display
+```bash
+#reset xhost for sudo (Invalid MIT-MAGIC-COOKIE-1 key)
+xhost local:root
+```
 
 
 # Hardware
