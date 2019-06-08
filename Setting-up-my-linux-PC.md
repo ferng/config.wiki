@@ -95,6 +95,9 @@ xhost local:root
 sudo vi /etc/gdm3/custom.conf
 #uncomment
 WaylandEnable=false
+
+#remove unity session
+sudo apt purge unity-session
 ```
 
 
