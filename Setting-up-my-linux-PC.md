@@ -96,6 +96,10 @@ sudo vi /etc/gdm3/custom.conf
 #uncomment
 WaylandEnable=false
 
+#set vanila gnome choose the 
+sudo apt install gnome-session
+sudo update-alternatives --config gdm3.css
+#select gnome-sell.css
 #remove unity session
 sudo apt purge unity-session
 
