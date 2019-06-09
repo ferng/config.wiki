@@ -157,6 +157,14 @@ gsettings set org.gnome.desktop.peripherals.touchpad send-events disabled
 * Install alsa mixer
 * Increase surround / headphone volume
 
+## Synths
+```bash
+# install qt4
+sudo apt install qt4-default
+
+# Download and install Carla
+https://kx.studio/Downloads
+
 
 # Samba
 ## Install Samba and set up drives
