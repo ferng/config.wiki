@@ -165,6 +165,9 @@ sudo apt install qt4-default
 # Download and install Carla
 https://kx.studio/Downloads
 
+# Configure patchbay connections
+qjackctl
+```
 
 # Samba
 ## Install Samba and set up drives
