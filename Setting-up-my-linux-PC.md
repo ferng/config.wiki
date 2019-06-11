@@ -162,11 +162,17 @@ gsettings set org.gnome.desktop.peripherals.touchpad send-events disabled
 # install qt4
 sudo apt install qt4-default
 
-# Download and install Carla
-https://kx.studio/Downloads
-
 # Configure patchbay connections
 qjackctl
+
+# Configure realtime
+sudo usermod -a -G audio MY_ID
+
+sudo vi /etc/security/limits.conf
+### realtime permission for jackd
+@audio   –  rtprio     99
+@audio   –  memlock    unlimited
+@audio   –  nice      -10
 ```
 
 # Samba
