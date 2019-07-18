@@ -30,7 +30,7 @@ npm config set prefix '~/.npm-packages'
 #update path with global dependencies executable path
 export PATH=~/.npm-packages/bin:$PATH
 
-#install nodejs
+#install nodejs - unknown platform (raspberry)
 curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
 sudo apt-get install -y nodejs
 
