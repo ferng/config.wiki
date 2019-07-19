@@ -34,6 +34,18 @@ export PATH=~/.npm-packages/bin:$PATH
 curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
 sudo apt-get install -y nodejs
 
+#install nodejs - precompiled
+# download from: https://nodejs.org/en/download/
+cd /usr/lib/nodejs
+sudo cp ~/Downloads/node-v10.16.0-linux-x64.tar.xz .
+sudo tar -xf node-v10.16.0-linux-x64.tar.xz 
+cd ~
+vi ~/.profile
+# Nodejs
+export NODEJS_HOME=/usr/lib/nodejs/node-v10.16.0-linux-x64
+export PATH=$NODEJS_HOME/bin:/home/fern/.npm-packages/bin:$PATH
+
+
 ```
 
 # Package Management
