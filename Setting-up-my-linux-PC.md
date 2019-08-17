@@ -542,7 +542,8 @@ sudo /etc/init.d/samba restart
 ### Set up clients
 ```
 # Windows
-\\192.168.1.252\EPSON_EPL-6200
+#select a shared printer by name
+http://192.168.1.252:631/printers/EPSON_EPL-6200
 
 # Apple - it's magic
 # Unix - it's magic
