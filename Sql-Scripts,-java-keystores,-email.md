@@ -178,8 +178,8 @@ DROP TABLE #aagc
 END
 ```
 
-# Java
-## Keystores
+# Keystores
+## Java
 ```bash
 #list certs
 keytool -keystore mc-idbi-mpi-ssl-cert.jks -list
@@ -195,6 +195,24 @@ openssl s_client -connect localhost:443 -key 3v_it.key
 curl --anyauth --post301 https://localhost:17143//fernWebService/fws
 curl -k --ssl --post301 https://localhost:17143//fernWebService/fws
 ```
+
+## Windows (self signed certs)
+```
+$cert = New-SelfSignedCertificate -DnsName <machine> -CertStoreLocation "cert:\localMachine\my"
+$pwd = ConvertTo-SecureString -String 'password1234' -Force -AsPlainText
+$path = ‘cert:\localMachine\my\’ + $cert.thumbprint
+Export-PfxCertificate -cert $path -FilePath C:\Users\me\Documents\powershellcert.pfx -Password $pwd
+```
+* run mmc -32
+* File | Add/Remove Snap-in
+* Certificates > Add
+* Computer Account
+* Local computer
+* Certificates (Local Computer) > Personal > Certificates > Find new cert
+* right click | properties | friendly name
+* right click | copy
+* Certificates (Local Computer) > Trusted Root Certification Auth
+* right click | paste
 
 # Email
 ```bash
