@@ -140,6 +140,29 @@ EndSection
 sudo systemctl restart lightdm
 ```
 
+## Bluetooth pairing issues
+* distrust and unpair keyboard
+* set keyboard on discoverable mode
+```bash
+bluetoothctl
+power on
+agent on
+scan on
+devices # to get the mac address
+pair <address>
+connect <address>
+trust <address>
+agent off
+quit
+```
+
+* reboot
+```bash
+systemctl start bluetooth
+```
+
+* reboot
+
 ### Control
 ```bash
 #disable if using mouse
