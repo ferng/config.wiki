@@ -10,6 +10,16 @@ A few bits of build config and general commands to set up the system and access 
 |8 Gb|Backup|Logical - Not Mounted||/dev/sda5|
 |32 Gb|Minimal Linux partition|Primary - Not Mounted|-|
 
+## Dual boot order
+```bash
+sudo vi /etc/default/grub
+GRUB_TIMEOUT=10
+GRUB_DEFAULT=saved
+
+#then
+sudo update-grub
+sudo grub-set-default <NUMBER>
+```
 
 # Security
 ## Firewall
