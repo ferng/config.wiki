@@ -140,29 +140,6 @@ EndSection
 sudo systemctl restart lightdm
 ```
 
-## Bluetooth pairing issues
-* distrust and unpair keyboard
-* set keyboard on discoverable mode
-```bash
-bluetoothctl
-power on
-agent on
-scan on
-devices # to get the mac address
-pair <address>
-connect <address>
-trust <address>
-agent off
-quit
-```
-
-* reboot
-```bash
-systemctl start bluetooth
-```
-
-* reboot
-
 ### Control
 ```bash
 #disable if using mouse
@@ -175,6 +152,32 @@ gsettings set org.gnome.desktop.peripherals.touchpad send-events enabled
 gsettings set org.gnome.desktop.peripherals.touchpad send-events disabled
 ```
 
+## Bluetooth pairing issues
+* distrust and unpair keyboard on both windows and linux
+* pair with ubuntu
+* pair with windows
+```bash
+sudo apt-get install chntpw
+# this is the windows partition
+cd /media/fern/625E099E5E096BDB/Windows/System32/config 
+chntpw -e SYSTEM
+cd ControlSet001\Services\BTHPORT\Parameters\Keys
+ls
+# shows the PCs bluetooth mac address
+cd aa1122334455
+# shows the paired bluetooth mac addresses so we need to get the paired key
+hex 001f20eb4c9a
+# copy everything after the :00000 then on a separate terminal
+cd /var/lib/bluetooth/
+sudo su
+# cd to this PCs bluetooth config
+cd 0C\:84\:DC\:44\:DE\:E8/
+# cd to the keyboard's paired config
+cd 00\:18\:00\:3A\:C3\:5A/
+vi info
+# replace the key with the value copied above
+sudo /etc/init.d/bluetooth restart
+```
 
 ## Alsa
 * Install alsa mixer
