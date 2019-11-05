@@ -274,6 +274,8 @@ Ok, it's all for coding (well mostly) but these are very specific tasks
 |`vi:Com`| in visual mode comment / uncomment whatever you selected|
 |`==`| opinionated formatting: current line|
 |`gg=G`| opinionated formatting: whole file|
+|`ciw""<ESC>p`|surround current word with quotes|
+|`ciw<p><CTL-r><CTL-o>"</p>`|surround current word with `<p></p>`|
 
 
 ### Tabular
