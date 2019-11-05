@@ -134,7 +134,8 @@ https://beyondgrep.com/
 
 
 ### sessions
-* VIM will open fern.sess if it exists or just plain nerdTree if it doesn't
+VIM will open fern.sess if it exists or just plain NERDTree otherwise
+
 |Command|Action|
 |-------|------|
 |`:mksession session.vim`|save session|
