@@ -259,6 +259,8 @@ Syntastic runs the linters stuff
 |-------|------|
 |`CTRL-h`|run SyntasticCheck to run the appropriate linter against the file type and report any problems|
 |`Fix`|run SyntasticCheck and fix any problems reported by the file type's linter|
+|`WL`|write and lint the file|
+|`WF`|write, fix, reload and lint the file|
 
 
 ### Coding
