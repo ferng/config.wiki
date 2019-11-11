@@ -38,11 +38,32 @@ rm javafx-*-apidocs.zip
 ```
 
 # Intellij
-
-## Environment configuration
-Make intellij dir updatable by me, replace fern by a group if you want
+## Install
 ```bash
- sudo chown -R fern:fern /opt/idea-IC-183.4886.37/
+cd /opt
+sudo cp ~/Downloads/ideaIC-2019.2.4.tar.gz .
+sudo tar -xvf ideaIC-2019.2.4.tar.gz
+
+#make intellij dir updatable by me, replace fern by a group if you want
+sudo chown -R fern:fern /opt/idea-IC-192.7142.36/
+```
+
+## Shortcuts
+### lubuntu
+```bash
+cd /usr/share/applications/
+sudo vi idea.desktop
+
+[Desktop Entry]
+Encoding=UTF-8
+Exec=/opt/idea-IC-192.7142.36/bin/idea.sh
+Icon=/opt/idea-IC-192.7142.36/bin/idea.png
+Type=Application
+Terminal=false
+Name=intellij
+GenericName=intellij
+StartupNotify=true
+Categories=Programming;
 ```
 
 ## Configuration
