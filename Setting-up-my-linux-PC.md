@@ -21,6 +21,21 @@ sudo update-grub
 sudo grub-set-default <NUMBER>
 ```
 
+## Boot to console
+```bash
+sudo vi /etc/default/grub
+GRUB_CMDLINE_LINUX_DEFAULT="text"
+GRUB_TERMINAL=console
+
+# then
+sudo update-grub
+
+# restart in gui
+reboot-gui.sh
+# restart in text 
+reboot-text.sh
+```
+
 # Security
 ## Firewall
 ```bash
