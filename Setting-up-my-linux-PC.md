@@ -75,6 +75,12 @@ StartupNotify=true
 Categories=Programming;
 ```
 
+## Fonts
+```bash
+cd /usr/share/fonts/truetype
+sudo mkdir google
+sudo cp ~/Downloads/Inconsolata-Regular.ttf google
+```
 
 # XCFE
 ## Configuration
