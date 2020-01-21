@@ -122,8 +122,9 @@ https://beyondgrep.com/
 |`yiw`|yank current word excluding trailing space|
 |`CTRL-O`|go to older position|
 |`CTRL-I`|go to newer position|
-|`:split`|windows horizontally|
-|`:only`|close other window|
+|`:CTRL-w s`|split windows horizontally|
+|`:res 10`|change this split to 10 lines|
+|`:CTRL-w o`|close other window|
 |`CTRL-w w`|jump to other window|
 |`:e src/app/**/[partial filename]<TAB>`|walk through all matching files and press <ENTER> to open the one you want|
 |`"+yy`|yank line to ubuntu clipboard|
