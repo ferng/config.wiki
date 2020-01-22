@@ -141,7 +141,7 @@ VIM will open fern.sess if it exists or just plain NERDTree otherwise
 |-------|------|
 |`:mksession session.vim`|save session|
 |`:so session.vim`|load session|
-|`:Ws`|save session to default 'fern.sess'|
+|`:WS`|save session to default 'fern.sess'|
 |`vi -S session.vim`|start vim with that session|
 
 
