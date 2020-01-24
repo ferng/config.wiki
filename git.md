@@ -135,6 +135,9 @@ git commit --amend --no-edit
 #differences between current and last commit
 git diff
 
+#differences between current and last commit excluding one file
+git diff -- . ':(exclude)package-lock.json'
+
 #differences between last commit and repository
 git diff origin/master
 
