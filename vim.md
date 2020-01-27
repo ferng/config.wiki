@@ -319,3 +319,11 @@ Makes vi act a bit more like a word processor
 |`[s`|go to previous misspelling|
 |`]s`|go to next misspelling|
 |`z=`|list corrections for misspelling under cursor|
+
+
+### Command line
+Bits that maybe needed at the command line
+
+|Command|Action|
+|-------|------|
+|`find . -iname '*.swp' -exec rm '{}' \;`|clean up swp after a pc shutdown|
