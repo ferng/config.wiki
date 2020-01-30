@@ -11,12 +11,15 @@
 [c](c)
 * c
 
+[Set up node js development environment](Setting-up-node-development-environment)
+* **Language:** installation, configuration
+
+[Set up node python development environment](Setting-up-python-development-environment)
+* **Language:** installation, configuration
+
 [Set up Java development environment](Setting-up-Java-development-environment)
 * **Language:** installation, configuration
 * **IDEs:** intellij, eclipse
-
-[Set up node js development environment](Setting-up-node-development-environment)
-* **Language:** installation, configuration
 
 [General utilities that make life a bit easier](Tools-and-utilities)
 * **General:** conEmu.
