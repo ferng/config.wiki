@@ -269,14 +269,17 @@ Ok, it's all for coding (well mostly) but these are very specific tasks
 
 |Command|Action|
 |-------|------|
-|`TAB`|indent all lines between current line and mark `a` inclusive or just current line if no mark is set|
-|`SHIFT-TAB`|un-indent all lines between current line and mark `a` inclusive or just current line if no mark is set|
 |`,/`|comment / un-comment all lines between current line and mark `a` inclusive or just current line if no mark is set|
 |`<range>Com`| comment / uncomment all lines in the range|
 |`vip:Com`| in visual mode comment / uncomment in surrounding paragraph / function|
 |`vi:Com`| in visual mode comment / uncomment whatever you selected|
 |`==`| opinionated formatting: current line|
 |`gg=G`| opinionated formatting: whole file|
+|`>>`|indent current line|
+|`5>>`|indent 5 lines from current line|
+|`]p`|paste indenting lines to block level|
+|`TAB`|indent all lines between current line and mark `a` inclusive or just current line if no mark is set|
+|`SHIFT-TAB`|un-indent all lines between current line and mark `a` inclusive or just current line if no mark is set|
 |`ciw""<ESC>p`|surround current word with quotes|
 |`ciw<p><CTL-r><CTL-o>"</p>`|surround current word with `<p></p>`|
 
