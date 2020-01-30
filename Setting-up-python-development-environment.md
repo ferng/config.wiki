@@ -1,10 +1,9 @@
-I must admit I like node better than java, it's more like proper programming, instead of massive magical frameworks everything I've encountered are just nice and tidy libraries.
+(taken from the node page) I must admit I like python better than java, it's more like proper programming, instead of massive magical frameworks everything I've encountered are just nice and tidy libraries.
+
 
 # Configure environment
-* Proxy:
+* Pylint:
 ```bash
-npm config set proxy http://fernandog:myPassword@10.1.10.15:8080
-npm config set https-proxy http://fernandog:myPassword@10.1.10.15:8080
-npm config set strict-ssl false
-
+sudo apt install python3-pip
+sudo pip3 install pylint
 ```
