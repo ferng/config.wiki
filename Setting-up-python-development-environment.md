@@ -5,5 +5,7 @@
 * Pylint:
 ```bash
 sudo apt install python3-pip
-sudo pip3 install pylint
+
+#python 3.6.9
+pip3 install "pylint==1.9.2"
 ```
