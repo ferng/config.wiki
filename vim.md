@@ -277,6 +277,12 @@ Ok, it's all for coding (well mostly) but these are very specific tasks
 |`gg=G`| opinionated formatting: whole file|
 |`>>`|indent current line|
 |`5>>`|indent 5 lines from current line|
+|`>>`|indent current line|
+|`>i{`|indent inner block|
+|`<i{`|un-indent inner block|
+|`=i{`|re-indent contents of block|
+|`=a{`|re-indent contents of block and braces|
+|`=2{`|re-indent this block and containing block|
 |`]p`|paste indenting lines to block level|
 |`TAB`|indent all lines between current line and mark `a` inclusive or just current line if no mark is set|
 |`SHIFT-TAB`|un-indent all lines between current line and mark `a` inclusive or just current line if no mark is set|
