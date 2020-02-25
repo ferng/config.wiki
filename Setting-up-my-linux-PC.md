@@ -296,9 +296,7 @@ sudo apt-get install ntp
 
 # Google Chrome
 ## Installation
-* install chromium from aptitude
 * download chrome
-* uninstall chromium
 * as root: run aptitude to install
   * libgconf2-4
   * libcurl3
@@ -306,6 +304,20 @@ sudo apt-get install ntp
 ```bash
 dpkg -i google-chrome-stable_current_amd64.deb
 ```
+
+## Updates
+```bash
+# add chrome repository
+wget -q -O - https://dl-ssl.google.com/linux/linux_signing_key.pub | sudo apt-key add -
+
+# add chrome ppa
+sudo sh -c 'echo "deb [arch=amd64] http://dl.google.com/linux/chrome/deb/ stable main" >> /etc/apt/sources.list.d/google.list'
+
+# install / update it
+sudo apt-get update
+sudo apt-get install google-chrome-stable
+```
+
 
 ## Configuration
 * System Settings > Default Applications > Browser > Select > Internet > google-chrome
