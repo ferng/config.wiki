@@ -210,6 +210,12 @@ vi info
 sudo /etc/init.d/bluetooth restart
 ```
 
+### restart bluetooth
+```bash
+sudo systemctl restart bluetooth.service
+```
+
+
 ## Alsa
 * Install alsa mixer
 * Increase surround / headphone volume
