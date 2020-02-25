@@ -7,6 +7,14 @@ sudo apt update
 sudo apt-get dist-upgrade
 sudo apt autoremove
 sudo apt install build-essential
+sudo apt install splint
+sudo apt autoremove
+```
+
+* prebuild
+```bash
+# lint
+splint main.c
 ```
 
 * build
