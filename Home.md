@@ -11,6 +11,9 @@
 [c](c)
 * c
 
+[embedded development](embedded)
+* arduino
+
 [Set up node js development environment](Setting-up-node-development-environment)
 * **Language:** installation, configuration
 
