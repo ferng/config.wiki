@@ -20,9 +20,10 @@ arduino-cli core list
 ```
 
 ## arduino
-```bash
-sudo apt install --reinstall arduino
-```
+* download the ide: https://www.arduino.cc/en/main/software
+* untar file
+* navigate to directory
+* install ```./install.sh```
 
 ## environment
 ```bash
