@@ -42,3 +42,14 @@ arduino-cli compile --fqbn arduino:avr:uno MyFirstSketch
 #upload
 arduino-cli upload -p /dev/ttyACM0 --fqbn arduino:avr:uno MyFirstSketch
 ```
+
+# sigrok
+* plug in analyzer
+## install sigrok
+```bash
+sudo apt-get update -y
+sudo apt-get install -y sigrok
+```
+
+# pulseview
+* start pulseview: ```pulseview```
