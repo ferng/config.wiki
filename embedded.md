@@ -52,4 +52,4 @@ sudo apt-get install -y sigrok
 ```
 
 # pulseview
-* start pulseview: ```pulseview```
+* start pulseview: ```sudo pulseview```
