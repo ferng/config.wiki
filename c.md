@@ -22,3 +22,9 @@ splint main.c
 # build with header in current
 gcc main.c dweightfunc.c -I.
 ```
+
+* environment
+```bash
+# show gcc library locations
+`gcc -print-prog-name=cpp` -v
+```
