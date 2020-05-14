@@ -1,6 +1,6 @@
 I had too much grief with STS, it stomped all over my repositories (filling them up with maven shit like configs and local sources, everything took hours to do (what with maven pulling down and refreshing stuff all the time), then STS started crashing, went back to Eclipse which was a bit better, but not much. In the end I just jumped to Intellij for Java stuff, works like a charm.
 
-# Java
+# Java 8
 ## Install Windows
 * Download: http://www.oracle.com/technetwork/java/javase/downloads/index.html
 * Set up path
@@ -16,7 +16,17 @@ sudo apt-get update
 sudo apt-get install oracle-java8-installer
 ```
 
-## Install Java Documentation
+# Java 11
+* Download OpenJdk: https://adoptopenjdk.net/?variant=openjdk11&jvmVariant=openj9
+## Install Linux
+```bash
+cd ~/Downloads
+sudo tar xfvz OpenJDK11U-jdk_x64_linux_openj9_11.0.7_10_openj9-0.20.0.tar.gz --directory /usr/lib/jvm
+
+```
+
+
+# Install Java Documentation
 * Download java documentation:
   * http://www.oracle.com/technetwork/java/javase/documentation/jdk8-doc-downloads-2133158.html
 
