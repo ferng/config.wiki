@@ -18,11 +18,27 @@ sudo apt-get install oracle-java8-installer
 
 # Java 11
 * Download OpenJdk: https://adoptopenjdk.net/?variant=openjdk11&jvmVariant=openj9
-## Install Linux
+* Install
 ```bash
 cd ~/Downloads
 sudo tar xfvz OpenJDK11U-jdk_x64_linux_openj9_11.0.7_10_openj9-0.20.0.tar.gz --directory /usr/lib/jvm
+```
+* Update environment permanently if that's what you want
+```bashrc
+sudo vi /etc/profile.d/jdk.csh 
+sudo vi /etc/profile.d/jdk.sh
+```
 
+
+
+# Migrate project from Java 8 to Java 11
+* Install java 11
+* Upgrade to Maven 3.6.0
+pom.xml
+```bash
+        <maven-surefire.version>2.22.2</maven-surefire.version>
+        <maven-failsafe.version>2.22.2</maven-failsafe.version>
+        <maven-compiler.version>3.8.0</maven-compiler.version>
 ```
 
 
