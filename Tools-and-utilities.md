@@ -89,6 +89,7 @@ ssh -f fern@dsadsa-cd01-int-01-avip -L20064:localhost:4848 -N
 ||`~/.bash_profile`|
 ||`~/.bash_login`|
 ||`~/.profile`|
+||`/etc/profile.d/*`|
 |||
 |**interactive non-login shell (bash)**|`~/.bashrc`|
 |||
