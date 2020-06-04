@@ -199,7 +199,7 @@ cp <library>.jar WebContent/WEB-INF/lib
 
 # Mongo
 ## Install
-* Once the installation is complete the daemon has to be enables -mongo still thinks upstart is used but it now uses systemd
+* Once the installation is complete the daemon has to be enabled -mongo still thinks upstart is used but it now uses systemd
 
 ```bash
 sudo systemctl --system daemon-reload
