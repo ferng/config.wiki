@@ -198,7 +198,8 @@ cp <library>.jar WebContent/WEB-INF/lib
 ```
 
 # Mongo
-## Install: https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/
+## Install
+* Download from https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/
 * Once the installation is complete the daemon has to be managed
 ```bash
 sudo systemctl start mongod
