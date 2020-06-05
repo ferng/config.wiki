@@ -198,13 +198,36 @@ cp <library>.jar WebContent/WEB-INF/lib
 ```
 
 # Mongo
-## Install
-* Once the installation is complete the daemon has to be enabled -mongo still thinks upstart is used but it now uses systemd
-
+## Install: https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/
+* Once the installation is complete the daemon has to be managed
 ```bash
-sudo systemctl --system daemon-reload
-sudo systemctl enable mongod.service
+sudo systemctl start mongod
+# run this if the above fails and try again
+sudo systemctl daemon-reload
+sudo systemctl status mongod
+sudo systemctl stop mongod
 ```
+
+## Mongo shell
+```bash
+mongo
+show dbs
+use main
+db.getCollection('users').find({})
+```
+
+##
+* Download from: RoboT3 https://robomongo.org/download
+```bash
+cd /usr/local/bin
+sudo mv robo3t-1.3.1-linux-x86_64-7419c406.tar.gz /usr/local/bin
+cd /usr/local/bin
+sudo tar -xvzf robo3t-1.3.1-linux-x86_64-7419c406.tar.gz
+sudo mv robo3t-1.3.1-linux-x86_64-7419c406 robomonogo
+cd robomongo/bin
+./robo3t
+```
+
 
 # HSQLDB
 Enough of a DB for dev without killing the environment
