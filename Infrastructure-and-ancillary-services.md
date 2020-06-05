@@ -90,7 +90,7 @@ description "Tomcat Server"
   stop on runlevel [!2345]
   respawn
   respawn limit 10 5
-
+./robo3t 
   setuid tomcat
   setgid tomcat
 
@@ -218,7 +218,7 @@ db.getCollection('users').find({})
 ```
 
 ## RoboT3
-* Download from: RoboT3 https://robomongo.org/download
+* Download from: https://robomongo.org/download
 ```bash
 cd /usr/local/bin
 sudo mv robo3t-1.3.1-linux-x86_64-7419c406.tar.gz /usr/local/bin
