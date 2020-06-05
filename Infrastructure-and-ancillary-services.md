@@ -217,7 +217,7 @@ use main
 db.getCollection('users').find({})
 ```
 
-##
+## RoboT3
 * Download from: RoboT3 https://robomongo.org/download
 ```bash
 cd /usr/local/bin
