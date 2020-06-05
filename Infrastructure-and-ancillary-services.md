@@ -227,6 +227,7 @@ sudo tar -xvzf robo3t-1.3.1-linux-x86_64-7419c406.tar.gz
 sudo mv robo3t-1.3.1-linux-x86_64-7419c406 robomonogo
 cd robomongo/bin
 ./robo3t
+/usr/local/bin/robomongo/bin/robot3
 ```
 
 
@@ -313,6 +314,19 @@ vi conf/activemq.xml
 bin/activemq start
 logon: admin/admin
 ```
+
+# Postman
+## Installation
+* Download from: https://www.postman.com/downloads/
+```bash
+cd /usr/local/bin
+sudo mv ~/Downloads/Postman-linux-x64-7.25.0.tar.gz .
+sudo tar -xvzf Postman-linux-x64-7.25.0.tar.gz
+cd Postman
+./Postman
+/usr/local/bin/Postman/Postman
+```
+
 
 # The Grinder
 ## Installation
