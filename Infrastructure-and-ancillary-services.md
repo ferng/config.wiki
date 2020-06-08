@@ -227,7 +227,7 @@ sudo tar -xvzf robo3t-1.3.1-linux-x86_64-7419c406.tar.gz
 sudo mv robo3t-1.3.1-linux-x86_64-7419c406 robomonogo
 cd robomongo/bin
 ./robo3t
-/usr/local/bin/robomongo/bin/robot3
+/usr/local/bin/robomongo/bin/robo3t
 ```
 
 
