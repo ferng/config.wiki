@@ -40,7 +40,7 @@
 
 # Applications
 [Set up Db, JMS server, infrastructure, etc](Infrastructure-and-ancillary-services)
-* **Supporting Applicatons:** ActiveMq, The Grinder
+* **Supporting Applicatons:** ActiveMq, The Grinder, Postman
 * **Databases:** Hsqldb, Mongo
 * **App servers:** jboss, tomcat, weblogic.
 
