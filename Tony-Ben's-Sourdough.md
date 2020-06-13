@@ -4,7 +4,7 @@ Sourdough is a nice tasty bread, it goes well with butter or cheese, or butter a
 
 ## Is it difficult?
 
-No, just follow the simple steps below
+No, just follow the simple steps below. I've put the time of day I do each step but you can move the schedule about to suit you
 
 ## How do I make it?
 
@@ -63,7 +63,7 @@ You will use starter instead of yeast, once you have the starter you can keep it
 * Put the mixture in a Kilner jar and put that in the fridge not on top of
 
 ## Let's make some bread
-#### Mix the starter
+#### Mix the starter (Day 1, 9am)
 * Give the starter a little stir while it is still in the jar
 * Take 200g of starter
 * Take 80g of flour
@@ -73,11 +73,11 @@ You will use starter instead of yeast, once you have the starter you can keep it
 * Mix 100g of flour and 100g of water
 * Add this to the starter jar mix, mix it well and put it back in the fridge 
 
-#### Mix the rest of the ingredients
+#### Mix the rest of the ingredients (Day 1, 12pm)
 * Take 350g of flour and 220g of water
 * In a bigger bowl mix these two together, cover it with a plate and put it somewhere warm for about 1 hour
 
-#### Mix the loaf
+#### Mix the loaf (Day 1, 1pm)
 * Take the starter mix from the small bowl and mix it with the stuff in the big bowl
 * Mix it so everything is homogenised (mixed well together and evenly)
 * Tip it out onto your work surface
@@ -94,9 +94,11 @@ You will use starter instead of yeast, once you have the starter you can keep it
 * Tip the dough onto a work surface and knead it for a minute or so
 * Shape it into a ball or a roll and put it in the basket
 * Put a plastic bag or shower cap over the basket and let it rest for about 3 hours
-* Put it in the fridge for about 20 hours
 
-#### Baking
+#### Raising (Day 1, 7pm)
+* Put it in the fridge for about 22 hours
+
+#### Baking (Day 2, 5pm)
 * Gently flip over the banneton onto a baking tray (like you do when making a Spanish omelette
 * Cut a nice couple of slashes on top of the loaf if you want to, an old style shaving blade is perfect, a knife won't work
 * Put the oven on at gas mark 6
