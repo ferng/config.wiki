@@ -4,7 +4,7 @@ Sourdough is a nice tasty bread, it goes well with butter or cheese, or butter a
 
 ## Is it difficult?
 
-No, 
+No, just follow the simple steps below
 
 ## How do I make it?
 
