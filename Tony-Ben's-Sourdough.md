@@ -4,7 +4,7 @@ Sourdough is a nice tasty bread, it goes well with butter or cheese, or butter a
 
 ## Is it difficult?
 
-No
+No, 
 
 ## How do I make it?
 
@@ -64,14 +64,14 @@ You will use starter instead of yeast, once you have the starter you can keep it
 
 ## Let's make some bread
 #### Mix the starter
-* Give the starter a give stir while it is still in the jar
+* Give the starter a little stir while it is still in the jar
 * Take 200g of starter
 * Take 80g of flour
 * Mix these together in a small bowl, cover it with a plate and put it somewhere warm for about 4 hours
 
 #### Replenish the starter for next time
 * Mix 100g of flour and 100g of water
-* Add these to the starter jar mix, mix it well and put it back in the fridge 
+* Add this to the starter jar mix, mix it well and put it back in the fridge 
 
 #### Mix the rest of the ingredients
 * Take 350g of flour and 220g of water
