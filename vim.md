@@ -28,50 +28,7 @@ So when I'm off the clock I choose smaller languages with a small footprint, if 
 
 And although you can use Intellij, or pycharm or Eclipse for that it's over kill.
 
-A couple of years ago I came across Atom and Visual Studio Code at the same time when I started playing with Node js for a big chunk of my free time. Having tried both VSCode was a clear winimport { GroceryGetter, JunkHauler, CopAttractor } from './vehicles';
-import { SimpleAPI } from './simple-api'
-import * as express from 'express'
-
-abstract class App {
-
-	static get port(): number { return 3000 }
-
-	static init(): any {
-
-		switch (process.argv[2]) {
-
-			case 'start-server':
-				return App.start_server()
-			case 'list-vehicles':
-				return SimpleAPI.list_vehicles()
-			default:
-				return App.display_help()
-		}
-	}
-
-	static start_server(): void {
-		
-		const server = express()
-		server.get('/make-vehicle', App.make_vehicle)
-		server.get('/', (req, res) => { res.send('call /make-vehicle to create a vehicle') })
-		server.listen(App.port, () => { console.log('Listening on port ' + App.port) })
-	}
-
-	static make_vehicle(request: express.Request, response: express.Response) {
-		
-		let types: Array<string> = [ GroceryGetter.name, CopAttractor.name, JunkHauler.name ]
-		if (!request.query.class || !types.includes(request.query.class)) { 
-			return response.send('class parameter must be one of [ ' + types.join(' | ') + ' ]')
-		}
-
-		SimpleAPI.make_vehicle(request.query.class)
-			.then((vehicle) => { response.json(vehicle) })
-	}
-
-	static display_help() { console.log('usage: index.ts [ start-server | list-vehicles ]')}
-}
-
-App.init()ner, much faster and very clean. Roll forward a few years and there's now quite a bit of clutter in VSCode, the proliferation of icons everywhere for something as simple as file types was the first indication of it loosing some of it's edge.
+A couple of years ago I came across Atom and Visual Studio Code at the same time when I started playing with Node js for a big chunk of my free time. Having tried both, VSCode was a clear winner, much faster and very clean. Roll forward a few years and there's now quite a bit of clutter in VSCode, the proliferation of icons everywhere for something as simple as file types was the first indication of it loosing some of it's edge.
 
 Then I got a new PC and thought "ew! I don't want to clutter it all up with tons of junk" to that end I started looking at options. Luckily as it was a Unix box I was spoilt for choice, but the way forward was clear, having used vim for editing stuff directly on hosts, editing commit messages and a myriad of other little tasks I was quite happy to give that a go; also with it being something I getting on for 30 years ago suited me.
 
