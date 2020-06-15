@@ -71,7 +71,7 @@ You will use starter instead of yeast, once you have the starter you can keep it
 
 #### Replenish the starter for next time
 * Mix 100g of flour and 100g of water
-* Add this to the starter jar mix, mix it well and put it back in the fridge 
+* Add this to the starter jar mix, mix it well and put it back in the fridge if you're not going to make another loaf for a week. Or leave it out and you'll be able to make another loaf tomorrow.
 
 #### Mix the rest of the ingredients (Day 1, 12pm)
 * Take 350g of flour and 220g of water
@@ -86,8 +86,8 @@ You will use starter instead of yeast, once you have the starter you can keep it
 
 #### The magic bit
 1. Wait 30 minutes 
-2. Stretch and fold the mixture in the bowl: https://www.youtube.com/watch?v=HprDjPWuiN8
-3. Go to step 1. and repeat this for about 3 hours doing a stretch and fold every 30 minutes
+2. Stretch and fold the mixture in the bowl: https://www.youtube.com/watch?v=HprDjPWuiN8 while mixing in 8g of salt. IMPORTANT!! don't add any more salt after the first stretch and fold
+3. Go to step 1. and repeat this for about 3 hours doing a stretch and fold every 30 minutes (remember that the salt is only added during the first stretch and fold
 
 #### Shaping
 * Sprinkle rice flour onto the banneton
