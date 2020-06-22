@@ -215,6 +215,12 @@ sudo /etc/init.d/bluetooth restart
 sudo systemctl restart bluetooth.service
 ```
 
+## Bluetooth headset
+```bash
+sudo apt install pulseaudio-module-bluetooth 
+pulseaudio -k
+pulseaudio --start
+```
 
 ## Alsa
 * Install alsa mixer
