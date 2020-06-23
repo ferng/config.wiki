@@ -274,8 +274,9 @@ Ok, it's all for coding (well mostly) but these are very specific tasks
 |`vip:Com`| in visual mode comment / uncomment in surrounding paragraph / function|
 |`vi:Com`| in visual mode comment / uncomment whatever you selected|
 |`==`| opinionated formatting: current line|
-|`gg=G`| opinionated formatting: whole file|
 |`retab!`|apply current tab settings|
+|`gg=G`|opinionated formatting: whole file|
+|`FT`|retab! and gg=G|
 |`>>`|indent current line|
 |`5>>`|indent 5 lines from current line|
 |`>>`|indent current line|
