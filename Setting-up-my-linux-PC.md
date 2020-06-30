@@ -187,6 +187,15 @@ gsettings set org.gnome.desktop.peripherals.touchpad send-events disabled
 * distrust and unpair keyboard on both windows and linux
 * pair with ubuntu
 * pair with windows
+
+### windows
+* in windows open `Control Panel\Hardware and Sound\Devices and Printers` in explorer
+* right click on the keyboard
+* click properties
+* click Bluetooth tab
+* make a note of the unique identifier `00:18:00:3a:c3:5a`
+
+### ubuntu
 ```bash
 sudo apt-get install chntpw
 # this is the windows partition
