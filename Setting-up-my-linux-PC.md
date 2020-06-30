@@ -196,6 +196,7 @@ gsettings set org.gnome.desktop.peripherals.touchpad send-events disabled
 * make a note of the unique identifier `00:18:00:3a:c3:5a`
 
 ### ubuntu
+* open the windows partition in explorer (just to mount it)
 ```bash
 sudo apt-get install chntpw
 # this is the windows partition
@@ -204,9 +205,12 @@ chntpw -e SYSTEM
 cd ControlSet001\Services\BTHPORT\Parameters\Keys
 ls
 # shows the PCs bluetooth mac address
-cd aa1122334455
-# shows the paired bluetooth mac addresses so we need to get the paired key
-hex 001f20eb4c9a
+cd 0c84dc44dee8
+ls
+# shows the paired bluetooth mac addresses for the keyboard (check against the bluetooth Identifier you got in windows) so we need to get the paired key
+hex 0018003ac35a
+:00000  15 6C C5 97 9F 01 29 37 E3 6B 7F 94 6D 04 98 94 .l....)7.k..m...
+
 # copy everything after the :00000 then on a separate terminal
 cd /var/lib/bluetooth/
 sudo su
@@ -215,7 +219,8 @@ cd 0C\:84\:DC\:44\:DE\:E8/
 # cd to the keyboard's paired config
 cd 00\:18\:00\:3A\:C3\:5A/
 vi info
-# replace the key with the value copied above
+# replace the key with the value copied above (removing spaces)
+156CC5979F012937E36B7F946D049894
 sudo /etc/init.d/bluetooth restart
 ```
 
