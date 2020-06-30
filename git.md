@@ -101,6 +101,9 @@ git lg -p
 
 ## Branches
 ```bash
+#list branches
+git branch
+
 #throw away local changes
 git checkout -f 
 
@@ -201,3 +204,25 @@ git bisect bad
 
 # git then loops until there is no more chopping to do. now you know what commit broke it so stop bisecting
 git bisect reset
+
+## Merge two git projects into one, there will ne no re-export
+```bash
+#make a new project
+mkdir new_proj
+cd new_proj
+git init
+vi README.md
+git add .
+git commit -m “Initial commit”
+
+#merge a project into it
+git remote add -f calendar https://github.com/ferng/calendar.git
+git merge calendar/master --allow-unrelated-histories
+
+#fix any conflicts, move files about
+
+#remove unwanted remote
+git remote rm calendar
+
+#final post merge push
+```
