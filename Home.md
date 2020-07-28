@@ -38,6 +38,9 @@
 * **Application build and deploymentdeployment:** Ant, maven, jenkins, javadoc
 * **Environment:** Vagrant and Docker.
 
+[aws](aws)
+* serverless and serveless offline
+
 # Applications
 [Set up Db, JMS server, infrastructure, etc](Infrastructure-and-ancillary-services)
 * **Supporting Applicatons:** ActiveMq, The Grinder, Postman
