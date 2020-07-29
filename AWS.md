@@ -24,6 +24,14 @@ serverless create --template aws-nodejs --path my-service
 serverless config credentials --provider aws --key xxxxxxxxxxxxxx --secret xxxxxxxxxxxxxx
 ```
 
+### Configure region
+```bash
+vi serverless.yml
+
+  stage: dev                                                                    
+  region: eu-west-2                               ```
+```
+
 ### Deploy to aws
 ```bash
 serverless deploy -v
