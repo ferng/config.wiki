@@ -183,6 +183,10 @@ gsettings set org.gnome.desktop.peripherals.touchpad send-events enabled
 gsettings set org.gnome.desktop.peripherals.touchpad send-events disabled
 ```
 
+## Trackball sensitivity
+* install xinput ```sudo apt install xinput```
+* run ```./trackballAccel.sh```
+
 ## Bluetooth pairing issues
 * distrust and unpair keyboard on both windows and linux
 * pair with ubuntu
