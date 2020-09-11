@@ -51,6 +51,9 @@
 * **SQL:** Oracle, MsSQL
 * **Java:** Keystores.
 
+# Music
+* [Synths](synths)
+
 # Pre-github projects
 * [Mr Peacock](Mr-Peacock)
 * [Peacock Library](Mr-Peacock-Library)
