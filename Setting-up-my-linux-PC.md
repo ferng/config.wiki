@@ -105,7 +105,7 @@ gsettings set org.gnome.desktop.interface scaling-factor 1
 ```
 
 ## Cleaner applicaton switcher
-* install compizconfig
+* Install compizconfig
 ```bash
 sudo apt-get install compizconfig-settings-manager compiz-plugins-extra
 ```
