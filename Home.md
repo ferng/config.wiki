@@ -28,6 +28,7 @@
 * **General:** conEmu.
 * **Comms:** tcpMon, putty.
 * **Unix:** command line.
+* **Encryption:** PGP.
 
 # Dev Stuff
 [Git](git)
