@@ -295,7 +295,6 @@ sudo tune2fs -c -1 /dev/sda11
 sudo apt-get install ntp
 ```
 
-
 # Google Chrome
 ## Installation
 * download chrome
@@ -305,6 +304,15 @@ sudo apt-get install ntp
 * install chrome: 
 ```bash
 dpkg -i google-chrome-stable_current_amd64.deb
+```
+
+# Thunderbird
+* Download: https://www.thunderbird.net/en-GB/
+```bash
+cd /usr/local
+sudo cp ~/Downloads/thunderbird-78.2.2.tar.bz2 .
+sudo tar -xvf thunderbird-78.2.2.tar.bz2 
+sudo rm -rf thunderbird-78.2.2.tar.bz2 
 ```
 
 ## Updates
