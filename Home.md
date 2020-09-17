@@ -1,7 +1,7 @@
 # Setup my PC
 [Set up PC and linux environment](Setting-up-my-linux-PC)
 * **System:** disk partitioning, external drive access.
-* **Software:** xcfe, kde, chrome, moin moin, screen.
+* **Software:** xcfe, kde, chrome, moin moin, screen, thunderbird.
 * **Housekeeping:** backups, fsck tuning, system time.
 
 [Set up PC and windows environment](Setting-up-my-windows-PC)
@@ -51,7 +51,7 @@
 * **SQL:** Oracle, MsSQL
 * **Java:** Keystores.
 * **Encryption:** PGP.
-* **EMail:** command line, thunderbird
+* **EMail:** command line
 # Music
 * [Synths](synths)
 
