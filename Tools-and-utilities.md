@@ -163,24 +163,3 @@ snoop -digb1376002 -o noUrlActivitity.cap  -x tcp port 8443
 touch -t 201303111152 integrationserver-billdesk-server-1.29
 find ./ -exec touch -t 201303111152 {} \;
 ```
-
-## Managing keys
-```bash
-#import someone else's keys
-gpg --import 0xB56BA117BC104F8CF96BDC530B922CA7649D5576.asc 
-
-#add another email address to my key
-gpg --edit-key <key-id>
-  gpg> adduid
-  Real Name: <name>
-  Email address: <email>
-  Comment: <comment or Return to none>
-  Change (N)ame, (C)omment, (E)mail or (O)kay/(Q)uit? O
-  Enter passphrase: <password>
-  gpg> uid <uid>
-  gpg> trust
-  Your decision? 5
-  Do you really want to set this key to ultimate trust? (y/N) y
-  gpg> save
-```
-
