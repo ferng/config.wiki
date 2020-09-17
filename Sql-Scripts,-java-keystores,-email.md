@@ -214,7 +214,42 @@ Export-PfxCertificate -cert $path -FilePath C:\Users\me\Documents\powershellcert
 * Certificates (Local Computer) > Trusted Root Certification Auth
 * right click | paste
 
+# PGP
+## Generate key
+```bash
+gpg --gen-key
+#last sixteen chars are your key ID
+
+#update .profile with key if necessary
+export GPGKEY=D8FC66D2
+
+#create ASCII armored version
+gpg --o pubkey.asc --export -a $GPGKEY
+gpg --armour -o seckey.asc --export-secret-keys
+```
+
+## Managing keys
+```bash
+#import someone else's keys
+gpg --import 0xB56BA117BC104F8CF96BDC530B922CA7649D5576.asc 
+
+#add another email address to my key
+gpg --edit-key <key-id>
+  gpg> adduid
+  Real Name: <name>
+  Email address: <email>
+  Comment: <comment or Return to none>
+  Change (N)ame, (C)omment, (E)mail or (O)kay/(Q)uit? O
+  Enter passphrase: <password>
+  gpg> uid <uid>
+  gpg> trust
+  Your decision? 5
+  Do you really want to set this key to ultimate trust? (y/N) y
+  gpg> save
+```
+
 # Email
+## command line
 ```bash
 MAIL FROM: spiderman@marvel.com
 RCPT TO: ferng001@ycheese.com
