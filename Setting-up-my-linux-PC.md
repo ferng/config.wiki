@@ -306,15 +306,6 @@ sudo apt-get install ntp
 dpkg -i google-chrome-stable_current_amd64.deb
 ```
 
-# Thunderbird
-* Download: https://www.thunderbird.net/en-GB/
-```bash
-cd /usr/local
-sudo cp ~/Downloads/thunderbird-78.2.2.tar.bz2 .
-sudo tar -xvf thunderbird-78.2.2.tar.bz2 
-sudo rm -rf thunderbird-78.2.2.tar.bz2 
-```
-
 ## Updates
 ```bash
 # add chrome repository
@@ -328,11 +319,20 @@ sudo apt-get update
 sudo apt-get install google-chrome-stable
 ```
 
-
 ## Configuration
 * System Settings > Default Applications > Browser > Select > Internet > google-chrome
 * start chrome > don't ask again
 * System Settings > Advanced > File Associations > Text > html > Google Chrome
+
+
+# Thunderbird
+* Download: https://www.thunderbird.net/en-GB/
+```bash
+cd /usr/local
+sudo cp ~/Downloads/thunderbird-78.2.2.tar.bz2 .
+sudo tar -xvf thunderbird-78.2.2.tar.bz2 
+sudo rm -rf thunderbird-78.2.2.tar.bz2 
+```
 
 # Moin Moin
 ## Installation
