@@ -28,7 +28,6 @@
 * **General:** conEmu.
 * **Comms:** tcpMon, putty.
 * **Unix:** command line.
-* **Encryption:** PGP.
 
 # Dev Stuff
 [Git](git)
@@ -51,7 +50,8 @@
 [SQL, keystores, email](Sql-Scripts,-java-keystores,-email)
 * **SQL:** Oracle, MsSQL
 * **Java:** Keystores.
-
+* **Encryption:** PGP.
+* **EMail:** command line, thunderbird
 # Music
 * [Synths](synths)
 
