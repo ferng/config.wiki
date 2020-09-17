@@ -163,3 +163,19 @@ snoop -digb1376002 -o noUrlActivitity.cap  -x tcp port 8443
 touch -t 201303111152 integrationserver-billdesk-server-1.29
 find ./ -exec touch -t 201303111152 {} \;
 ```
+
+# PGP
+## Generate key
+```bash
+gpg --gen-key
+#last sixteen chars are your key ID
+
+#update .profile with key if necessary
+export GPGKEY=D8FC66D2
+
+#create ASCII armored version
+gpg --o pubkey.asc --export -a $GPGKEY
+gpg --armour -o seckey.asc --export-secret-keys
+```
+
+
