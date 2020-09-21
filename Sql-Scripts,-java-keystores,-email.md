@@ -224,7 +224,7 @@ gpg --gen-key
 export GPGKEY=D8FC66D2
 
 #create ASCII armored version
-gpg --o pubkey.asc --export -a $GPGKEY
+gpg -o pubkey.asc --export -a $GPGKEY
 gpg --armour -o seckey.asc --export-secret-keys
 ```
 
