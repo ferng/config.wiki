@@ -49,8 +49,9 @@
 
 [SQL, keystores, email](Sql-Scripts,-java-keystores,-email)
 * **SQL:** Oracle, MsSQL
-* **Java:** Keystores.
-* **Encryption:** PGP.
+* **Java:** Keystores
+* **Encryption:** PGP
+* **VPN:** OpenVPN
 * **EMail:** command line
 # Music
 * [Synths](synths)
