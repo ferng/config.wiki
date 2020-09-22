@@ -35,9 +35,7 @@ export https_proxy=fernandog:myPassword@10.1.10.15:8080
 cd ~/
 mkdir .ssh
 ls -al .ssh
-ssh-keygen -t rsa -C "ferng001@gmail.com"
-mv id_rsa id_home_rsa
-mv id_rsa.pub id_home_rsa.pub
+ssh-keygen -t rsa -C "ferng001@gmail.com" -f ~/.ssh/id_home_rsa
 
 #check ssh-agent is running
 eval "$(ssh-agent -s)"
