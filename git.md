@@ -36,12 +36,26 @@ cd ~/
 mkdir .ssh
 ls -al .ssh
 ssh-keygen -t rsa -C "ferng001@gmail.com"
+mv id_rsa id_home_rsa
+mv id_rsa.pub id_home_rsa.pub
+
 #check ssh-agent is running
 eval "$(ssh-agent -s)"
+
 #add ssh key to agent
-ssh-add ~/.ssh/id_rsa
-#copy to clipboard to add to repository
-clip < ~/.ssh/id_rsa.pub
+ssh-add ~/.ssh/id_home_rsa
+
+#repeat for work
+#vi ~/.ssh/config
+Host home
+Hostname github.com
+IdentityFile ~/.ssh/id_home_rsa
+User ferng
+
+Host work
+Hostname work.example.com
+IdentityFile ~/.ssh/id_work_rsa
+User <your work acct>
 
 #windows
 #configuration and key generation - windows
