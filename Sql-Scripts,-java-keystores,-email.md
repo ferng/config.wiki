@@ -250,18 +250,7 @@ gpg --edit-key <key-id>
 
 # OpenVPN
 ## Configure DNS
-```bash
-# add VPN DNS server
-sudo vi /etc/openvpn/update-resolv-conf
-foreign_option_1='dhcp-option DNS 0.0.0.0'
-
-# use VPN DNS server   
-```bash
-vi fern.ovpn
-script-security 2                                                             
-up /etc/openvpn/update-resolv-conf                                            
-down /etc/openvpn/update-resolv-conf          
-```
+* add work dns sever to list of DNS servers
 
 ## Connection Management
 ```bash
@@ -270,6 +259,9 @@ sudo openvpn --config fern.ovpn --auth-user-pass
 
 #check connection (look for tun0)
 ifconfig
+
+#connect to work server (as defined in .ssh/config)
+ssh work
 ```
 
 # Email
