@@ -265,7 +265,11 @@ down /etc/openvpn/update-resolv-conf
 
 ## Connection Management
 ```bash
+#connect
 sudo openvpn --config fern.ovpn --auth-user-pass
+
+#check connection (look for tun0)
+ifconfig
 ```
 
 # Email
