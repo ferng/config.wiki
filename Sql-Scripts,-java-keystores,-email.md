@@ -248,6 +248,18 @@ gpg --edit-key <key-id>
   gpg> save
 ```
 
+# OpenVPN
+## Configure DNS
+```bash
+sudo vi /etc/openvpn/update-resolv-conf
+
+```
+## Connection Management
+```bash
+sudo openvpn --config fern.ovpn --auth-user-pass
+```
+
+
 # Email
 ## command line
 ```bash
