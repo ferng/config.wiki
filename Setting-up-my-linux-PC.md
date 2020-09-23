@@ -37,6 +37,15 @@ reboot-text.sh
 ```
 
 # Security
+## Disk encryption
+```bash
+#install utils
+sudo apt-get install ecryptfs-utils cryptsetup
+
+#as another admin user encrypt the account's home directory
+sudo ecryptfs-migrate-home -u <user>
+```
+
 ## Firewall
 ```bash
 sudo ufw allow 22
