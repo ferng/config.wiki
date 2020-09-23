@@ -44,6 +44,13 @@ sudo apt-get install ecryptfs-utils cryptsetup
 
 #as another admin user encrypt the account's home directory
 sudo ecryptfs-migrate-home -u <user>
+
+#as the encrypted user run
+ecryptfs-unwrap-passphrase
+#enter a passphrase and record the output
+
+#view passphrase
+ecryptfs-unwrap-passphrase
 ```
 
 ## Firewall
