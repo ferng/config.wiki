@@ -272,12 +272,14 @@ mount
 cat debian-live-x.x.x-amd64-rescue.iso > /dev/sdb
 ```
 
-## Boot up from USB disk
+## Boot up from USB disk and backups
 ```bash
 sudo su -
 mkdir /mnt/sda7
 mount /dev/sda7 /mnt/sda7
 cp /mnt/sda7/bin/backup*.sh .
+
+#backups
 ./backupHome.sh
 ./backupFull.sh
 ```
