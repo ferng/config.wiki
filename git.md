@@ -24,6 +24,10 @@ git config --global alias.m mergetool
 #remove config
 git config --global --unset diff.tool vimdiff
 
+#repo only user
+git config user.name "Fernando Gonzalez"
+git config user.email fg@pep.security
+
 #set up proxy
 export http_proxy=fernandog:myPassword@10.1.10.15:8080
 export https_proxy=fernandog:myPassword@10.1.10.15:8080
