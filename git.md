@@ -132,6 +132,9 @@ git push origin --delete core-project
 
 #delete local branch
 git branch -D branch
+
+#update my branch with changes from dev keeping my commit at the top
+git rebase <dev> <mine>
 ```
 
 ## Tags
