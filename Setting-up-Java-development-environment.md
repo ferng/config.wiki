@@ -70,8 +70,11 @@ cd /opt
 sudo cp ~/Downloads/ideaIC-2019.2.4.tar.gz .
 sudo tar -xvf ideaIC-2019.2.4.tar.gz
 
-#make intellij dir updatable by me, replace fern by a group if you want
+#make intellij dir updatable by me
 sudo chown -R fern:fern /opt/idea-IC-192.7142.36/
+
+#or to a whole group
+sudo chgrp -R dev /opt/idea-IC-192.7142.36/
 ```
 
 ## Shortcuts
@@ -90,6 +93,23 @@ Name=intellij
 GenericName=intellij
 StartupNotify=true
 Categories=Programming;
+```
+
+### gnome
+```bash
+cd ~/.local/share/applications/
+vi jetbrains-idea-ce.desktop
+
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=IntelliJ IDEA Community Edition
+Icon=/opt/idea-IC-202.7319.50/bin/idea.png
+Exec="/opt/idea-IC-202.7319.50/bin/idea.sh" %f
+Comment=The Drive to Develop
+Categories=Development;IDE;
+Terminal=false
+StartupWMClass=jetbrains-idea-ce
 ```
 
 ## Configuration
