@@ -29,8 +29,6 @@ sudo vi /etc/profile.d/jdk.csh
 sudo vi /etc/profile.d/jdk.sh
 ```
 
-
-
 # Migrate project from Java 8 to Java 11
 * Install java 11
 * Upgrade to Maven 3.6.0
@@ -57,6 +55,23 @@ cp ~/../Downloads/javafx-*-apidocs.zip .
 unzip javafx-*-apidocs.zip
 rm javafx-*-apidocs.zip
 ```
+
+## Multiple installs
+```bash
+#set up new one
+sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk1.8.0_202/bin/java 3
+sudo update-alternatives --install /usr/bin/javac javac /usr/lib/jvm/jdk1.8.0_202/bin/javac 3
+
+#list options
+sudo update-alternatives --list java
+sudo update-alternatives --list javac
+
+#change options
+sudo update-alternatives --config java
+sudo update-alternatives --config javac
+
+```
+
 
 ## Tools
 ```bash
