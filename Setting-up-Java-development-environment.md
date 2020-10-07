@@ -76,6 +76,9 @@ sudo update-alternatives --config javac
 ## Tools
 ```bash
 /usr/lib/jvm/java-7-oracle/bin/jvisualvm
+
+# debug
+-agentlib:jdwp=transport=dt_socket,server=y,suspend=y,address=1044
 ```
 
 # Intellij
