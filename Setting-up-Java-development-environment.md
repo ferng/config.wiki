@@ -70,6 +70,10 @@ sudo update-alternatives --list javac
 sudo update-alternatives --config java
 sudo update-alternatives --config javac
 
+vi ~/.profile
+# JAVA 
+#export JAVA_HOME=/usr/lib/jvm/java-9-oracle
+export JAVA_HOME=/usr/lib/jvm/jdk1.8.0_202
 ```
 
 
