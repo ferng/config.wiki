@@ -25,7 +25,7 @@ git config --global alias.m mergetool
 git config --global --unset diff.tool vimdiff
 
 #repo only user
-git config user.name "Fernando Gonzalez"
+git config user.name "Fern Gonzalez"
 git config user.email fg@pep.security
 
 #set up proxy
