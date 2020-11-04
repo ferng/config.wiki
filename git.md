@@ -181,6 +181,9 @@ git commit
 
 #squash last few commits
 git reset --soft HEAD~3 && git commit
+
+#update date
+git commit --amend --date="Thu, 07 Apr 2005 22:13:13 +0200"
 ```
 
 ## Pull requests
