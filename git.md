@@ -183,7 +183,7 @@ git commit
 git reset --soft HEAD~3 && git commit
 
 #update date
-git commit --amend --date="Thu, 07 Apr 2005 22:13:13 +0200"
+git commit --amend --date="2005-04-07T22:13:13+03:00"
 ```
 
 ## Pull requests
