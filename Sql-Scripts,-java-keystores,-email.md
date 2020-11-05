@@ -246,6 +246,9 @@ gpg --edit-key <key-id>
   Your decision? 5
   Do you really want to set this key to ultimate trust? (y/N) y
   gpg> save
+
+#show fingerprints
+cat pub | gpg --with-colons --import-options show-only --import
 ```
 
 # OpenVPN
