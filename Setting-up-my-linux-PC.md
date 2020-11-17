@@ -72,6 +72,8 @@ apt-get install sudo
 usermod -a -G sudo fern
 ```
 
+
+
 # LXDE
 ## Application shortcuts
 ```bash
@@ -315,26 +317,17 @@ sudo apt-get install ntp
 
 # Google Chrome
 ## Installation
-* download chrome
-* as root: run aptitude to install
-  * libgconf2-4
-  * libcurl3
-* install chrome: 
 ```bash
-dpkg -i google-chrome-stable_current_amd64.deb
-```
+#download keys
+wget -q -O - https://dl.google.com/linux/linux_signing_key.pub | sudo apt-key add -
 
-## Updates
-```bash
-# add chrome repository
-wget -q -O - https://dl-ssl.google.com/linux/linux_signing_key.pub | sudo apt-key add -
+#add repo
+sudo sh -c 'echo "deb [arch=amd64] http://dl.google.com/linux/chrome/deb/ stable main" >> /etc/apt/sources.list.d/google-chrome.list'
 
-# add chrome ppa
-sudo sh -c 'echo "deb [arch=amd64] http://dl.google.com/linux/chrome/deb/ stable main" >> /etc/apt/sources.list.d/google.list'
+#install
+sudo apt update
 
-# install / update it
-sudo apt-get update
-sudo apt-get install google-chrome-stable
+sudo apt install google-chrome-stable
 ```
 
 ## Configuration
