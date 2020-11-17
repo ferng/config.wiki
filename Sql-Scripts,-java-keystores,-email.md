@@ -258,6 +258,38 @@ revuid
 cat pub | gpg --with-colons --import-options show-only --import
 ```
 
+# pass
+```bash
+pass init <gpgId>
+
+# view entries
+pass ls work
+pass ls mine
+pass find vpn
+
+# add password
+pass insert mine/gpg
+
+# add multiline password
+pass insert mine/gpg
+
+# generate password (and copy to cliboard)
+pass generate -c work/vpn 20
+
+# generate alphanumeric
+pass generate -n work/vpn 20
+
+# view password
+pass mine/gpg
+
+#copy to clipboard
+pass -c mine/gpg
+
+# delete password
+pass remove work/vpn
+```
+
+
 # OpenVPN
 ## Configure DNS
 * add work dns sever to list of DNS servers
