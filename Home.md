@@ -17,7 +17,7 @@
 [Set up node js development environment](Setting-up-node-development-environment)
 * **Language:** installation, configuration
 
-[Set up node python development environment](Setting-up-python-development-environment)
+[Set up python development environment](Setting-up-python-development-environment)
 * **Language:** installation, configuration
 
 [Set up Java development environment](Setting-up-Java-development-environment)
