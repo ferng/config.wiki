@@ -72,6 +72,8 @@ apt-get install sudo
 usermod -a -G sudo fern
 ```
 
+# LXQT
+
 
 
 # LXDE
