@@ -88,6 +88,14 @@ sudo apt autoremove
 sudo apt install qt5-style-kvantum
 ``
 
+## Applications
+* Preferences | LXQT | Session settings | Default applications | google-chrome
+* Preferences | LXQT | File Associations | chrome for:
+```
+html, xml
+```
+
+
 
 # LXDE
 ## Application shortcuts
