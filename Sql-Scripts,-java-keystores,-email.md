@@ -247,6 +247,13 @@ gpg --edit-key <key-id>
   Do you really want to set this key to ultimate trust? (y/N) y
   gpg> save
 
+#revoke email address from my key
+gpg --edit key <key-id>
+# this will list the uids with a selector
+uid 1
+revuid
+# deluid will really delete it but don't ever do it if key has been published
+
 #show fingerprints
 cat pub | gpg --with-colons --import-options show-only --import
 ```
