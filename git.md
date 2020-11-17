@@ -62,8 +62,8 @@ User <your work acct>
 #file permissions
 chown -R fern:fern ~/.ssh/
 chmod 600 ~/.ssh/config
-chmod 600 .ssh/id_home_rsa
-chmod 600 .ssh/id_work_rsa
+chmod 600 .ssh/id_home_rsa*
+chmod 600 .ssh/id_work_rsa*
 ```
 
 ### windows
