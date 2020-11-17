@@ -73,8 +73,15 @@ usermod -a -G sudo fern
 ```
 
 # LXQT
+## Remove shit
+```
+#libre office
+apt purge libreoffice-common
+sudo apt remove libreoffice-core libreoffice-common libreoffice-style-breeze
 
-
+#clean up and remove fonts
+sudo apt autoremove
+```
 
 # LXDE
 ## Application shortcuts
