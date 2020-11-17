@@ -317,6 +317,11 @@ sudo tune2fs -c -1 /dev/sda11
 sudo apt-get install ntp
 ```
 
+## Set up timezone
+```
+sudo  dpkg-reconfigure tzdata
+```
+
 # Google Chrome
 ## Installation
 ```bash
@@ -407,10 +412,6 @@ grep fern *
 #delete the file that shows up
 ```
 
-# Set up timezone
-```
-sudo  dpkg-reconfigure tzdata
-```
 
 # Screen
 ## Installation
