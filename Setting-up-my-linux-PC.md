@@ -83,6 +83,15 @@ sudo apt remove libreoffice-core libreoffice-common libreoffice-style-breeze
 sudo apt autoremove
 ```
 
+## Theme
+``bash
+download theme
+cd /usr/share/lxqt/themes
+sudo cp ~/Downloads/lxqt-arc-dark-theme-master.tar.gz .
+sudo tar -zxvf lxqt-arc-dark-theme-master.tar.gz 
+``
+
+
 # LXDE
 ## Application shortcuts
 ```bash
