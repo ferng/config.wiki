@@ -34,8 +34,8 @@ export https_proxy=fernandog:myPassword@10.1.10.15:8080
 ```
 
 ## Key Generation
+### linux
 ```bash
-#linux
 cd ~/
 mkdir .ssh
 ls -al .ssh
@@ -59,10 +59,17 @@ Hostname work.example.com
 IdentityFile ~/.ssh/id_work_rsa
 User <your work acct>
 
-#windows
-#configuration and key generation - windows
-#use puttygen to pull out public key (prom privatekeys)
+#file permissions
+chown -R fern:fern ~/.ssh/
+chmod 600 ~/.ssh/config
+chmod 600 .ssh/id_home_rsa
+chmod 600 .ssh/id_work_rsa
 ```
+
+### windows
+* configuration and key generation - windows
+* use puttygen to pull out public key (prom privatekeys)
+
 
 ## Alternative configuration through proxy with putty
 ### New Putty Session
