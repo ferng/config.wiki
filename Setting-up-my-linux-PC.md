@@ -98,11 +98,15 @@ html, xml
 ```
 
 #### backend
-```bash
+```bash 
+# remove BROWSER lines from 
 sudo vi /etc/xdg/xdg-Lubuntu/lxqt/session.conf 
-vi ~/.config/lxqt/session.conf 
-# remove BROWSER=firefox
+vi ~/.config/lxqt/session.conf
 
+#find chrome desktop shortcut
+ls /usr/share/applications/*chr*
+xdg-settings set default-web-browser google-chrome.desktop
+```
 
 
 # LXDE
