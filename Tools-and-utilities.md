@@ -163,9 +163,3 @@ snoop -digb1376002 -o noUrlActivitity.cap  -x tcp port 8443
 touch -t 201303111152 integrationserver-billdesk-server-1.29
 find ./ -exec touch -t 201303111152 {} \;
 ```
-
-## backup
-* backup the entire disk
-```bash
-sudo dd if=/dev/sda6 of=/dev/sdf1
-```
