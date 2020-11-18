@@ -89,11 +89,19 @@ sudo apt install qt5-style-kvantum
 ``
 
 ## Applications
+### chrome
+#### front end (does nothing)
 * Preferences | LXQT | Session settings | Default applications | google-chrome
 * Preferences | LXQT | File Associations | chrome for:
 ```
 html, xml
 ```
+
+#### backend
+```bash
+sudo vi /etc/xdg/xdg-Lubuntu/lxqt/session.conf 
+vi ~/.config/lxqt/session.conf 
+# remove BROWSER=firefox
 
 
 
