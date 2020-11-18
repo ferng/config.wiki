@@ -102,19 +102,9 @@ sudo chgrp -R dev /opt/idea-IC-192.7142.36/
 ## Shortcuts
 ### lubuntu
 ```bash
-cd /usr/share/applications/
-sudo vi idea.desktop
-
-[Desktop Entry]
-Encoding=UTF-8
-Exec=/opt/idea-IC-192.7142.36/bin/idea.sh
-Icon=/opt/idea-IC-192.7142.36/bin/idea.png
-Type=Application
-Terminal=false
-Name=intellij
-GenericName=intellij
-StartupNotify=true
-Categories=Programming;
+cd ~/.local/share/applications
+cp ~/prog/config/intellij/idea.desktop .
+update directory names
 ```
 
 ### gnome
