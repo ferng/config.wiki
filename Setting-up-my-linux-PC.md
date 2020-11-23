@@ -76,11 +76,19 @@ usermod -a -G sudo fern
 ## Remove shit
 ```
 #libre office
-apt purge libreoffice-common
+sudo apt purge libreoffice-common
 sudo apt remove libreoffice-core libreoffice-common libreoffice-style-breeze
 
 #clean up and remove fonts
 sudo apt autoremove
+```
+
+### HIDPI
+```bash
+# dpi
+vi ~/.Xresources
+Xft.dpi: 150
+
 ```
 
 ## Theme
@@ -105,7 +113,7 @@ vi ~/.config/lxqt/session.conf
 
 #find chrome desktop shortcut
 ls /usr/share/applications/*chr*
-xdg-settings set default-web-browser google-chrome.desktop
+sudo xdg-settings set default-web-browser google-chrome.desktop
 ```
 
 
