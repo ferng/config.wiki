@@ -116,6 +116,13 @@ ls /usr/share/applications/*chr*
 sudo xdg-settings set default-web-browser google-chrome.desktop
 ```
 
+## Fonts
+```bash
+cd ~/.local/share/
+mkdir fonts
+cp ~/Downloads/*.ttf fonts
+fc-cache -f -v
+```
 
 # LXDE
 ## Application shortcuts
