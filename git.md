@@ -246,8 +246,8 @@ git add .
 git commit -m “Initial commit”
 
 #merge a project into it
-git remote add -f calendar https://github.com/ferng/calendar.git
-git merge calendar/master --allow-unrelated-histories
+git remote add -f cart git@github.com:ferng/cart.git
+git merge cart/main --allow-unrelated-histories
 
 #fix any conflicts, move files about
 
