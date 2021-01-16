@@ -233,6 +233,7 @@ git bisect bad
 
 # git then loops until there is no more chopping to do. now you know what commit broke it so stop bisecting
 git bisect reset
+```
 
 ## Merge two git projects into one, there will ne no re-export
 ```bash
