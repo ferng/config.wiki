@@ -98,3 +98,4 @@ npm install --save hammerjs
 sudo apt update
 sudo apt install ./code_1.52.1-1608136922_amd64.deb
 sudo apt autoremove
+```
