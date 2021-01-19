@@ -92,6 +92,13 @@ npm install --save hammerjs
 
 
 # Visual Studio Code
+* download deb package from https://code.visualstudio.com/
+```bash
+sudo apt update
+sudo apt install ./code_1.52.1-1608136922_amd64.deb
+sudo apt autoremove
+```
+
 ## Settings
 * Install Syncing
 ```
