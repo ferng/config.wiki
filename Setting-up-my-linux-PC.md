@@ -301,6 +301,13 @@ sudo /etc/init.d/bluetooth restart
 sudo systemctl restart bluetooth.service
 ```
 
+
+### check bluetooth issues
+```bash
+hcitool dev
+journalctl -xb | grep blue
+```
+
 ## Bluetooth headset
 ```bash
 sudo apt install pulseaudio-module-bluetooth 
