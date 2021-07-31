@@ -111,9 +111,13 @@ html, xml
 sudo vi /etc/xdg/xdg-Lubuntu/lxqt/session.conf 
 vi ~/.config/lxqt/session.conf
 
-#find chrome desktop shortcut
+# find chrome desktop shortcut
 ls /usr/share/applications/*chr*
 sudo xdg-settings set default-web-browser google-chrome.desktop
+
+# auto install
+sudo apt-get update
+sudo apt-get --only-upgrade install google-chrome-stable
 ```
 
 ## Fonts
