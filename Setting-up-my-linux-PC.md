@@ -301,12 +301,22 @@ sudo /etc/init.d/bluetooth restart
 sudo systemctl restart bluetooth.service
 ```
 
-
 ### check bluetooth issues
 ```bash
 hcitool dev
 journalctl -xb | grep blue
 ```
+
+### Intermitent connection
+```bash
+vi /etc/modprobe.d/disable_autosuspend.conf 
+# Disable autosuspend for btusb to make the bluetooth keyboard work again
+options btusb enable_autosuspend=n
+
+# view config
+systool -v -m btusb
+```
+
 
 ## Bluetooth headset
 ```bash
