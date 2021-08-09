@@ -4,7 +4,7 @@ General notes about synths
 
 ## backup
 1. Get interface name `amidi -l`
-2. Listen for sysex dump `amidi -p hw:3,0,0 t 10 -r electribe.syx`
+2. Listen for sysex dump `amidi -p hw:3,0,0 -t 10 -r electribe.syx`
 3. Trigger sysex dump from EA1: 
 * Select midi dump
 * Select All
