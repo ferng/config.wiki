@@ -36,6 +36,15 @@ reboot-gui.sh
 reboot-text.sh
 ```
 
+# Console
+## Silence perf
+```bash
+sudo vi /etc/sysctl.conf
+
+#uncomment
+kernel.printk = 3 4 1 3
+```
+
 # Security
 ## Disk encryption
 ```bash
