@@ -8,6 +8,9 @@
 * **System:** fonts.
 * **Software:** cygwin.
 
+[Set up work MAC](Set-up-Mac)
+* **Look and Feel:** keyboard, docker
+
 [c](c)
 * c
 
