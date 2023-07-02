@@ -9,7 +9,7 @@
 * **Software:** cygwin.
 
 [Set up work MAC](Set-up-Mac)
-* **Look and Feel:** keyboard, docker
+* **Look and Feel:** keyboard, dock
 
 [c](c)
 * c
