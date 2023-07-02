@@ -56,8 +56,6 @@
 * **Encryption:** PGP
 * **VPN:** OpenVPN
 * **EMail:** command line
-# Music
-* [Synths](synths)
 
 # Pre-github projects
 * [Mr Peacock](Mr-Peacock)
