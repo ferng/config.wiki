@@ -13,8 +13,10 @@ A few bits of build config and general commands to set up the system and access 
 ## Dual boot order
 ```bash
 sudo vi /etc/default/grub
-GRUB_TIMEOUT=10
 GRUB_DEFAULT=saved
+GRUB_SAVEDEFAULT=true
+GRUB_TIMEOUT_STYLE=hidden
+GRUB_TIMEOUT=3
 
 #then
 sudo update-grub
