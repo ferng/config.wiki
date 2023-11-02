@@ -196,6 +196,8 @@ git commit --amend --no-edit --date=now
 export GIT_COMMITTER_DATE='2023-11-02T17:20:13+03:00'
 git commit --amend --no-edit --date='2023-11-02T17:20:13+03:00'
 unset GIT_COMMITTER_DATE
+
+git log --pretty=fuller
 ```
 
 ## Pull requests
