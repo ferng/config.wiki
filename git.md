@@ -192,6 +192,10 @@ git reset --soft HEAD~3 && git commit
 #update date
 git commit --amend --date="2005-04-07T22:13:13+03:00"
 git commit --amend --no-edit --date=now
+
+export GIT_COMMITTER_DATE='2023-11-02T17:20:13+03:00'
+git commit --amend --no-edit --date='2023-11-02T17:20:13+03:00'
+unset GIT_COMMITTER_DATE
 ```
 
 ## Pull requests
