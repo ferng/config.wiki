@@ -198,6 +198,10 @@ git commit --amend --no-edit --date='2023-11-02T17:20:13+03:00'
 unset GIT_COMMITTER_DATE
 
 git log --pretty=fuller
+
+#cherry-pick
+git cherry-pick A^..B # A to B inclusive
+git cherry-pick A..B  # A to B excluding A
 ```
 
 ## Pull requests
