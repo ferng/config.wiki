@@ -145,6 +145,12 @@ git rebase <dev> <mine>
 
 #list all branches with creation date
 git for-each-ref --format="%(refname:short) %(creatordate)" refs/heads/
+
+#delete old local branchs
+git remote prune origin
+git branch -vv|grep gone
+# review output then
+git branch -vv|grep gone | cut -d " " -f3|xargs -r git branch -D
 ```
 
 ## Tags
