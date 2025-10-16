@@ -7,7 +7,7 @@ git config --global alias.lg "log --color --graph --pretty=format:'%C(yellow)%h%
 
 #common
 git config --global user.name "ferng001"
-git config --global user.email ferng001@gmail.com
+git config --global user.email some_email@gmail.com
 git config --global core.autocrlf input
 git config --global core.filemode false
 git config --global credential.helper cache
