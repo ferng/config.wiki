@@ -105,6 +105,9 @@ mvn integration-test
 
 #run any checks to verify the package is valid and meets quality criteria
 mvn verify
+
+#check owasps (update the version to whatever you use
+mvn org.owasp:dependency-check-maven:12.2.0:aggregate
 ```
 
 # Ant
