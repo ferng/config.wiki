@@ -108,6 +108,12 @@ mvn verify
 
 #check owasps (update the version to whatever you use)
 mvn org.owasp:dependency-check-maven:12.2.0:aggregate
+
+#don't run owasp checks
+mvn clean install -Ddependency-check.skip=true
+
+#just build it
+mvn clean install -Ddependency-check.skip=true -Dmaven.test.skip=true
 ```
 
 # Ant
